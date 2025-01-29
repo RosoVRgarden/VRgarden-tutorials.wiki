@@ -32,5 +32,5 @@
 * [[Assets User Manuals]]
 * [[Archviz Pro]]
 
-**Setup**
+**Oculus Setup**
 * [[Install Oculus]]
