@@ -18,9 +18,9 @@
 ### Light
 #### -[[Light Basics]]
 #### -[[Light Indoor]]
-#### -[[Light-Emissive]]
+#### -[[Light Emissive]]
 ### Character animation
 #### -[[Mixamo]]
 #### -[[Mixamo]]
-#### -[[Character-Controller-4.md]]
-#### -[[AI-Navemesh]]
+#### -[[Character Controller 4.md]]
+#### -[[AI Navemesh]]
