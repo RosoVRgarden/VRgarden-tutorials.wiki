@@ -1,7 +1,7 @@
 # VRgarden Class (Unity 2022)
 
 ### Intro / briefing / demo
-### [Install Unity 2022.3.X](VRgarden_install2022.md)
+### [[Install Unity 2022.3.X]]
 ### [Unity Basics](VRgarden_basics.md)
 ### [Collider / physics (hinge/joint/spring)]
 ### [Intro to Github]
