@@ -1,13 +1,13 @@
 # VRgarden Class (Unity 2022)
 
-### Intro / briefing / demo
+### Introduction
 ### [[Install Unity 2022.3.X]]
-### [Unity Basics](VRgarden_basics.md)
+### [[Unity Basics]]
 ### [Collider / physics (hinge/joint/spring)]
 ### [Intro to Github]
-### [VRgarden template / OpenXR Setup (recipe 1)](VRgarden_recipe1.md)
-### [Direct Interaction (recipe 2)](VRgarden_recipe2.md)
-### [Grab Interactable (recipe 3) + sound interaction](VRgarden_recipe3.md)
+### [VRgarden template / OpenXR Setup (recipe 1)](Recipe1.md)
+### [Direct Interaction (recipe 2)](Recipe2.md)
+### [Grab Interactable (recipe 3) + sound interaction](Recipe3.md)
 ### [Scripting basics]
 ### [Door and Cabinet (recipe 4)](VRgarden_recipe4.md)
 ### [Intro to Probuilder]
