@@ -20,18 +20,17 @@
 * [Sound](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_sound)
 
 **VR Tutorials**
-### [VR Climbable](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_climbable)
-### [VR Builder](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_builder)
+* [VR Climbable](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_climbable)
+* [VR Builder](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_builder)
 
 **Animation**
-### [Mixamo](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_mixamo)
-### [Mixamo2](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_mixamo2)
-### [Character Controller 4](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_charactercontroller4)
-### [AI Navmesh](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_navmesh)
+* [Mixamo](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_mixamo)
+* [Mixamo2](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_mixamo2)
+* [Character Controller 4](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_charactercontroller4)
+* [AI Navmesh](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_navmesh)
 
 **Ressource**
-## Ressources
-### [Archviz pro](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_archvizPro)
+* [Archviz pro](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_archvizPro)
 
 **Setup**
-### [Install Oculus](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_oculus)
+* [Install Oculus](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_oculus)
