@@ -28,7 +28,7 @@
 * [[Character Controller 4]]
 * [[AI Navmesh]]
 
-**Ressource**
+**Ressources**
 * [[Assets User Manuals]]
 * [[Archviz Pro]]
 
