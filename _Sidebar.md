@@ -13,7 +13,7 @@
 * [[Realword Terrain]]
 * [[Light Basics]]
 * [[Light Indoor]]
-* [[Emissive Light]]
+* [[Light Emissive]]
 * [[Decal]]
 * [[Pivot]]
 * [[Sound]]

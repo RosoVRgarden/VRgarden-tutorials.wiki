@@ -3,24 +3,24 @@
 ### Introduction
 ### [[Install Unity 2022.3.X]]
 ### [[Unity Basics]]
-### [Collider / physics (hinge/joint/spring)]
-### [Intro to Github]
-### VRgarden template / OpenXR Setup [[Recipe1]]
-### [Direct Interaction (recipe 2)](Recipe2.md)
-### [Grab Interactable (recipe 3) + sound interaction](Recipe3.md)
-### [Scripting basics]
-### [Door and Cabinet (recipe 4)](VRgarden_recipe4.md)
-### [Intro to Probuilder]
-### [Chameleon wall (recipe 5) / VR layers / raycast](VRgarden_recipe5.md)
-### [Presence sphere (recipe 6) / animation](VRgarden_recipe6.md)
-### [Texture / Material / Decal]
-### [Controller interactivity (hand / colour / toggle)](VRgarden_controllers.md)
+### Collider / physics (hinge/joint/spring)
+### Intro to Github
+### VRgarden template / OpenXR Setup: [[Recipe1]]
+### Direct Interaction: [[Recipe-2]]
+### Grab Interactable: [[Recipe-3]]
+### Scripting basics
+### Door and Cabinet: [[Recipe4]]
+### Intro to Probuilder
+### Chameleon wall / VR layers / raycast: [[Recipe5]]
+### Presence sphere (recipe 6) / animation: [[Recipe6]]
+### Texture / Material / Decal
+### Controller interactivity (hand / colour / toggle):[[Controllers]]
 ### Light
-#### [-Light Basics](VRgarden_light.md)
-#### [-Light Indoor](VRgarden_indoor.md)
-#### [-Emissive Light](VRgarden_monkey.md)
+#### -[[Light Basics]]
+#### -[[Light Indoor]]
+#### -[[Light-Emissive]]
 ### Character animation
-#### [-Mixamo](VRgarden_mixamo.md)
-#### [-Mixamo2](VRgarden_mixamo2.md)
-#### [-Character Controller 4](VRgarden_charactercontroller4.md)
-#### [-AI Navmesh](VRgarden_navmesh.md)
+#### -[[Mixamo]]
+#### -[[Mixamo]]
+#### -[[Character-Controller-4.md]]
+#### -[[AI-Navemesh]]
