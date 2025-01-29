@@ -1,5 +1,3 @@
-# VRgarden tutorials
-
 ## Class
 ### [Unity 2022](VRgarden_unity2022.md)
 ### [Unity 6](VRgarden_unity6.md) (in progress)
