@@ -5,7 +5,8 @@
 ### [[Unity Basics]]
 ### [Collider / physics (hinge/joint/spring)]
 ### [Intro to Github]
-### VRgarden template / OpenXR Setup [[Recipe1.md]]
+### VRgarden template / OpenXR Setup 
+[[Recipe1.md]]
 ### [Direct Interaction (recipe 2)](Recipe2.md)
 ### [Grab Interactable (recipe 3) + sound interaction](Recipe3.md)
 ### [Scripting basics]
