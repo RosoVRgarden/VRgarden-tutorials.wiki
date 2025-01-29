@@ -1,12 +1,12 @@
 [[Home]]
 
 **Class**
-* [Unity 2022](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_unity2022)
-* [Unity 6](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_unity6) (in progress)
+* [[Unity 2022]]
+* [[Unity 6]](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_unity6) (in progress)
 
 **Unity Tutorials**
 * [VRgarden Assets User Manuals](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_assets)
-* [Basic Unity](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_basics)
+* [[Basic Unity]](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_basics)
 * [Terrain](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_terrain)
 * [Gaia Pro](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_gaiapro)
 * [Microverse](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse)
