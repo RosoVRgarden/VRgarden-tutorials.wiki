@@ -26,11 +26,11 @@
 * [[Mixamo]]
 * [[Mixamo2]]
 * [[Character Controller 4]]
-* [AI Navmesh]
+* [[AI Navmesh]]
 
 **Ressource**
 * [[Assets User Manuals]]
 * [[Archviz Pro]]
 
 **Setup**
-* [Install Oculus]]
+* [[Install Oculus]]
