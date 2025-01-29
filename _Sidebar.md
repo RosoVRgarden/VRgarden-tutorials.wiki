@@ -6,8 +6,8 @@
 
 **Unity Tutorials**
 * [VRgarden Assets User Manuals](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_assets)
-* [[Basic Unity]](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_basics)
-* [Terrain](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_terrain)
+* [[Basic Unity]]
+* [[Terrain]]
 * [Gaia Pro](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_gaiapro)
 * [Microverse](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse)
 * [Realword Terrain](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/VRgarden_microverse/VRgarden_realworld)
