@@ -14,7 +14,7 @@
 ### Chameleon wall / VR layers / raycast: [[Recipe 5]]
 ### Presence sphere (recipe 6) / animation: [[Recipe 6]]
 ### Texture / Material / Decal
-### Controller interactivity (hand / colour / toggle):[[Controllers]]
+### Controller interactivity (hand / colour / toggle): [[Controllers]]
 ### Light
 #### -[[Light Basics]]
 #### -[[Light Indoor]]
@@ -22,5 +22,5 @@
 ### Character animation
 #### -[[Mixamo]]
 #### -[[Mixamo]]
-#### -[[Character Controller 4.md]]
-#### -[[AI Navemesh]]
+#### -[[Character Controller 4]]
+#### -[[AI Navmesh]]
