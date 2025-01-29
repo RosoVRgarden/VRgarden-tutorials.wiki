@@ -1,14 +1,14 @@
 ## Class
-### [Unity 2022](VRgarden_unity2022.md)
-### [Unity 6](VRgarden_unity6.md) (in progress)
+### [Unity 2022](VRgarden_unity2022)
+### [Unity 6](VRgarden_unity6) (in progress)
 <BR>
 
 ## Unity Tutorials
-### [VRgarden Assets User Manuals](VRgarden_assets.md)
-### [Basic Unity](VRgarden_basics.md)
-### [Terrain](VRgarden_terrain.md)
-### [Gaia Pro](VRgarden_gaiapro.md)
-### [Microverse](VRgarden_microverse.md)
+### [VRgarden Assets User Manuals](VRgarden_assets)
+### [Basic Unity](VRgarden_basics)
+### [Terrain](VRgarden_terrain)
+### [Gaia Pro](VRgarden_gaiapro)
+### [Microverse](VRgarden_microverse)
 ### [Realword Terrain](VRgarden_realworld.md)
 ### [Water](VRgarden_water.md)
 ### [Light Basics](VRgarden_light.md)
