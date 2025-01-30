@@ -24,6 +24,6 @@ You can simulate a drawer using the &lt;Configurable Joints&gt; component. then 
 
 <p align="left"><img src="images/recipe506.png"/></p>
 
-4. More. The Movement Types are important in virtual reality as they are about the right use of resources in your project. Velocity Tracking is for grabables objects that require more precision (physics), kinematic offers a good representation but is less precise and instantaneous is the least precise as it moves through colliders. Use Velocity Tracking for doors and other related object and Kinematic for the rest of your project.
+4. More: the **Movement Types** are important in virtual reality as they are about the optimisation of resources in your project. **Velocity Tracking** is for grabables objects that require more precision such as doors that requires physics simulation, **kinematic** offers a good simulation but is less precise than the previous. Finally, **instantaneous** is the least precise as it even moves through colliders.
 
 <p align="left"><img src="images/recipe507.jpg"/></p>
