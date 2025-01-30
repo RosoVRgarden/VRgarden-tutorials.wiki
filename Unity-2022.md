@@ -16,9 +16,9 @@
 ### Texture / Material / Decal
 ### Controller interactivity (hand / colour / toggle): [[Controllers]]
 ### Light
->### [[Light Basics]]
->### [[Light Indoor]]
->### [[Light Emissive]]
+>#### [[Light Basics]]
+>#### [[Light Indoor]]
+>#### [[Light Emissive]]
 ### Character animation
 >### [[Mixamo]]
 >### [[Mixamo]]
