@@ -2,7 +2,7 @@ Here are some tutorials and recipes for Prof Nicolas Marechal classes on Virtual
 
 The ARCHITECTURAL DESIGN(8) is in the School of Architecture at Feng-Chia University. This course is topic oriented and presents VR as window to the future. It asks what is the future and how do we engage with it, either as a probable (war, climate change, for example) or preferable perspective (community living, for example). Click on the  sidebar to access the tutorials. 
 
-## DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES (XR)
+## DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES CLASS
 ### [[Unity 2022]]
 ### [[Unity 6]] (in progress)
 
