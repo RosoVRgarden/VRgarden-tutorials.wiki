@@ -6,7 +6,7 @@
 
 2. Scene view shortcuts
 
-<p align="left"><img src="images/basic04.jpg"/></p>
+<p align="left"><img src="images/basic04.jpg"/ width="300"></p>
 
 3. Orbit. Hold Alt (Windows) or Option (macOS), and left-click and drag to orbit the Camera around the current pivot point. For a fast orbit, left-click on the mouse and and press WASD in order to move forward / left / right / back. It’s also a good idea to put cubes in your scene as placeholders so you can easily move from one place to another. If you make those cube 1 x 2m, they also can be use.
 
