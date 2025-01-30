@@ -2,7 +2,7 @@
 
 ### Introduction
 ### [[Install Unity 2022.3.X]]
-### [[Unity Basics]]
+### [[Basic Unity]]
 ### Collider / physics (hinge/joint/spring)
 ### Intro to Github
 ### VRgarden template / OpenXR Setup: [[Recipe 1]]
