@@ -16,7 +16,7 @@ You will get some warnings, about the input system, click YES and Unity will res
 
 <p align="left"><img src="images/recipe103.png"/></p>
 
-Once you install them, locate them (Assets &gt; XR Interaction Toolkit &gt; 2.X.X &gt; Starter Assets). The image below uses version 2.5.1 but you might have a later version.
+Once you install them, locate them (Assets &gt; XR Interaction Toolkit &gt; 2.X.X &gt; Starter Assets). The image below uses version 2.5.1 (for version 3.0 and above, see Unity 6).
 
 <p align="left"><img src="images/recipe104.jpg"/></p>
 
