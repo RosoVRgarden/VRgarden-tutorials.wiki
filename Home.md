@@ -6,7 +6,6 @@ Here are some tutorials and resources for Prof. Nicolas Marechal’s classes on 
 ### [[Unity 6]] (in progress)
 
 <BR>
-<BR>
 
 ## ARCHITECTURAL DESIGN (8)
 
