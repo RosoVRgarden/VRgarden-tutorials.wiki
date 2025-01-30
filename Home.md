@@ -6,6 +6,6 @@ ARCHITECTURAL DESIGN (8) is a studio course for YR4 students in the School of Ar
 ### [[Unity 2022]]
 ### [[Unity 6]] (in progress)
 
-Every second semester (September to January), open to every students in Feng-Chia University.
+This class runs every second semester (September to January), open to every students in Feng-Chia University.
 
 
