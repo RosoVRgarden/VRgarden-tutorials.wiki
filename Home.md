@@ -1,6 +1,8 @@
+Here are some tutorials and resources for Prof. Nicolas Marechal’s classes on Virtual Reality at Feng-Chia University. 
+
 ## DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES CLASS
 
-Here are some tutorials and resources for Prof. Nicolas Marechal’s classes on Virtual Reality at Feng-Chia University. The first course is an elective course called DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES (XR). It runs every second semester (September to January) and is open to all students. The course is structured as a series of hands-on recipes for Unity 2022 (with upcoming support for Unity 6) to help you get started. In the second part of the course, students will develop their own VR experience, supported by our extensive library of textures and plug-ins.
+The first course is an elective course called DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES (XR). It runs every second semester (September to January) and is open to all students. The course is structured as a series of hands-on recipes for Unity 2022 (with upcoming support for Unity 6) to help you get started. In the second part of the course, students will develop their own VR experience, supported by our extensive library of textures and plug-ins.
 
 ### [[Unity 2022]]
 ### [[Unity 6]] (in progress)
