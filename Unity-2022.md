@@ -16,7 +16,7 @@
 ### Texture / Material / Decal
 ### Controller interactivity (hand / colour / toggle): [[Controllers]]
 ### Light
->[[Light Basics]]
+>### [[Light Basics]]
 >[[Light Indoor]]
 >[[Light Emissive]]
 ### Character animation
