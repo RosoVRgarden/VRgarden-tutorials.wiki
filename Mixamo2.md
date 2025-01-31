@@ -26,14 +26,16 @@
 
 <p align="left"><img src="images/Mixamo207.jpg"/></p>
 
-7. Create the following code that you will attach to the animation in the hierarchy. Compared to the previous, add the following:
+7. Create the following code that you will attach to the animation in the hierarchy. Compared to the previous version, add the following:
 
 At the beginning (variables):<BR>
 >private Animator animator;<BR>
 >float targetPosition = 4.0f;<BR>
 
-In the start:<BR>
+In the Start():<BR>
 >_animator = GetComponent&lt;Animator&gt; (); <BR>
+
+In the Update():<BR>
 >if (transform.position.× &gt; targetPosition) <BR> 
 >animator. SetBool ("Walk", false); <BR>
 >else -&gt; animator. SetBool ("Walk", true);<BR>
