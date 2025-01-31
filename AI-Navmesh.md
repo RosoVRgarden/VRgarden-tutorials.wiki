@@ -12,7 +12,7 @@
 
 <p align="left"><img src="images/navmesh03.jpg"/></p>
 
-4. Import the NavmeshAnimation.unitypackage. It contains a series of simple characters (male/female), a few standard animations (Humanoid Idle / Walk / Run / Stand Turn) and the Unity StandardClips Controller (see below).
+4. Import the **NavmeshAnimation.unitypackage**. It contains a series of simple characters (male/female), a few standard animations (Humanoid Idle / Walk / Run / Stand Turn) and the Unity StandardClips Controller (see below).
 
 <p align="left"><img src="images/navmesh04.jpg"/>
 	<img src="images/navmesh04B.jpg"/></p>
