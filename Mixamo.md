@@ -55,10 +55,10 @@ Character’s ‘T-Pose vs Character with an animation applied
         using UnityEngine;
         
         public class BossController : MonoBehaviour
-	{
-		Vector3 target;
-		float speed = 1.0f;
-
+        {
+	        Vector3 target;
+	        float speed = 1.0f;
+                
 		void Start()
 		{
 			SetNewTarget(new Vector3(
