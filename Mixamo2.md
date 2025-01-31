@@ -28,9 +28,9 @@
 
 7. Create the following code that you will attach to the animation in the hierarchy. Compared to the previous, add the following:
 
-1. At the beginning: 
-   private Animator animator;</p>
-   float targetPosition = 4.0f;</p>
+1. At the beginning:<BR>
+   >private Animator animator;
+   >float targetPosition = 4.0f;
 
 2. _animator = GetComponent&lt;Animator&gt; (); (in Start)</p>
 3. if (transform.position.× &gt; targetPosition) {<span class="Apple-converted-space"> </span></p>
