@@ -21,7 +21,7 @@
 >#### [[Light Emissive]]
 ### Character animation
 >#### [[Mixamo]]
->#### [[Mixamo]]
+>#### [[Mixamo2]]
 >#### [[Character Controller 4]]
 >#### [[AI Navmesh]]
 
