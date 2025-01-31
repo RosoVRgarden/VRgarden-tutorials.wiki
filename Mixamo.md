@@ -51,9 +51,9 @@ Character’s ‘T-Pose vs Character with an animation applied
 
 
         using System.Collections;
-	using System.Collections.Generic;
-	using UnityEngine;
-
+        using System.Collections.Generic;
+        using UnityEngine;
+        
 	public class BossController : MonoBehaviour
 	{
 		Vector3 target;
