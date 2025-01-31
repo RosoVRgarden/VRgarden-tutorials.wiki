@@ -43,13 +43,14 @@ Character’s ‘T-Pose vs Character with an animation applied
 
 <p align="left"><img src="images/Mixamo10.jpg"/></p>
 
-11. Drag the <i>Olivia Controller</i> onto the controller in the hierarchy then press play to see the character of of Olivia with a walking animation.
+11. Drag the _Olivia Controller_ onto the controller in the hierarchy then press play to see the character of of Olivia with a walking animation.
 
 <p align="left"><img src="images/Mixamo11.jpg"/></p>
 
 12. Add a script on the character in the hierarchy where you set a new target then request that the animation walk to that new target (you can change the speed and the target).
 
-	using System.Collections;
+
+        using System.Collections;
 	using System.Collections.Generic;
 	using UnityEngine;
 
@@ -81,7 +82,7 @@ Character’s ‘T-Pose vs Character with an animation applied
 		}
 
 
-<b>More...</b></p>
-While Mixamo has easy to use characters, you can find better characters on the usual websites (Turbosquid, CGtrader, …) or specialist website such as Reallusion (<a href="https://actorcore.reallusion.com/actor"><span class="s1">https://actorcore.reallusion.com/actor</span></a>) which has rigged characters (actors) and compatible animations that you can apply on them. Unfortunately, animations are not always compatible with the rigged characters.</p>
+<b>More...</b>
+While Mixamo has easy to use characters, you can find better characters on the usual websites (Turbosquid, CGtrader, …) or specialist website such as Reallusion (<a href="https://actorcore.reallusion.com/actor"><span class="s1">https://actorcore.reallusion.com/actor</span></a>) which has rigged characters and compatible animations that you can apply on them. Unfortunately, animations are not always compatible with the rigged characters.
 
 <p align="left"><img src="images/Mixamo12.jpg"/></p>
