@@ -28,14 +28,15 @@
 
 7. Create the following code that you will attach to the animation in the hierarchy. Compared to the previous, add the following:
 
-1. At the beginning:<BR>
-   >private Animator animator;
-   >float targetPosition = 4.0f;
+At the beginning (variables):<BR>
+>private Animator animator;<BR>
+>float targetPosition = 4.0f;<BR>
 
-2. _animator = GetComponent&lt;Animator&gt; (); (in Start)</p>
-3. if (transform.position.× &gt; targetPosition) {<span class="Apple-converted-space"> </span></p>
--&gt; animator. SetBool ("Walk", false);</p>
-else -&gt; animator. SetBool ("Walk", true);</p>
+In the start:<BR>
+>_animator = GetComponent&lt;Animator&gt; (); <BR>
+>if (transform.position.× &gt; targetPosition) <BR> 
+>animator. SetBool ("Walk", false); <BR>
+>else -&gt; animator. SetBool ("Walk", true);<BR>
 
 The logic is quite simple, use the walk animation until you have reached the target, then go back to idle.
 
