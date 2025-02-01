@@ -1,4 +1,4 @@
-Here are some tutorials and resources for Prof. Nicolas Marechal’s classes on Virtual Reality at Feng-Chia University. 
+Here are some technical tutorials and resources for Prof. Nicolas Marechal’s classes on Virtual Reality at Feng-Chia University. 
 
 ## DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES CLASS
 
