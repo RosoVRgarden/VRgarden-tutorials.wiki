@@ -13,7 +13,7 @@
 ### Intro to Probuilder
 ### Chameleon wall / VR layers / raycast: [[Recipe 5]]
 ### Presence sphere (recipe 6) / animation: [[Recipe 6]]
-### Texture / Material / Decal
+### Texture / Material
 ### Controller interactivity (hand / colour / toggle): [[Controllers]]
 ### Light
 >#### [[Light Basics]]
