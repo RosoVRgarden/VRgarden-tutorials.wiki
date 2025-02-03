@@ -46,7 +46,7 @@ Once you install them, locate them (Assets &gt; XR Interaction Toolkit &gt; 2.X.
 
 11. Finally, add a sphere under each controller (parenting) so you can see your hands. Make sure to reset their positions or your hands might feel they are in the wrong place (offset or too far).
 
-<p align="left"><img src="images/recipe111.png"/>
+<p align="left">
 <img src="images/recipe112.jpg"/>
 <img src="images/recipe113.jpg"/>
 <img src="images/recipe114.jpg"/></p>
