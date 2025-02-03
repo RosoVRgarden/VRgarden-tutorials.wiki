@@ -30,11 +30,11 @@ Once you install them, locate them (Assets &gt; XR Interaction Toolkit &gt; 2.X.
 
 7. You are almost there. Go to the GameObject menu, select XR and XR Origin (VR).
 
-<p align="left"><img src="images/recipe107.jpg"/></p>
+<p align="left"><img src="images/recipe108.jpg"/></p>
 
 8. One more thing, select the XR Origin (XR Rig) in the hierarchy, find the Input Action Manager, click + then add the XRI Default Input Action (only one choice). You can then click on the play action on top of the Unity window and test if everything works.
 
-<p align="left"><img src="images/recipe108.jpg"/></p>
+<p align="left"><img src="images/recipe107.jpg"/></p>
 
 9. In order to add locomotion to your VR, select the XR Origin in the hierarchy and add the following: <b>Locomotion System</b>.<b>Continuous Move Provider (Action-based), Character controller driver</b> and <b>Character Controller</b> by clicking on the Add Component button.
 	
