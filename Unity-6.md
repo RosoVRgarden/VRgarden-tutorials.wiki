@@ -5,14 +5,14 @@
 ### [[Basic Unity]]
 ### Collider / physics (hinge/joint/spring)
 ### Intro to Github
-### VRgarden template / OpenXR Setup: [[Recipe 1]]
-### Direct Interaction: [[Recipe 2]]
-### Grab Interactable: [[Recipe 3]]
+### VRgarden template / OpenXR Setup: [[Recipe 16]]
+### Direct Interaction: [[Recipe 26]]
+### Grab Interactable: [[Recipe 36]]
 ### Scripting basics
-### Door and Cabinet: [[Recipe 4]]
+### Door and Cabinet: [[Recipe 46]]
 ### Intro to Probuilder
-### Chameleon wall / VR layers / raycast: [[Recipe 5]]
-### Presence sphere (recipe 6) / animation: [[Recipe 6]]
+### Chameleon wall / VR layers / raycast: [[Recipe 56]]
+### Presence sphere (recipe 6) / animation: [[Recipe 66]]
 ### Texture / Material
 ### Controller interactivity (hand / colour / toggle): [[Controllers]]
 ### Light
