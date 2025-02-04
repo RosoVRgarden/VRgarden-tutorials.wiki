@@ -16,9 +16,9 @@
 
 <p align="left"><img src="images/recipe1604.png"/></p>
 
-Once you install them, locate them (Assets &gt; XR Interaction Toolkit &gt; 2.X.X &gt; Starter Assets). The image below uses version 2.5.1 (for version 3.0 and above, see Unity 6).
+Once you install them, locate them (Assets &gt; XR Interaction Toolkit &gt; 2.X.X &gt; Starter Assets). The image below uses version 3.0.7.
 
-<p align="left"><img src="images/recipe1605.jpg"/></p>
+<p align="left"><img src="images/recipe1605.png"/></p>
 
 5. Setup OpenXR, go to the Edit menu &gt; Project Settings. OpenXR is Unity system that handles VR and AR. In the XR Plug-in Management, select OpenXR, use Single Pass (more efficient) and add controller profiles. Click + and select <b>HTC Vive Controller</b> and + again to add the <b>Oculus Touch Controller</b> for dual compatibility across the systems.
 
