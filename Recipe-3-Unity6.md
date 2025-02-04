@@ -4,7 +4,7 @@ The sonic cylinder is an object that has physical properties (rigibody) and that
 
 <p align="left"><img src="images/recipe301.jpg"/></p>
 
-1. Create a 3D game object (a cylinder) then add &lt;XR Grab Interactable&gt; component to get started. It should automatically install a &lt;Rigidbody&gt;. You can choose to have gravity (to fall) or be kinematic (to stay in the air). Make sure that there is a collider attached to your object (there should be one installed automatically). Test it in VR and your object should have an object with physical properties.You need three things: <b>XR Grab Interactable</b> + <b>Rigidbody (physics gravity)</b> + <b>Collider (skin)</b></p>
+1. Create a 3D game object (a cylinder) then add &lt;XR Grab Interactable&gt; component to get started. It should automatically install a &lt;Rigidbody&gt;. You can choose to have gravity (to fall) or be kinematic (to stay in the air). Make sure that there is a collider attached to your object (there should be one installed automatically). Test it in VR and your object should have an object with physical properties.You need three things: <b>Collider (skin)</b> + <b>Rigidbody (physics gravity)</b> + <b>XR Grab Interactable</b> </p>
 
 <p align="left"><img src="images/recipe3604.png"/></p>
 <p align="left"><img src="images/recipe3601.png"/></p>
