@@ -32,11 +32,11 @@
 	
 <p align="left"><img src="images/recipe1610.png" width=400></p>
 
-9. **XR Origin** also holds the **Input Action Manager**, click + then add the XRI Default Input Action. You can then click on the play action on top of the Unity window and test if everything works.
+9. **XR Origin** also holds the **Input Action Manager**, click + then add the **XRI Default Input Action**. You can then click on the play action on top of the Unity window and test if everything works.
 
 <p align="left"><img src="images/recipe1609.png" width=400></p>
 
-10. In order to add locomotion to your VR, create an empty object named **Locomotion** and add it into your XR Origin. You need to add a Locomotion Mediator and the XR Body Transformer.
+10. In order to add locomotion to your VR, create an empty object named **Locomotion** and add it into your XR Origin. You need to add two components: **Locomotion Mediator** and the **XR Body Transformer**. Make sure that the XR Body uses the Character Controller.
 
 <p align="left"><img src="images/recipe1611.png" width=400></p>
 
