@@ -30,13 +30,11 @@
 
 8. The **XR Origin** has information about the height of the user (Tracking Origin Mode but can also be changed in the Camera Y Offset). It's also where you add a **Character Controller** so you can interact with the ground and walls (change the Radius to make yourself thinner, for example).
 	
-<p align="left"><img src="images/recipe1610.png"/></p>
+<p align="left"><img src="images/recipe1610.png" width=400></p>
 
 8. **XR Origin** also holds the **Input Action Manager**, click + then add the XRI Default Input Action. You can then click on the play action on top of the Unity window and test if everything works.
 
-<p align="left"><img src="images/recipe1608.png" width=400></p>
-
-<p align="left"><img src="images/recipe1609.png"/></p>
+<p align="left"><img src="images/recipe1609.png" width=400></p>
 
 In order to add locomotion to your VR, select the XR Origin in the hierarchy and add the following: <b>Locomotion System</b>.<b>Continuous Move Provider (Action-based), Character controller driver</b> and <b>Character Controller</b> by clicking on the Add Component button.
 
