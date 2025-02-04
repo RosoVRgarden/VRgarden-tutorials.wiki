@@ -4,7 +4,7 @@
 
 <p align="left"><img src="images/recipe1601.png"/></p>
 
-2. To start your project, choose a name, location and a render pipeline: at the moment Universal 3D (Universal Render Pipeline or URP) is the most efficient and the most compatible. The High Definition pipeline (HDRP) works but is more complicated in terms of setup and most plugins do not work with it.
+2. To start your project, choose a name, location and a render pipeline: at the moment Universal 3D (Universal Render Pipeline or URP) is the most efficient and the most compatible. The High Definition 3D (High Definition Render Pipeline or HDRP) works but is more complicated in terms of setup and is less compatible with assets.
 
 <p align="left"><img src="images/recipe1602.png"/></p>
 
