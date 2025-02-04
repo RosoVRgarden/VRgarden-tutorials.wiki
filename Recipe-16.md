@@ -32,14 +32,11 @@
 	
 <p align="left"><img src="images/recipe1610.png" width=400></p>
 
-8. **XR Origin** also holds the **Input Action Manager**, click + then add the XRI Default Input Action. You can then click on the play action on top of the Unity window and test if everything works.
+9. **XR Origin** also holds the **Input Action Manager**, click + then add the XRI Default Input Action. You can then click on the play action on top of the Unity window and test if everything works.
 
 <p align="left"><img src="images/recipe1609.png" width=400></p>
 
-In order to add locomotion to your VR, select the XR Origin in the hierarchy and add the following: <b>Locomotion System</b>.<b>Continuous Move Provider (Action-based), Character controller driver</b> and <b>Character Controller</b> by clicking on the Add Component button.
+10. In order to add locomotion to your VR, create an empty object named **Locomotion** and add it into your XR Origin. You need to add a Locomotion Mediator and the XR Body Transformer.
 
-10. In the <b>Continuous Move Provider (Action-based)</b>. Under Right Hand Move Action, click use reference and select XRI RightHand Locomotion/Move (Input Action Reference). Note: Alternatively, you can click +, add binding, click &lt;No Binding&gt;, type ‘Primary’ and select Primary2DAxis [Any]. Both solutions lead to the same result. Select Gravity Application mode ‘Immediately’ so the gravity is applied from the beginning.
-
-<p align="left"><img src="images/recipe1611.png"/></p>
-
+<p align="left"><img src="images/recipe1611.png" width=400></p>
 
