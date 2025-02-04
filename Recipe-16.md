@@ -20,25 +20,25 @@
 
 <p align="left"><img src="images/recipe1605.png"/></p>
 
-6. Have a look at the Hierarchy. The XR Origin is composed of the Camera Offset, the Locomotion and the XR Interaction Manager.
+6. Have a look at the Hierarchy. The XR Origin is the main component of virtual reality. It is composed of the Camera Offset, the Locomotion and the XR Interaction Manager. The Capsule is an extra element that I use to trigger interaction with the ground.
 
 <p align="left"><img src="images/recipe1606.png"/></p>
 
 7. Select on one of the controllers (the right controller, for example), then, in the inspector, click on the preset button (on top, next to the question mark) and click on XRI Default Right Controller.
 
-<p align="left"><img src="images/recipe1607.jpg"/></p>
+<p align="left"><img src="images/recipe1607.png"/></p>
 
 7. You are almost there. Go to the GameObject menu, select XR and XR Origin (VR).
 
-<p align="left"><img src="images/recipe1608.jpg"/></p>
+<p align="left"><img src="images/recipe1608.png"/></p>
 
 8. One more thing, select the XR Origin (XR Rig) in the hierarchy, find the Input Action Manager, click + then add the XRI Default Input Action (only one choice). You can then click on the play action on top of the Unity window and test if everything works.
 
-<p align="left"><img src="images/recipe1609.jpg"/></p>
+<p align="left"><img src="images/recipe1609.png"/></p>
 
 9. In order to add locomotion to your VR, select the XR Origin in the hierarchy and add the following: <b>Locomotion System</b>.<b>Continuous Move Provider (Action-based), Character controller driver</b> and <b>Character Controller</b> by clicking on the Add Component button.
 	
-<p align="left"><img src="images/recipe1610.jpg"/></p>
+<p align="left"><img src="images/recipe1610.png"/></p>
 
 10. In the <b>Continuous Move Provider (Action-based)</b>. Under Right Hand Move Action, click use reference and select XRI RightHand Locomotion/Move (Input Action Reference). Note: Alternatively, you can click +, add binding, click &lt;No Binding&gt;, type ‘Primary’ and select Primary2DAxis [Any]. Both solutions lead to the same result. Select Gravity Application mode ‘Immediately’ so the gravity is applied from the beginning.
 
