@@ -40,3 +40,6 @@
 
 <p align="left"><img src="images/recipe1611.png" width=400></p>
 
+11. In Locomotion, create a new game object called **Move** and add a **Dynamic Move Provider**. You can change the speed of your character (**Move Speed**) and change the input to **XRI Left Locomotion/Move** (Input Action) which means that the movement will be directed by the joystick on your controller (Oculus or HTC). If you have some hands, you can put them in the **Left/Right Controller Transform**. 
+
+<p align="left"><img src="images/recipe1612.png"></p>
