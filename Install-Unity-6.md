@@ -3,7 +3,7 @@
 1. Download the Unity hub here: https://unity.com/download
 
 The hub allows you to create a user, manage your projects and install Unity. <br>
-On the course, we will be using version 6.0000.0.36.
+On the course, we will be using version 6.0000.0.36. Note: the screenshot is from a Mac where you can choose the Intel or ARM version of Unity.
 
 <p align="left"><img src="images/unity06_01.png"/></p>
 
