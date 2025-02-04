@@ -18,9 +18,7 @@ In the &lt;XR Grab Interactable&gt;, select <b>Velocity Tracking</b><i> </i>in t
 
 <p align="left"><img src="images/recipe505.png"/></p>
 
-3. The <b>drawer</b> is a little bit more tricky as it is a sliding mechanism (like sliding doors). You will also need to add &lt;XR Grab Interactable&gt; component to get started and select <i>Velocity Tracking </i>in the Movement type as it tracks the movement with more precision (using the data from the physics engine).
-
-You can simulate a drawer using the &lt;Configurable Joints&gt; component. then change the <b>X Motion</b> (if you are moving in the X axis) to limited and others to locked if you want to move in one axis only. The next things is the <b>Linear Limit</b> which stops you moving the drawer (0.4 in this case), moving it according to your requirements.
+3. The <b>drawer</b> is a little bit more tricky as it is a sliding mechanism (like sliding doors). You will also need to add &lt;XR Grab Interactable&gt; component to get started and select <i>Velocity Tracking </i>in the Movement type as it tracks the movement with more precision (using the data from the physics engine).You can simulate a drawer using the &lt;Configurable Joints&gt; component. then change the <b>X Motion</b> (if you are moving in the X axis) to limited and others to locked if you want to move in one axis only. The next things is the <b>Linear Limit</b> which stops you moving the drawer (0.4 in this case), moving it according to your requirements.
 
 <p align="left"><img src="images/recipe506.png"/></p>
 
