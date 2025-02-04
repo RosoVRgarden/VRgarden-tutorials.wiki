@@ -12,19 +12,19 @@
 
 <p align="left"><img src="images/recipe1603.png"/></p>
 
-4. In the Interaction Toolkit, make sure to import the the Starter Assets (inside Samples).
+4. In the Interaction Toolkit, make sure to import the the **Starter Assets**. Once you install them, locate them in your project (Assets &gt; XR Interaction Toolkit &gt; 3.X.X &gt; Starter Assets). The image below uses version 3.0.7.
 
 <p align="left"><img src="images/recipe1604.png"/></p>
 
-Once you install them, locate them (Assets &gt; XR Interaction Toolkit &gt; 2.X.X &gt; Starter Assets). The image below uses version 3.0.7.
+5. Setup OpenXR, go to the Edit menu &gt; Project Settings. OpenXR is Unity system that handles VR and AR. In the XR Plug-in Management, select OpenXR, use Single Pass (more efficient) and add controller profiles. Click + and select <b>HTC Vive Controller</b> and + again to add the <b>Oculus Touch Controller</b> for dual compatibility across the systems.
 
 <p align="left"><img src="images/recipe1605.png"/></p>
 
-5. Setup OpenXR, go to the Edit menu &gt; Project Settings. OpenXR is Unity system that handles VR and AR. In the XR Plug-in Management, select OpenXR, use Single Pass (more efficient) and add controller profiles. Click + and select <b>HTC Vive Controller</b> and + again to add the <b>Oculus Touch Controller</b> for dual compatibility across the systems.
+6. Have a look at the Hierarchy. The XR Origin is composed of the Camera Offset, the Locomotion and the XR Interaction Manager.
 
 <p align="left"><img src="images/recipe1606.png"/></p>
 
-6. Select on one of the controllers (the right controller, for example), then, in the inspector, click on the preset button (on top, next to the question mark) and click on XRI Default Right Controller.
+7. Select on one of the controllers (the right controller, for example), then, in the inspector, click on the preset button (on top, next to the question mark) and click on XRI Default Right Controller.
 
 <p align="left"><img src="images/recipe1607.jpg"/></p>
 
