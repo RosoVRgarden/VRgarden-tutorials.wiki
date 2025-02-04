@@ -31,7 +31,7 @@ Install the version used on the computers which is <b>Unity 6.0000.0.36</b></p>
 
 <p align="left"><img src="images/unity22_06.jpg"/></p>
 
-7. If the recommended version is not available anymore, you can get it from the archive (click the tab <b>Archive</b> then <b>download the archive</b>)</p>
+7. If the recommended version is not available anymore, you can get it from the archive (click the tab <b>Archive</b> then <b>download archive</b>)</p>
 
 <p align="left"><img src="images/unity22_07.jpg"/>
 
