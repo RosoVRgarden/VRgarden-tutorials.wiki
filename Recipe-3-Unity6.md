@@ -20,7 +20,7 @@ The sonic cylinder is an object that has physical properties (rigibody) and that
 
 4. Additionaly, if you want to change the scale of the object while being interacted, you can do so using the X**R General Grab Transformer**.
 
-<p align="left"><img src="images/recipe3607.png"/></p>
+<p align="left"><img src="images/recipe3606.png"/></p>
 
 5. Exercise: Add other events such as a Mesh renderer to change the colour of the material as you enter and exit the Select event.
 
