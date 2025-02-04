@@ -1,11 +1,11 @@
-# VR recipe - Install the latest Unity 2022.3+
+# VR recipe - Install the latest Unity 6.000+
 
 1. Download the Unity hub here: https://unity.com/download
 
 The hub allows you to create a user, manage your projects and install Unity. <br>
-On the course, we will be using version 2022.3.56.
+On the course, we will be using version 6.0000.0.36.
 
-<p align="left"><img src="images/unity22_01.jpg"/></p>
+<p align="left"><img src="images/unity06_01.png"/></p>
 
 2. Create an account here and make sure to use your FCU address. dxxxxx@o365.fcu.edu.tw</p>
 
@@ -15,7 +15,7 @@ On the course, we will be using version 2022.3.56.
 
 <p align="left"><img src="images/unity22_03.jpg"/></p>
 
-4. Select <b>Licenses</b> on the right, then click on Add.<span class="Apple-converted-space"> </span></p>
+4. Select <b>Licenses</b> on the right, then click on Add.</p>
 
 <p align="left"><img src="images/unity22_04.jpg"/></p>
 
@@ -24,7 +24,7 @@ On the course, we will be using version 2022.3.56.
 <p align="left"><img src="images/unity22_05.jpg"/></p>
 
 6. Once you have a license, click on Installs, then Install Editor.
-Install the version used on the computers which is <b>Unity 2022.3.56.</b></p>
+Install the version used on the computers which is <b>Unity 6.0000.0.36</b></p>
 
 <p align="left"><img src="images/unity22_06.jpg"/></p>
 
