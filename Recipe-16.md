@@ -22,7 +22,7 @@
 
 6. Have a look at the Hierarchy. The XR Origin is the main component of virtual reality. It is composed of the Camera Offset, the Locomotion and the XR Interaction Manager. The Capsule is an extra element that I use to trigger interaction with the ground.
 
-<p align="left"><img src="images/recipe1606.png" width=250></p>
+<p align="left"><img src="images/recipe1606.png" width=400></p>
 
 7. Select on one of the controllers (the right controller, for example), then, in the inspector, click on the preset button (on top, next to the question mark) and click on XRI Default Right Controller.
 
