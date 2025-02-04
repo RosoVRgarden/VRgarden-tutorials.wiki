@@ -8,11 +8,9 @@
 
 <p align="left"><img src="images/recipe1602.png"/></p>
 
-3. Go to the window menu &gt; choose package manager, make sure that you are in the Unity Registry (Unity’s extensions) and type XR in the search window. You will need to install 3 things: the XR Plugin Management / OpenXR and XR Interaction Toolkit (XRI Toolkit).
+3. Go to the window menu &gt; choose package manager, make sure that you are in the Unity Registry (Unity’s extensions) and type XR in the search window. You will need to install 3 things: the XR Plugin Management / OpenXR and XR Interaction Toolkit (XRI Toolkit). You will get some warnings, about the input system, click YES and Unity will restart.
 
 <p align="left"><img src="images/recipe1603.png"/></p>
-
-You will get some warnings, about the input system, click YES and Unity will restart.
 
 4. In the Interaction Toolkit, make sure to import the the Starter Assets (inside Samples).
 
