@@ -1,4 +1,4 @@
-# VR recipe 1: OpenXR Setup in Unity 6.0+
+# VR recipe 1: OpenXR Setup in Unity 6.0.
 
 1. Launch the Unity hub and install the latest Unity 6000.0.0+ (LTS).</p>
 
