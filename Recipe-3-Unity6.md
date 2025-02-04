@@ -18,6 +18,10 @@ The sonic cylinder is an object that has physical properties (rigibody) and that
 
 <p align="left"><img src="images/recipe3603.png"/></p>
 
-4. Exercise: Add other events such as a Mesh renderer to change the colour of the material as you enter and exit the Select event.
+4. Additionaly, if you want to change the scale of the object while being interacted, you can do so using the X**R General Grab Transformer**.
 
-5. More: Check the XR Grab Interactable page on the Unity Manual: <a href="https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/xr-grab-interactable.html"><span class="s2">https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/xr-grab-interactable.html</span></a></span>
+<p align="left"><img src="images/recipe3607.png"/></p>
+
+5. Exercise: Add other events such as a Mesh renderer to change the colour of the material as you enter and exit the Select event.
+
+6. More: Check the XR Grab Interactable page on the Unity Manual: <a href="https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/xr-grab-interactable.html"><span class="s2">https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/xr-grab-interactable.html</span></a></span>
