@@ -24,21 +24,21 @@
 
 <p align="left"><img src="images/recipe1606.png" width=400></p>
 
-7. Select on one of the controllers (the right controller, for example), then, in the inspector, click on the preset button (on top, next to the question mark) and click on XRI Default Right Controller.
+7. You can create this on your own by going to the GameObject > XR and select XR Origin (VR). 
 
-<p align="left"><img src="images/recipe1607.png"/></p>
+<p align="left"><img src="images/recipe1607.png" width=400></p>
 
-7. You are almost there. Go to the GameObject menu, select XR and XR Origin (VR).
+8. The **XR Origin** has information about the height of the user (Tracking Origin Mode but can also be changed in the Camera Y Offset). It's also where you add a **Character Controller** so you can interact with the ground and walls (change the Radius to make yourself thinner, for example).
+	
+<p align="left"><img src="images/recipe1610.png"/></p>
 
-<p align="left"><img src="images/recipe1608.png"/></p>
+8. **XR Origin** also holds the **Input Action Manager**, click + then add the XRI Default Input Action. You can then click on the play action on top of the Unity window and test if everything works.
 
-8. One more thing, select the XR Origin (XR Rig) in the hierarchy, find the Input Action Manager, click + then add the XRI Default Input Action (only one choice). You can then click on the play action on top of the Unity window and test if everything works.
+<p align="left"><img src="images/recipe1608.png" width=400></p>
 
 <p align="left"><img src="images/recipe1609.png"/></p>
 
-9. In order to add locomotion to your VR, select the XR Origin in the hierarchy and add the following: <b>Locomotion System</b>.<b>Continuous Move Provider (Action-based), Character controller driver</b> and <b>Character Controller</b> by clicking on the Add Component button.
-	
-<p align="left"><img src="images/recipe1610.png"/></p>
+In order to add locomotion to your VR, select the XR Origin in the hierarchy and add the following: <b>Locomotion System</b>.<b>Continuous Move Provider (Action-based), Character controller driver</b> and <b>Character Controller</b> by clicking on the Add Component button.
 
 10. In the <b>Continuous Move Provider (Action-based)</b>. Under Right Hand Move Action, click use reference and select XRI RightHand Locomotion/Move (Input Action Reference). Note: Alternatively, you can click +, add binding, click &lt;No Binding&gt;, type ‘Primary’ and select Primary2DAxis [Any]. Both solutions lead to the same result. Select Gravity Application mode ‘Immediately’ so the gravity is applied from the beginning.
 
