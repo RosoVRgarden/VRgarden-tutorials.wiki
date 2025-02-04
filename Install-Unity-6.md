@@ -6,7 +6,7 @@ The hub allows you to create a user, manage your projects and install Unity. <br
 On the course, we will be using version 6.0000.0.36. 
 
 <p align="left"><img src="images/unity06_01.png"/></p>
-Note: the screenshot is from a Mac where you can choose the Intel or ARM version of Unity.
+Note: the screenshot is from a Mac where you can choose the Intel or ARM version of Unity.<BR>
 
 2. Create an account here and make sure to use your FCU address. dxxxxx@o365.fcu.edu.tw</p>
 
