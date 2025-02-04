@@ -18,4 +18,4 @@ For both hands, create a gameobject named **Near-Far Interactor** where you add 
 
 <p align="left"><img src="images/recipe2606.png"/></p>
 
-<p align="left"><img src="images/recipe2606.png"/></p>
+<p align="left"><img src="images/recipe2607.png"/></p>
