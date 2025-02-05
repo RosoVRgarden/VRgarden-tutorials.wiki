@@ -2,7 +2,7 @@
 
 After installing Unity, enabling the XR development, OpenXR, and installing XR Toolkit, we can finally start developping for VR. The first step is to use the hands for interaction. You have three solutions, the first is to interact directly with the objects using the **Direct Interactor**, the second is to focus on far interaction using the **Ray Interactor** and the third, specific to Unity 6, is the **Near-Far Interactor**. First, locate the hands inside the XR Origin > Camera Offset.
 
-<p align="left"><img src="images/recipe2601.png"/></p>
+<p align="left"><img src="images/recipe2601.png" width=400></p>
 
 Under &lt;XR Origin&gt;, you have the LeftHand which contains the XR Interaction Group, Haptic Impulse Player.
 
