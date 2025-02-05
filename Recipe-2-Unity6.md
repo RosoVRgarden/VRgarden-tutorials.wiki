@@ -12,10 +12,10 @@ For both hands, create a gameobject named **Near-Far Interactor** where you add 
 
 <p align="left"><img src="images/recipe2603.png" width=600></p>
 
-<p align="left"><img src="images/recipe2604.png" width=500></p>
+<p align="left"><img src="images/recipe2604.png" width=600></p>
 
-<p align="left"><img src="images/recipe2605.png" width=400></p>
+<p align="left"><img src="images/recipe2605.png" width=600></p>
 
-<p align="left"><img src="images/recipe2606.png" width=400></p>
+<p align="left"><img src="images/recipe2606.png" width=600></p>
 
-<p align="left"><img src="images/recipe2607.png" width=400></p>
+<p align="left"><img src="images/recipe2607.png" width=600></p>
