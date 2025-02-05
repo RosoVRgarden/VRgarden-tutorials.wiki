@@ -10,9 +10,9 @@ Under &lt;XR Origin&gt;, you have the LeftHand which contains the XR Interaction
 
 For both hands, create a gameobject named **Near-Far Interactor** where you add following components: Near-Far Interactor, a Interaction Attach Controller, a Sphere Interaction Caster, a Curve Interaction Caster and a Simple Haptic Feedback. 
 
-<p align="left"><img src="images/recipe2603.png" width=400></p>
+<p align="left"><img src="images/recipe2603.png" width=600></p>
 
-<p align="left"><img src="images/recipe2604.png" width=400></p>
+<p align="left"><img src="images/recipe2604.png" width=500></p>
 
 <p align="left"><img src="images/recipe2605.png" width=400></p>
 
