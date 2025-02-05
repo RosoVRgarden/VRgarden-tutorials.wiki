@@ -7,7 +7,7 @@ This course is an elective titled DESIGNING NEW EXPERIENCES THROUGH EXTENDED REA
 In the second part of the course, students will develop their own VR experience, practice what they have learned, supported by our extensive library of textures and assets to achieve professional results.
 
 ### [[Unity 2022]]
-### [[Unity 6]] (in progress)
+### [[Unity 6]]
 
 <BR>
 
