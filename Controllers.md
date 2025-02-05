@@ -330,7 +330,7 @@ There are many ways of doing interaction with objects and the easiest is through
  	   }
 	}
 
-#### ColorObject and ToggleObject in the Inspector
+### ColorObject and ToggleObject in the Inspector
 
 <p align="left"><img src="images/interaction03.jpg"/>
 <img src="images/interaction04.jpg"/></p>
@@ -343,7 +343,7 @@ Activate value and Select value gives more than true/false states, they give val
 
 <p align="left"><img src="images/interaction05.jpg"/></p>
 
-## Glossary
+### Glossary
 <table cellspacing="0" cellpadding="0" class="t1">
   <tbody>
     <tr>
