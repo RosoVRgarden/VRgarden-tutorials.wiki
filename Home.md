@@ -2,7 +2,7 @@ Here are some technical tutorials and resources for Prof. Nicolas Marechal’s c
 
 ## DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES CLASS
 
-This course is an elective titled DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES (XR). It runs every second semester (September to January) and is open to all students. This course takes a design-driven approach, encouraging students to identify and engage with interesting issues. It is structured as a series of hands-on recipes to help students learn the fundamentals of virtual reality using Unity 2022 (with upcoming support for Unity 6).
+My first course is an elective and runs every second semester (September to January). It is open to all students. This course takes a design-driven approach, encouraging students to identify and engage with interesting issues. It is structured as a series of hands-on recipes to help students learn the fundamentals of virtual reality using Unity 2022 (with upcoming support for Unity 6).
 
 In the second part of the course, students will develop their own VR experience, practice what they have learned, supported by our extensive library of textures and assets to achieve professional results.
 
