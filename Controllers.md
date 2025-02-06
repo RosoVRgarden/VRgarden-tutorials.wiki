@@ -54,7 +54,7 @@ There are many ways of doing interaction with objects and the easiest is through
         <p class="p5">Trigger</p>
       </td>
       <td valign="middle" class="td5">
-        <p class="p5">I / Activate</p>
+        <p class="p5">Activate</p>
       </td>
     </tr>
     <tr>
@@ -71,7 +71,7 @@ There are many ways of doing interaction with objects and the easiest is through
         <p class="p5">Grip</p>
       </td>
       <td valign="middle" class="td5">
-        <p class="p5">I/ Select</p>
+        <p class="p5">Select</p>
       </td>
     </tr>
     <tr>
