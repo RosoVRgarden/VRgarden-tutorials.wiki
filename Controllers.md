@@ -207,7 +207,7 @@ There are many ways of doing interaction with objects and the easiest is through
         <p class="p5">Joystick-Press</p>
       </td>
       <td valign="middle" class="td5">
-        <p class="p5">I/ Scale Toggle</p>
+        <p class="p5">Scale Toggle</p>
       </td>
     </tr>
     <tr>
@@ -224,7 +224,7 @@ There are many ways of doing interaction with objects and the easiest is through
         <p class="p5">Joystick-Touch</p>
       </td>
       <td valign="middle" class="td5">
-        <p class="p5">L/ Move</p>
+        <p class="p5">Move</p>
       </td>
     </tr>
     <tr>
