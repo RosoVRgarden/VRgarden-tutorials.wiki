@@ -14,7 +14,7 @@
 ### Chameleon wall / VR layers / raycast: [[Recipe 5-Unity6]]
 ### Presence sphere / animation: [[Recipe 6-Unity6]]
 ### Texture / Material
-### VR interactivity (hand / colour / toggle): [[Controllers]]
+### VR interactivity with controllers (hand / colour / toggle): [[Controllers]]
 ### Light
 >#### [[Light Basics]]
 >#### [[Light Indoor]]
