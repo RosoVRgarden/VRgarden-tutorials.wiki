@@ -2,7 +2,7 @@ Here are some technical tutorials and resources for Prof. Nicolas Marechal’s c
 
 ## DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES
 
-My first course is an elective and runs every second semester (September to January). It is open to all students at Feng-Chia. This course takes a design-oriented approach, encouraging students to experiment with cinema to problematise virtual reality as an experience. It is structured as a series of hands-on recipes to help students learn the fundamentals of virtual reality using Unity 2022 (with upcoming support for Unity 6). In the second part of the course, students will develop their own VR experience, practice what they have learned, supported by our extensive library of textures and assets to achieve professional results.
+My first course is an elective and runs every second semester (September to January). It is open to all students at Feng-Chia. This course takes a design-oriented approach, encouraging students to experiment with cinema to problematise virtual reality as an cultural experience. It is structured as a series of hands-on recipes to help students learn the fundamentals of virtual reality using Unity 2022 (with upcoming support for Unity 6). In the second part of the course, students will develop their own VR experience, practice what they have learned, supported by our extensive library of textures and assets to achieve professional results.
 
 ### [[Unity 2022]]
 ### [[Unity 6]]
