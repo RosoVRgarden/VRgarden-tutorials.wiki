@@ -1,9 +1,10 @@
 # VRgarden tutorials: Microverse Terrain Generator
 
-[Microverse](https://assetstore.unity.com/packages/tools/game-toolkits/vr-builder-pro-toolkit-for-vr-creation-301706) is a new approach to making terrain that allows you to easily setup a nice looking terrain with roads, textures and trees without dealing a vast amount of data. It can do what terrain can do but it is goal oriented (getting a result fast) and non-destructible (you can easily move stuff around).
+[Microverse](https://assetstore.unity.com/packages/tools/game-toolkits/vr-builder-pro-toolkit-for-vr-creation-301706) is a flexible approach to making terrain that allows you to easily setup a nice looking terrain with roads, textures and biomes (trees, plants, ...) in a simple way. It can do what Unity terrain can do but it is about getting good result fast and non-destructible (you can easily move stuff around).
 
 1. The essence of the package is in the <b>Microverse - Core</b> Collection. Here is a list of options available Download and import what you need for your project.</p>
-- ready made landscapes (stamps): tropical forest pack, ultimate stampIT collection, mountain trees - dynamic nature, landscape ground pack 2</p>
+- ready made landscapes are called **stamps**. Search StampIT to find Desert and Dunes, Rugged Rocks, Canyons, Terraced Cliffs, Craters & Volcanos, Meadows, Alien Worlds, Rugged Sedimented Rocks, Alpine Mountains, Valleys,... </p>
+- you can add more textures and plants by installing other packages such as tropical forest pack, mountain trees - dynamic nature, landscape ground pack 2</p>
 - roads and rails: microverse - roads</p>
 
 <p align="left"><img src="images/mivroverse01.jpg"/></p>
@@ -13,7 +14,7 @@
 <p align="left"><img src="images/mivroverse02.jpg"/>
 	<img src="images/mivroverse03.jpg"/></p>
 
-3. In order to use the Microverse Content, create a Microverse with Terrain (GameObject).</p>
+3. In order to use the Microverse Content, create a Microverse with Terrain (GameObject>Microverse).</p>
 
 <p align="left"><img src="images/mivroverse04.jpg"/></p>
 
@@ -21,7 +22,7 @@
 
 <p align="left"><img src="images/mivroverse05.jpg"/></p>
 
-5. Then add some texture (2) which can be for the whole terrain (such as wasteland) or to specific areas (such as desert or alpine).</p>
+5. Then add some texture (2) which can be for the whole terrain or to specific areas.</p>
 
 6. Then add vegetation. You can start with grass which can use the scale tool for a quick selection but has many tools to arrange it smartly around trees or according to the slope. Also part of the vegetations are some trees and rocks.
 
@@ -29,9 +30,9 @@
 
 <p align="left"><img src="images/mivroverse06.jpg"/></p>
 
-8. Objects are houses in the basic module and the audio is just birds.
+8. Objects are houses in the basic module and the audio is just birds, you can ignore.</p>
 
-9. Road are, in my opinion, the easiest road system you can find. It does also have rails. I recommend using the spline tool (2) in order to place them in your scene. It’s then really easy to move them around if necessary.<
+9. Road are easy to setup. I recommend using the spline tool (2) in order to place them in your scene. It’s then really easy to move them around if necessary.</p>
 
 10. The Global setting gives you a series of option of light from sunrise to sunset. It helps a lot with the lighting of the scene.</p>
 
