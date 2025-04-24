@@ -32,11 +32,11 @@ The installation will start and you will get a new menu called Reallusion.</p>
 
 2. In the export dialogue, select <b>Unity 3D</b>, <b>Mesh and Motion</b>, <b>Current Animation (ALL)</b>, <b>Delete Hidden faces</b> and <b>enable Subdivision Meshes</b>.
 
-3. Next, import the files from your computer. You should have 4 folders/files. Kevin.fbm, textures, Kevin.fbx and Kevin.json.
+3. Next, find the files on your computer. You should have 4 folders/files. An fbx, fbm and json file and a folder called textures. The fbm file is an FBX Material file. Import all the files to your assets in Unity. 
 
 4. Go to the Reallusion menu and select import character. You will have series of option to import your character where Reflexive SSR eyes, Two Pass hair and Everything (under features) are the best quality. Then click build material.
 
-5. You can then drag your character from the prefab folder to the scene (Kevin.prefab).
+5. You can then drag your character from the prefab folder to the scene (Kevin.prefab for example).
 
 6. You can tweak the material in the inspector (normal on the skin, roughness, skin colour, hair colour, ...) or tweak the face movements by selecting the CC_Base_Body prefab under Kevin. In the inspector, they are under <i>Blendshape</i>. 
 
