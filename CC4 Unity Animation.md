@@ -15,7 +15,7 @@ https://docs.google.com/spreadsheets/d/1x2y1gdYyp0o8gbY3wD-uo0aP3StBli9tVHWoTX45
 
 3. Once you have installed one or another such as AA sleep. Control click on the Inspector and add a tab with a new project window. 
 
-![smiley](images/femalasian02.png){:height="200px" width="200px"}
+<p align="left"><img src="images/femalasian02.png"/ width="50%" height="50%"></p>
 
 4. Go to the Assets folder > AA_Sleep > Animation. Click on the triangle to access all the animations clips. Click and grab the animation clip and put it in the timeline. For example, add AA_sleep_on_back_to_left_idle then AA_sleep_on_left_loop for a while then AA_sleep_on_left_to_back to create an animation where the character sleeps from one side to the other side then back. 
 
