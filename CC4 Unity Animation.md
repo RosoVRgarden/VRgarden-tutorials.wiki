@@ -21,6 +21,10 @@ https://docs.google.com/spreadsheets/d/1x2y1gdYyp0o8gbY3wD-uo0aP3StBli9tVHWoTX45
 
 <p align="left"><img src="images/femalasian03.png" width="40%" height="40%"></p>
 
+5. Test the combination of animations by clicking the play button in the timeline.
+
+<p align="left"><img src="images/femalasian07.png"></p>
+
 5. When you play the clips, the characters might not be in the right place. You will need to offset their position. You can do it manually by selecting the clip and changing the offset. 
 
 <p align="left"><img src="images/femalasian04.png" width="40%" height="40%"></p>
