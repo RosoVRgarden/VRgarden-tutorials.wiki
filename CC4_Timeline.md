@@ -25,7 +25,7 @@ https://docs.google.com/spreadsheets/d/1x2y1gdYyp0o8gbY3wD-uo0aP3StBli9tVHWoTX45
 
 <p align="left"><img src="images/femalasian07.png"></p>
 
-5. When you play the clips, the characters might not be in the right place. You will need to offset their position. You can do it manually by selecting the clip and changing the offset. 
+6. When you play the clips, the characters might not be in the right place. You will need to offset their position. You can do it manually by selecting the clip and changing the offset. 
 
 <p align="left"><img src="images/femalasian04.png" width="40%" height="40%"></p>
 
@@ -35,11 +35,9 @@ Or or you can use a tool that I have made to help you place the clips wherever y
 
 In the scene, you then can use the orange circle to show you where you want the character, press SHIFT and the offset will done for you. 
 
-
 <p align="left"><img src="images/femalasian06.png" width="40%" height="40%"></p>
 
-
-Here is a link to the offset tool:
+Here is a link to the offset tool. Import in the asset and it will directly be installed in the Tool menu of Unity. 
 
 https://github.com/RosoVRgarden/VRgarden_OpenXR22/blob/main/Assets/Scripts/TimelineOffsetEditor.cs
 
