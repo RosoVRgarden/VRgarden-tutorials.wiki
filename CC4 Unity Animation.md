@@ -15,24 +15,24 @@ https://docs.google.com/spreadsheets/d/1x2y1gdYyp0o8gbY3wD-uo0aP3StBli9tVHWoTX45
 
 3. Once you have installed one or another such as AA sleep. Control click on the Inspector and add a tab with a new project window. 
 
-<p align="left"><img src="images/femalasian02.png"/ width="50%" height="50%"></p>
+<p align="left"><img src="images/femalasian02.png" width="40%" height="40%"></p>
 
 4. Go to the Assets folder > AA_Sleep > Animation. Click on the triangle to access all the animations clips. Click and grab the animation clip and put it in the timeline. For example, add AA_sleep_on_back_to_left_idle then AA_sleep_on_left_loop for a while then AA_sleep_on_left_to_back to create an animation where the character sleeps from one side to the other side then back. 
 
-<p align="left"><img src="images/femalasian03.png"/></p>
+<p align="left"><img src="images/femalasian03.png" width="40%" height="40%"></p>
 
 5. When you play the clips, the characters might not be in the right place. You will need to offset their position. You can do it manually by selecting the clip and changing the offset. 
 
-<p align="left"><img src="images/femalasian04.png"/></p>
+<p align="left"><img src="images/femalasian04.png" width="40%" height="40%"></p>
 
 Or or you can use a tool that I have made to help you place the clips wherever you need it. The tool is in the tool menu. You need to specify which character you are using, then where is the Timeline Asset (the name should be similar). Then choose if you want the offset to work on one clip or all the clips. 
 
-<p align="left"><img src="images/femalasian05.png"/></p>
+<p align="left"><img src="images/femalasian05.png" width="40%" height="40%"></p>
 
 In the scene, you then can use the orange circle to show you where you want the character, press SHIFT and the offset will done for you. 
 
 
-<p align="left"><img src="images/femalasian06.png"/></p>
+<p align="left"><img src="images/femalasian06.png" width="40%" height="40%"></p>
 
 
 Here is a link to the offset tool:
