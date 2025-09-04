@@ -1,9 +1,9 @@
-# VR recipe - Install the latest Unity 6.000+
+# VR recipe - Install the latest Unity 6000.2.0+
 
 1. Download the Unity hub here: https://unity.com/download
 
 The hub allows you to create a user, manage your projects and install Unity. <br>
-On the course, we will be using version 6.0000.0.36. 
+On the course, we will be using version 6000.2.2f1 for the semester. 
 
 <p align="left"><img src="images/unity06_01.png"/></p>
 
