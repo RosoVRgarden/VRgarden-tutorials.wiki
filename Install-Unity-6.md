@@ -27,7 +27,7 @@ Note: the screenshot is from a Mac where you can choose the Intel or ARM version
 <p align="left"><img src="images/unity22_05.jpg"/></p>
 
 6. Once you have a license, click on Installs, then Install Editor.
-Install the version used on the computers which is <b>Unity 6.0000.0.36</b></p>
+Install the version we use in the VRgarden lab.
 
 <p align="left"><img src="images/unity22_06.jpg"/></p>
 
