@@ -3,7 +3,9 @@
 
 <b>Part I - Create a Timeline</b></p>
 
-1. Select the CC4 character in the hierarchy then create a timeline (assets > create > timeline)
+1. Open the timeline tab (assets > create > timeline))
+
+1. Select the CC4 character in the hierarchy then create a Director component and a Timeline Asset in the timeline tab.
 
 <p align="left"><img src="images/femalasian01.png"/></p>
 
