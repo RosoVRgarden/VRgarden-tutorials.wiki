@@ -3,7 +3,7 @@
 1. Select the ‘Generate UV’ in the import setting of the asset (as well as the collider)</p>
 2. Once the building is imported and in the scene, go to the inspector and click on the arrow next to Static, choose Contribute GI and Reflection Probe Static. By doing so, you will allow the light of your building to be ‘baked’ with the texture in order to optimise the lighting.
 
-<p align="left"><img src="images/light01.jpg"/> width=300</p>
+<p align="left"><img src="images/light01.jpg" width=300</p>
 
 3. Create a new <b>Directional Light</b> (Gameobject &gt; Light &gt; Directional Light). Use the rotation setting to setup a different time of the day / night. Change the colour for a different mood.
 Mode &gt; Mixed
