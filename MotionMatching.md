@@ -37,7 +37,7 @@ And here is the user manual: <a href="files/MotionMatching.pdf">Motion Matching<
 
 14. Install <b>Dreamteck Splines</b>. This tool allows to move characters along splines.
 
-15. Go to <b>Assets\Plugins\Threepeat\MMCLocomotion\Integrations\DreamteckSplines_Integration</b> and import.
+15. Go to Assets\Plugins\Threepeat\MMCLocomotion\Integrations\DreamteckSplines_Integration and import.
 
 16. Open the scene: MMLCCore_ExampleScene_Splines and test the available splines (SplinePurple, SplineGreen or SplineYellow for example)
 
