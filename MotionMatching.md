@@ -8,7 +8,7 @@
 
 4. Install <b>Motion Matching for Unity (MxM)</b> from the Package Manager. MMU is the original package, it's now free on the assets store. Video tutorials are available here: https://www.youtube.com/@animationuprising7107
 
-And here is the user manual: [[MotionMatching.pdf]]
+And here is the user manual: [[MotionMatching]]
 	
 5. Install <b>Strider</b> (BUT skip the dependencies popup). This tool adds realism to the characters movement.
 
