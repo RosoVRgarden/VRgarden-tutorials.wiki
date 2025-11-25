@@ -6,13 +6,15 @@
 
 3. Install Collections to use with Jobs and Burst compiler (Unity Registry)
 
-4. Install <b>Motion Matching for Unity (MMU)</b> from the Package Manager. MMU is the original package, it's now free on the assets store. Video tutorials are available here: https://www.youtube.com/@animationuprising7107 
+4. Install <b>Motion Matching for Unity (MxM)</b> from the Package Manager. MMU is the original package, it's now free on the assets store. Video tutorials are available here: https://www.youtube.com/@animationuprising7107
+
+[[:File:MotionMatching.pdf]]
 	
-5. Install <b>Strider</b> (BUT skip the dependencies popup)
+5. Install <b>Strider</b> (BUT skip the dependencies popup). This tool adds realism to the characters movement.
 
 6. Go to Assets\Plugins\AnimationUprising\Strider\Integrations\StriderMxMIntegratio and import StriderBipedMxM integration
 
-7. Install <b>Motion-Matching Locomotion Controller (MMLC)</b> from the Package Manager
+7. Install <b>Motion-Matching Locomotion Controller (MMLC)</b> from the Package Manager. MMLC leverages the MxM asset along with several optional animation sets and integrations to provide realistic movements for your projects without having to learn how to configure motion matching yourself. Video tutorials are available here: https://www.youtube.com/results?search_query=Motion-Matching+Locomotion+Controller+(MMLC)
 
 8. Go to Assets\Plugins\Threepeat\MMCLocomotion\Integrations\Strider_Integration and click import to import MMCLocomotion/Strider integration
 
