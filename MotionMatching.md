@@ -6,7 +6,7 @@
 
 3. Install Collections to use with Jobs and Burst compiler (Unity Registry)
 
-4. Install <b><Motion Matching for Unity (MMU)</b> from the Package Manager
+4. Install <b>Motion Matching for Unity (MMU)</b> from the Package Manager. MMU is the original package, it's now free on the assets store. Video tutorials are available here: https://www.youtube.com/@animationuprising7107 
 	
 5. Install <b>Strider</b> (BUT skip the dependencies popup)
 
