@@ -3,11 +3,11 @@
 [Gaia Pro](https://assetstore.unity.com/packages/tools/terrain/gaia-pro-2023-terrain-scene-generator-263149) is Unity asset that offers a professional alternative to Unity Terrain which is optimised for terrain with water, sounds, flowers and trees. The setup is much easier than Unity Terrains and can lead to better results very quickly. The setup and the moficiation
 
 <p>Vocabulary</p>
-Stamper: a tools that helps you shape your terrain with mountains and valleys
+- Stamper: a tools that helps you shape your terrain with mountains and valleys
 
-Spawners: places resources such as textures, trees, terrain details (such as grass)
+- Spawners: places resources such as textures, trees, terrain details (such as grass)
 
-Biomes: the animal and plant life, soil properties and other natural elements that you would expect in an outdoors area according to its climate
+- Biomes: the animal and plant life, soil properties and other natural elements that you would expect in an outdoors area according to its climate
 
 1. Go to the Package Manager, download Gaia Pro and import in your project (URP).
 
