@@ -43,12 +43,12 @@ And here is the user manual: <a href="files/MotionMatching.pdf">Motion Matching<
 
 17. Click on PlayerCharacter > NG Character. Double click on NGInputScheme_SplineCinematic1 and choose a spline that you drag into Wanted Spline. See tutorials for more: https://www.youtube.com/results?search_query=MMLC+Dreamteck+Splines
 
-<p align="left"><img src="images/spline01.jpg"/></p>
+<p align="left"><img src="images/spline01.jpg" width="50%" height="50%"></p>
 
 If you can't find it, NGInputScheme_SplineCinematic1 is in Assets › Plugins > Threepeat › MMCLocomotion › Integrations › Splines.
 
-<p align="left"><img src="images/spline02.jpg"/></p>
+<p align="left"><img src="images/spline02.jpg" width="50%" height="50%"></p>
 
 18. Create your own spline, go to GameObject>3D Object>Spline Computer and drag it into the Wanted Spline to test. 
 
-<p align="left"><img src="images/spline03.jpg"/></p>
+<p align="left"><img src="images/spline03.jpg" width="50%" height="50%"></p>
