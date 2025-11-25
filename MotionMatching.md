@@ -41,7 +41,8 @@ And here is the user manual: <a href="files/MotionMatching.pdf">Motion Matching<
 
 16. Open the scene: MMLCCore_ExampleScene_Splines and test the available splines (SplinePurple, SplineGreen or SplineYellow for example)
 
-17. Click on PlayerCharacter > NG Character. Double click on NGInputScheme_SplineCinematic1 and choose a spline that you drag into Wanted Spline. See tutorials for more: https://www.youtube.com/results?search_query=MMLC+Dreamteck+Splines
+17. Click on PlayerCharacter > NG Character. 
+Double click on NGInputScheme_SplineCinematic1 and choose a spline that you drag into Wanted Spline. See tutorials for more: https://www.youtube.com/results?search_query=MMLC+Dreamteck+Splines
 
 <p align="left"><img src="images/spline01.jpg" width="50%" height="50%"></p>
 
