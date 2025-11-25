@@ -8,7 +8,7 @@
 
 * [[Basic Unity]]
 * [[Terrain]]
-* [[Gaia Pro]]
+* [[Gaia-Pro]]
 * [[Microverse]]
 * [[Realword Terrain]]
 * [[Light Basics]]
