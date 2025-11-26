@@ -1,6 +1,6 @@
 # VRgarden tutorials: climbable
 
-1. Introduction
+## 1. Introduction
 There are many ways of doing interaction with objects and the easiest is through the Direct Interactor (hand) and the Interactable (object) through the event system (select, hover, …). Sometimes, you want to use the joystick to do a specific interaction. It’s not recommended as it is confusing the user between the immersive interaction (diegetic) and the joystick interaction (non diegetic - the controllers are not in the scene, they are outside). However, for professional applications, it can be useful. Here are some information about the names of the controllers parts and how they can be used in Unity with minimal programming. 
 
 |Input Feature | Feature | Vive | Oculus | Unity (default)|
@@ -14,12 +14,15 @@ There are many ways of doing interaction with objects and the easiest is through
 |primary2DAxisClick	|Button	|Trackpad-Press	|Joystick-Press	|I/ Scale Toggle|
 |primary2DAxisTouch	|Axis	|Trackpad-Touch	|Joystick-Touch	|L/ Move|
 
+Note: I stands for XRI Interaction and L is stands for XRI Locomotion
 
-2. Coding Overview
+<p align="left"><img src="images/htcvive.png"/></p>
+
+## 2. Coding Overview
 
 **Button action (true / false)**
 
-```
+```C#
 public InputActionReference toggleReference = null;
 
 private void Awake(){
@@ -33,16 +36,16 @@ private void Toggle(InputAction.CallbackContext context){
 
 **Analog action (value)**
 
-```
+```C#
 public InputActionReference analogData = null;
 
 void Update()
 	float value = analogData.action.ReadValue<float>();
 ```
 
-3. Example: ToggleObject (Button)
+## 3. Example: ToggleObject (Button)
 
-```
+```C#
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -68,9 +71,9 @@ public class ToggleObjectExample: MonoBehaviour
 }
 ```
 
-4. Example: ColorObject (Analog)
+## 4. Example: ColorObject (Analog)
 
-```
+```C#
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
