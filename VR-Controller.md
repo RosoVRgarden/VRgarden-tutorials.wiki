@@ -5,16 +5,16 @@ There are many ways of doing interaction with objects and the easiest is through
 
 |Input Feature | Feature | Vive | Oculus | Unity (default)|
 | ------------ | ------- | ---- | ------ | -------------- |
-|trigger| Button / Axis	 | Trigger | Trigger	| I / Activate|
+|trigger| Button / Axis	 | Trigger | Trigger	| I/ Activate|
 |grip	|Button / Axis	|Grip	|Grip	|I/ Select|
 |primary Button	|Button	|System button	|Primary (X/A)|
 |secondary Button|	Button	|n/a	|Alternative (Y/B)|
 |gripButton |Button	|Grip Press	|Grip Press|
 |triggerButton	|Button	|Trigger Press	|Trigger Press|
-|primary2DAxisClick	|Button	|Trackpad-Press	|Joystick-Press	|I/ Scale Toggle|
+|primary2DAxisClick	|Button	|Trackpad-Press	|Joystick-Press	|I/ Scale I/Toggle|
 |primary2DAxisTouch	|Axis	|Trackpad-Touch	|Joystick-Touch	|L/ Move|
 
-Note: I stands for XRI Interaction and L is stands for XRI Locomotion
+Note: I stands for XRI Interaction and L  stands for XRI Locomotion
 
 <p align="left"><img src="images/htcvive.png"/></p>
 
@@ -49,7 +49,7 @@ void Update()
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine. InputSystem;
+using UnityEngine.InputSystem;
 	
 public class ToggleObjectExample: MonoBehaviour
 {
