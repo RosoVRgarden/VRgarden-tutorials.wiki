@@ -4,19 +4,23 @@
 * [[Unity 2022]]
 * [[Unity 6]]
 
-**Unity Tutorials**
-
+**Basic**
 * [[Basic Unity]]
+* [[Pivot]]
+* [[Sound]]
+
+**Terrain**
 * [[Terrain]]
 * [[Gaia-Pro]]
 * [[Microverse]]
 * [[Realword Terrain]]
+* [[Water]]
+
+**Light**
 * [[Light Basics]]
 * [[Light Indoor]]
 * [[Light Emissive]]
 * [[Decal]]
-* [[Pivot]]
-* [[Sound]]
 
 **VR Tutorials**
 * [[VR Climbable]]
