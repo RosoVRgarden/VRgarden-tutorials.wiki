@@ -17,9 +17,9 @@ There are many ways of doing interaction with objects and the easiest is through
 
 2. Coding Overview
 
-*Button action (true / false)*
+**Button action (true / false)**
 
-...
+```
 public InputActionReference toggleReference = null;
 
 private void Awake(){
@@ -29,20 +29,20 @@ private void Awake(){
 private void Toggle(InputAction.CallbackContext context){
 	action
 }
-...	
+```	
 
-*Analog action (value)*
+**Analog action (value)**
 
-...
+```
 public InputActionReference analogData = null;
 
 void Update()
 	float value = analogData.action.ReadValue<float>();
-...
+```
 
 3. Example: ToggleObject (Button)
 
-...
+```
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -66,11 +66,11 @@ public class ToggleObjectExample: MonoBehaviour
 
 	}
 }
-...
+```
 
 4. Example: ColorObject (Analog)
 
-,,,
+```
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -98,4 +98,4 @@ public class ColorObject : MonoBehaviour
         meshRenderer.material.color = new Color(value, value, value);
     }
 }
-...
+```
