@@ -5,29 +5,89 @@
 |Input Feature | Feature | Vive | Oculus | Unity (default)|
 | ------------ | ------- | ---- | ------ | -------------- |
 |trigger| Button / Axis	 | Trigger | Trigger	| I / Activate|
+|grip	|Button / Axis	|Grip	|Grip	|I/ Select|
+|primary Button	|Button	|System button	|Primary (X/A)|
+|secondary Button|	Button	|n/a	|Alternative (Y/B)|
+|gripButton |Button	|Grip Press	|Grip Press|
+|triggerButton	|Button	|Trigger Press	|Trigger Press|
+|primary2DAxisClick	|Button	|Trackpad-Press	|Joystick-Press	|I/ Scale Toggle|
+|primary2DAxisTouch	|Axis	|Trackpad-Touch	|Joystick-Touch	|L/ Move|
 
-<p align="left"><img src="images/climbable1.jpg"/></p>
 
-2. The ladder is organised of 5 parts, the left side, the right side, the handles and the top handle. It’s important that every parts can be accessed individually and are organised in groups of parents / children.
+2. Coding Overview
 
-<p align="left"><img src="images/climbable2.jpg"/> <img src="images/climbable3.jpg"/></p>
+*Button action (true / false)*
 
-3. The Handles (Climbable) is the parent that contains all the handles. On this object, you will add the Climb Interactable componenent. Only the Y movement is allowed and the collider is set yo volume. Finally, drag the <b>XR Interaction Manager</b> from the hierarchy to the Interaction Manager space
+public InputActionReference toggleReference = null;
 
-<p align="left"><img src="images/climbable4.jpg"/></p>
+private void Awake(){
+		toggleReference.action.started += Toggle;
+}
 
-4. For every handles, make sure that you add a capsule collider (and remove the mesh collider if there is one already).
+private void Toggle(InputAction.CallbackContext context){
+	action
+}
+	
+*Analog action (value)*
 
-<p align="left"><img src="images/climbable5.jpg"/></p>
+public InputActionReference analogData = null;
 
-5. In the XR Origin of your project, create an empty game object and add the <b>Climb Provider </b>component that allows every movement direction (x,y,z).
+void Update()
+float value = analogData.action.ReadValue<float>();
 
-<p align="left"><img src="images/climbable6.jpg"/></p>
+3. Example: ToggleObject (Button)
 
-6. For a ladder, it’s important to extend it as a separate object (the top handle) so the user can move away from it. It doesn’t look very good but it is important for the correct use of VR. Also, you will need to activate the climb settings override on this particular area to allow Y movement (going up/down) but also the Z movement so the user can move back and forward and move onto a platform, for example.
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine. InputSystem;
+	
+public class ToggleObjectExample: MonoBehaviour
+{
+	public InputActionReference toggleReference = null;
 
-<p align="left"><img src="images/climbable7.jpg"/></p>
+	private void Awake(){
+		toggleReference.action.started += Toggle;
+	}
 
-7. Designing the VR ladder. Although the ladder seems to only fulfil a technical requirement, there are existing design that might be interesting to copy. This is one is from the TV series Hannibal (2013-2015).
+	private void OnDestroy (){
+		toggleReference.action.started -= Toggle;
+	}
 
-<p align="left"><img src="images/climbable8.png"/></p>
+	private void Toggle(InputAction.CallbackContext context) {
+			bool isActive = !gameObject.activeSelf;
+			gameObject.SetActive(isActive);
+
+	}
+}
+
+4. Example: ColorObject (Analog)
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class ColorObject : MonoBehaviour
+{
+
+    public InputActionReference colorReference = null;
+    private MeshRenderer meshRenderer = null;
+
+    void Awake()
+    {
+        meshRenderer = GetComponent<MeshRenderer>();
+    }
+
+    void Update()
+    {
+        float value = colorReference.action.ReadValue<float>();
+        UpdateColor(value);
+    }
+
+    void UpdateColor(float value)
+    {
+        meshRenderer.material.color = new Color(value, value, value);
+    }
+}
+
