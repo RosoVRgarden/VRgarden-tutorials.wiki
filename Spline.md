@@ -28,4 +28,4 @@
 
 For more information, watch the excellent tutorial on Spline by the Unity team. 
 
-[Spline Package] https://www.youtube.com/watch?v=IJbH5OZa_is
+[Spline Package] (https://www.youtube.com/watch?v=IJbH5OZa_is)
