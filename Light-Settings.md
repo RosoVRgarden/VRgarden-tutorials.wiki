@@ -12,7 +12,7 @@ Controls how baked lighting works with dynamic objects.
 	•	Good for scenes with moving lights
 	•	Moderate cost
 
-### Shadowmask
+### Shadowmask (recommended)
 	•	Mixed lights contribute baked shadows at distance
 	•	Real-time shadows close to the camera
 	•	Best compromise for large dynamic environments
