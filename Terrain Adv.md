@@ -8,7 +8,7 @@ Here are a three important parameters to remember: heightmap resolution (resolut
 
 Controls the resolution of the terrain shape itself (its hills, cliffs, depressions, etc.). The heightmap is a 2D grid of elevation values, each pixel represents a height sample.
 
-	•	High res. → more vertices → smoother, more detailed terrain geometry
+	•	Higher res. → more vertices → smoother, more detailed terrain geometry
 	•	Lower res. → blocky terrain, large steps between heights, lowres holes
 
 Example: A heightmap resolution 513 means a grid of 513×513 height samples, the mesh produced will have 512×512 quads. 512 is not a great resolution but it is better for VR.
