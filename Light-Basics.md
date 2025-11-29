@@ -1,5 +1,7 @@
 # VRgarden tutorials: Light recipe - Building and Environment
 
+For a good tutorial, see [Realistic Lighting in Unity!](https://www.youtube.com/watch?v=zmF29YGEMUU)
+
 1. When you import an asset, select the ‘Generate UV’ in the import tab.
 
 2. Once the building is imported and in the scene, go to the inspector and click on the arrow next to Static, choose Contribute GI and Reflection Probe Static. By doing so, you will allow the light of your building to be ‘baked’ with the texture in order to optimise the lighting.
