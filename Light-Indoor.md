@@ -1,6 +1,6 @@
 # VRgarden tutorials: Indoor Lighting (Pack Gesta project)
 
-1. Create a new project using the 3D URP template.<span class="Apple-converted-space"> </span></p>
+1. This tutorial is based on Guruz's tutorial called [Interior Lighting URP] (https://www.youtube.com/watch?v=WFye3k4bvEc). Create a new project using the Universal 3D template (URP).
 
 2. Go to the Asset Store and get the [Pack Gesta](https://assetstore.unity.com/packages/3d/props/furniture/pack-gesta-furniture-1-28237?aid=1011ld79j&amp;utm_campaign=unity_affiliate&amp;utm_medium=affiliate&amp;utm_source=partnerize-linkmaker">https://assetstore.unity.com/packages/3d/props/furniture/pack-gesta-furniture-1-28237?aid=1011ld79j&amp;utm_campaign=unity_affiliate&amp;utm_medium=affiliate&amp;utm_source=partnerize-linkmaker) (free)
 
