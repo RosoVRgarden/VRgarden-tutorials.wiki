@@ -44,10 +44,10 @@ Affects: distant terrain appearance, rendering performance at far distance
 | Setting | Unity Default | Meaning|
 | ------- | ------------- | -------|
 |Heightmap Resolution | 513 | medium density|
-|Control Texture Resolution (Splatmap) | 512 | Medium-resolution texture painting|
-|Base Texture Resolution | 1024 | Sharp distant terrain|
-|Detail Resolution | 1024 | Grass/detail density|
-|Detail Resolution Per Patch | 32 | Detail pixels per patch|
-| Alpha Map Resolution | 512 | Same as control texture resolution|
+|Control Texture Resolution (Splatmap) | 512 | medium-resolution texture painting|
+|Base Texture Resolution | 1024 | sharp distant terrain|
+|Detail Resolution | 1024 | grass/detail density|
+|Detail Resolution Per Patch | 32 | detail pixels per patch|
+| Alpha Map Resolution | 512 | same as control texture resolution|
 
 
