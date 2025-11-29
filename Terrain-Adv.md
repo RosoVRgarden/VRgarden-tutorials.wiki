@@ -31,7 +31,7 @@ Here are a the main parameters: heightmap resolution (resolution of the terrain)
 
 <p align="left"><img src="images/teradv03.jpg"/></p>
 
-1. Heightmap resolution
+### Heightmap resolution
 
 Controls the resolution of the terrain shape itself (its hills, cliffs, depressions, etc.). The heightmap is a 2D grid of elevation values, each pixel represents a height sample.
 
@@ -46,7 +46,7 @@ Affects: physical shape (mesh) of the terrain, holes resolution, performance
 
 _Figure. From left to right: 513, 1025, 2049_
 
-2. Control texture resolution (or splatmap resolution)
+### Control texture resolution (or splatmap resolution)
 
 Controls how precisely you can paint textures onto the terrain. When you paint textures (grass texture here, mud texture there), those painted “maps” are encoded into control textures. Each pixel in the control texture says how different terrain layers blend.
 
@@ -57,7 +57,7 @@ Example: a control texture resolution 1024 means a 1024×1024 map for painting t
 
 Affects: Texture painting detail, sharpness of transitions between layers, size of brush strokes when painting
 
-3. Base texture resolution (basemap resolution)
+### Base texture resolution (basemap resolution)
 
 Controls the low-detail fallback texture Unity uses when the terrain is far away. At long distances, Unity replaces detailed splatmaps with a single baked “base map”, this is a simplified composite texture for performance.
 
