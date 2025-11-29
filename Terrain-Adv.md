@@ -43,6 +43,7 @@ Example: A heightmap resolution 513 means a grid of 513×513 height samples (or 
 Affects: physical shape (mesh) of the terrain, holes resolution, performance
 
 <p align="left"><img src="images/teradv04.jpg"/></p>
+
 _Figure: From left to right. 513, 1025, 2049_
 
 2. Control texture resolution (or splatmap resolution)
