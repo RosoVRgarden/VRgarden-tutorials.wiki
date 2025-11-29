@@ -1,5 +1,7 @@
 # VRgarden tutorials: Light Settings
 
+Here is a good tutorial on [Lightmapping](https://www.youtube.com/watch?v=Dv2CtcvkA4Q)
+
 ## Mixed Lighting
 
 Controls how baked lighting works with dynamic objects.
