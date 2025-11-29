@@ -24,16 +24,16 @@ The important settings are a direct samples, indirect samples, environmental sam
 
 Number of rays used for direct lighting. Affects the clarity of baked shadows from static lights.
 
-• 32–64 is enough for most projects
-• Increase if you see noise in baked shadows
+	•	32–64 is enough for most projects
+	•	Increase if you see noise in baked shadows
 
 2. Indirect Samples
 
 Number of rays used to compute bounced light (Low = noisy / High = smooth)
 
-• VR/mobile: 32–128
-• PC: 256–512
-• High-end: 500–2000+
+	•	VR/mobile: 32–128
+	•	PC: 256–512
+	•	High-end: 500–2000+
 
 3. Environment Samples
 
@@ -43,8 +43,7 @@ Typical values 32–128.
 4. Bounces
 
 Number of indirect light bounces. More bounces = more realistic global illumination.
-2–4 is usually enough.
-5–10 for interiors with bright walls.
+2–4 is usually enough, 5–10 for interiors with bright walls.
 
 In VR, a value around 2–3 is usually sufficient for performance.
 
@@ -54,9 +53,9 @@ Number of texels per meter for baked lighting. Higher resolution means sharper b
 
 Typical values:
 
-• VR or mobile: 20–40 texels per meter
-• PC/console: 40–60
-• High-end close-up interior: 80–120
+	•	VR or mobile: 20–40 texels per meter
+	•	PC/console: 40–60
+	•	High-end close-up interior: 80–120
 
 Lightmap Padding
 
@@ -67,15 +66,15 @@ Max Lightmap Size
 The resolution of each lightmap texture. Larger maps mean fewer maps but more memory per map.
 Common values:
 
-• 1024 or 2048 for VR/high performance
-• 4096 for large scenes with high detail
+	•	1024 or 2048 for VR/high performance
+	•	4096 for large scenes with high detail
 
 **Ambient Occlusion**
 
 Adds per-vertex or per-texel AO to the lightmap.
 
-• Factor = AO intensity
-• Max distance = range of AO shadowing
+	•	Factor = AO intensity
+	•	ax distance = range of AO shadowing
 
 AO in the lightmap adds depth but can be overdone easily.
 
