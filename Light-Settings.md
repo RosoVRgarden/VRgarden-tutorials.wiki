@@ -4,6 +4,8 @@
 
 Controls how baked lighting works with dynamic objects.
 
+<p align="left"><img src="images/scene.jpg"/></p>
+
 ### Baked indirect
 	•	Direct lighting is real time
 	•	Indirect GI is baked
