@@ -11,7 +11,7 @@ Controls the resolution of the terrain shape itself (its hills, cliffs, depressi
 	•	Higher res. → more vertices → smoother, more detailed terrain geometry
 	•	Lower res. → blocky terrain, large steps between heights, lowres holes
 
-Example: A heightmap resolution 513 means a grid of 513×513 height samples, the mesh produced will have 512×512 quads. 512 is not a great resolution but it is better for VR.
+Example: A heightmap resolution 513 means a grid of 513×513 height samples (or 512×512 quads meshes). 512 is not a great resolution but it is better for VR.
 
 Affects: physical shape (mesh) of the terrain, holes resolution, performance
 
