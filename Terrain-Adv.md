@@ -2,9 +2,13 @@
 
 There are many parameters to consider with terrains and best practice when you work with them in a VR project. You will find those parameters in the Terrain Settings.
 
+<p align="left"><img src="images/teradv01.jpg"/></p>
+
 ## The mesh resolution
 
 The first settings relate to the mesh resolution: width, length and height of the terrain but also the **detail resolution per patch** and the **detail resolution**.
+
+<p align="left"><img src="images/teradv02.jpg"/></p>
 
 In terrains, Unity does not render every pixel individually. Instead, it groups detail pixels into patches, each drawn as one batch.
 
@@ -12,7 +16,7 @@ Detail Resolution Per Patch controls the size of each patch. Either 16, 32 (PC V
 
 The Detail Resolution determine how dense the grass/detail map is. The terrain stores all grass and small detail objects (not trees) in a 2D texture called the detail map and this map defines where grass appears. A detail Resolution = 512 means the terrain has a 512×512 detail map.
 
-How the two work together?
+**How the two work together?**
 
 If terrain detail resolution = 512 and detail per patch = 32: 
 - 512 ÷ 32 = 16 patches across the terrain
@@ -25,6 +29,8 @@ Decrease the resolution and increase patch size → very few patches → higher 
 
 Here are a the main parameters: heightmap resolution (resolution of the terrain), control texture resolution (texture painting detail) and base texture (far away terrain).
 
+<p align="left"><img src="images/teradv03.jpg"/></p>
+
 1. Heightmap resolution
 
 Controls the resolution of the terrain shape itself (its hills, cliffs, depressions, etc.). The heightmap is a 2D grid of elevation values, each pixel represents a height sample.
@@ -35,6 +41,10 @@ Controls the resolution of the terrain shape itself (its hills, cliffs, depressi
 Example: A heightmap resolution 513 means a grid of 513×513 height samples (or 512×512 quads meshes). 512 is not a great resolution but it is better for VR.
 
 Affects: physical shape (mesh) of the terrain, holes resolution, performance
+
+<p align="left"><img src="images/teradv04.jpg"/></p>
+
+From left to right. 513, 1025, 2049
 
 2. Control texture resolution (or splatmap resolution)
 
