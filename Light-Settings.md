@@ -1,0 +1,113 @@
+# VRgarden tutorials: Light Settings
+
+## Mixed Lighting
+
+Controls how baked lighting works with dynamic objects.
+
+### Baked indirect
+	•	Direct lighting is real time
+	•	Indirect GI is baked
+	•	Good for scenes with moving lights
+	•	Moderate cost
+
+### Shadowmask
+	•	Mixed lights contribute baked shadows at distance
+	•	Real-time shadows close to the camera
+	•	Best compromise for large dynamic environments
+
+
+## Lightmapping Settings
+
+The important settings are a direct samples, indirect samples, environmental samples, bounces (min-max).
+
+1. Direct Samples
+
+Number of rays used for direct lighting. Affects the clarity of baked shadows from static lights.
+
+• 32–64 is enough for most projects
+• Increase if you see noise in baked shadows
+
+2. Indirect Samples
+
+Number of rays used to compute bounced light (Low = noisy / High = smooth)
+
+• VR/mobile: 32–128
+• PC: 256–512
+• High-end: 500–2000+
+
+3. Environment Samples
+
+Used for sampling the skybox/environment lighting. Higher values reduce noise.
+Typical values 32–128.
+
+4. Bounces
+
+Number of indirect light bounces. More bounces = more realistic global illumination.
+2–4 is usually enough.
+5–10 for interiors with bright walls.
+
+In VR, a value around 2–3 is usually sufficient for performance.
+
+**Lightmap Resolution and Padding**
+
+Number of texels per meter for baked lighting. Higher resolution means sharper baked shadows and GI detail, but higher memory and longer bake times.
+
+Typical values:
+
+• VR or mobile: 20–40 texels per meter
+• PC/console: 40–60
+• High-end close-up interior: 80–120
+
+Lightmap Padding
+
+Spacing between objects in the lightmap atlas. Higher padding helps avoid light bleeding, especially for emissive or bright surfaces: 2–4 is typical.
+
+Max Lightmap Size
+
+The resolution of each lightmap texture. Larger maps mean fewer maps but more memory per map.
+Common values:
+
+• 1024 or 2048 for VR/high performance
+• 4096 for large scenes with high detail
+
+**Ambient Occlusion**
+
+Adds per-vertex or per-texel AO to the lightmap.
+
+• Factor = AO intensity
+• Max distance = range of AO shadowing
+
+AO in the lightmap adds depth but can be overdone easily.
+
+**Compression**
+
+Lightmaps are often stored in compressed formats (BC6H for HDR).
+
+Compression saves memory but may soften some lighting details. Usually safe to leave on.
+
+**Lightmap Parameters** (advanced profiles)
+
+This is a special asset that stores detailed bake settings:
+
+• Backface tolerance
+• Antialiasing
+• Modelling tolerance
+• Pushoff
+• Filtering (Gaussian or A-trous)
+
+You can assign different parameters to different objects (for example, high quality for walls, low quality for small props).
+
+## What is baked? What stays real time?
+
+Baked (lightmap):
+• Indirect light
+• Bounce light
+• Soft shadows
+• Occlusion
+• Emissive light
+• Static light contributions
+
+Real time:
+• Moving lights
+• Moving objects
+• Real-time shadows (depending on shadowmask/subtractive mode)
