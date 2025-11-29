@@ -47,7 +47,7 @@ Number of indirect light bounces. More bounces = more realistic global illuminat
 
 In VR, a value around 2–3 is usually sufficient for performance.
 
-**Lightmap Resolution and Padding**
+## Lightmap Resolution and Padding
 
 Number of texels per meter for baked lighting. Higher resolution means sharper baked shadows and GI detail, but higher memory and longer bake times.
 
