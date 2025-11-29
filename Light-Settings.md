@@ -20,14 +20,14 @@ Controls how baked lighting works with dynamic objects.
 
 The important settings are a direct samples, indirect samples, environmental samples, bounces (min-max).
 
-1. Direct Samples
+**1. Direct Samples**
 
 Number of rays used for direct lighting. Affects the clarity of baked shadows from static lights.
 
 	•	32–64 is enough for most projects
 	•	Increase if you see noise in baked shadows
 
-2. Indirect Samples
+**2. Indirect Samples**
 
 Number of rays used to compute bounced light (Low = noisy / High = smooth)
 
@@ -35,12 +35,12 @@ Number of rays used to compute bounced light (Low = noisy / High = smooth)
 	•	PC: 256–512
 	•	High-end: 500–2000+
 
-3. Environment Samples
+**3. Environment Samples**
 
 Used for sampling the skybox/environment lighting. Higher values reduce noise.
 Typical values 32–128.
 
-4. Bounces
+**4. Bounces**
 
 Number of indirect light bounces. More bounces = more realistic global illumination.
 2–4 is usually enough, 5–10 for interiors with bright walls.
