@@ -99,14 +99,14 @@ You can assign different parameters to different objects (for example, high qual
 ## What is baked? What stays real time?
 
 Baked (lightmap):
-• Indirect light
-• Bounce light
-• Soft shadows
-• Occlusion
-• Emissive light
-• Static light contributions
+- Indirect light
+- Bounce light
+- Soft shadows
+- Occlusion
+- Emissive light
+-Static light contributions
 
 Real time:
-• Moving lights
-• Moving objects
-• Real-time shadows (depending on shadowmask/subtractive mode)
+- Moving lights
+- Moving objects
+- Real-time shadows (depending on shadowmask/subtractive mode)
