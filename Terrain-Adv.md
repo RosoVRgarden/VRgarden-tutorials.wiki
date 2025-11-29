@@ -62,6 +62,8 @@ Affects: distant terrain appearance, rendering performance at far distance
 
 | Setting | Unity Default | Meaning|
 | ------- | ------------- | -------|
+|Detail Resolution Per Patch| 32 | patch is 32×32 detail pixels|
+|Detail Resolution|512|512×512 detail map|
 |Heightmap Resolution | 513 | medium density|
 |Control Texture Resolution (Splatmap) | 512 | medium-resolution texture painting|
 |Base Texture Resolution | 1024 | sharp distant terrain|
