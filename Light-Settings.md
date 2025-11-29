@@ -51,9 +51,7 @@ In VR, a value around 2–3 is usually sufficient for performance.
 
 ## Lightmap Resolution and Padding
 
-Number of texels per meter for baked lighting. Higher resolution means sharper baked shadows and GI detail, but higher memory and longer bake times.
-
-Typical values:
+Number of texels per meter for baked lighting. Higher resolution means sharper baked shadows and GI detail, but higher memory and longer bake times. Typical values:
 
 	•	VR or mobile: 20–40 texels per meter
 	•	PC/console: 40–60
@@ -71,20 +69,16 @@ Common values:
 	•	1024 or 2048 for VR/high performance
 	•	4096 for large scenes with high detail
 
-**3. Ambient Occlusion**
+**3. Ambient Occlusion (AO)**
 
-Adds per-vertex or per-texel AO to the lightmap.
+Adds per-vertex or per-texel AO to the lightmap. AO in the lightmap adds depth but can be overdone easily.
 
 	•	Factor = AO intensity
 	•	ax distance = range of AO shadowing
 
-AO in the lightmap adds depth but can be overdone easily.
-
 **4. Compression**
 
-Lightmaps are often stored in compressed formats (BC6H for HDR).
-
-Compression saves memory but may soften some lighting details. Usually safe to leave on.
+Lightmaps are often stored in compressed formats (BC6H for HDR). Compression saves memory but may soften some lighting details. Usually safe to leave on.
 
 **5. Lightmap Parameters** (advanced profiles)
 
