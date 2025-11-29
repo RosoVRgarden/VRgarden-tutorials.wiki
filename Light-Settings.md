@@ -82,15 +82,7 @@ Lightmaps are often stored in compressed formats (BC6H for HDR). Compression sav
 
 **5. Lightmap Parameters** (advanced profiles)
 
-This is a special asset that stores detailed bake settings:
-
-• Backface tolerance
-• Antialiasing
-• Modelling tolerance
-• Pushoff
-• Filtering (Gaussian or A-trous)
-
-You can assign different parameters to different objects (for example, high quality for walls, low quality for small props).
+This is a special asset that stores detailed bake settings such as backface tolerance, antialiasing, modelling tolerance, pushoff, filtering (Gaussian or A-trous). You can assign different parameters to different objects (for example, high quality for walls, low quality for small props).
 
 ## What is baked? What stays real time?
 
