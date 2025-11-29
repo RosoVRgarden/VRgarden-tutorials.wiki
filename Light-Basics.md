@@ -41,6 +41,4 @@ In the Environment tab, you can also activate the fog for the scene. Don’t for
 <p align="left"><img src="images/light05.jpg"/></p>
 
 9. Global Volume (postproduction effects)
-If you are using the ROSO template, it should be installed already. Otherwise, right-click in the hierarchy search for Volume &gt; Global Volume.
-Create a new profile
-Add Override to add effects such as Tone-mapping (film effect: ACES), Bloom and Vignette
+If you are using the VRgarden template, it should be installed already. Otherwise, right-click in the hierarchy search for Volume &gt; Global Volume. Create a new profile then add Override to add effects such as Tone-mapping (film effect: ACES), Bloom or Vignette.
