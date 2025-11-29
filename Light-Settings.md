@@ -57,11 +57,11 @@ Typical values:
 	•	PC/console: 40–60
 	•	High-end close-up interior: 80–120
 
-Lightmap Padding
+**1. Lightmap Padding**
 
 Spacing between objects in the lightmap atlas. Higher padding helps avoid light bleeding, especially for emissive or bright surfaces: 2–4 is typical.
 
-Max Lightmap Size
+**2. Max Lightmap Size**
 
 The resolution of each lightmap texture. Larger maps mean fewer maps but more memory per map.
 Common values:
@@ -69,7 +69,7 @@ Common values:
 	•	1024 or 2048 for VR/high performance
 	•	4096 for large scenes with high detail
 
-**Ambient Occlusion**
+**3. Ambient Occlusion**
 
 Adds per-vertex or per-texel AO to the lightmap.
 
@@ -78,13 +78,13 @@ Adds per-vertex or per-texel AO to the lightmap.
 
 AO in the lightmap adds depth but can be overdone easily.
 
-**Compression**
+**4. Compression**
 
 Lightmaps are often stored in compressed formats (BC6H for HDR).
 
 Compression saves memory but may soften some lighting details. Usually safe to leave on.
 
-**Lightmap Parameters** (advanced profiles)
+**5. Lightmap Parameters** (advanced profiles)
 
 This is a special asset that stores detailed bake settings:
 
