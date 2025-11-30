@@ -1,6 +1,6 @@
 # VRgarden tutorials: Realistic Lighting (Archviz 6)
 
-This tutorial is based on Sykoo's tutorial called [Realistic Lighting](https://www.youtube.com/watch?v=zmF29YGEMUU) that uses Archviz 6. You can download from the package manager. 
+This tutorial is based on Sykoo's tutorial called [Realistic Lighting](https://www.youtube.com/watch?v=zmF29YGEMUU) that uses Archviz 6. You can download most of the Archviz from the package manager. 
 
 <p align="left"><img src="images/realight01.jpg"/></p>
 
