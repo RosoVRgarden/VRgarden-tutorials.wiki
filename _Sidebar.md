@@ -29,7 +29,7 @@
 **VR Tutorials**
 * [[VR Climbable]]
 * [[VR Builder]]
-* [[VR-Controller]]
+* [[Controllers]]
 
 **Animation**
 * [[Mixamo]]
