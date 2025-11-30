@@ -21,7 +21,8 @@
 **Light**
 * [[Light Basics]]
 * [[Light Indoor]]
-* [[Light-Settings]]
+* [[Light Realistic]]
+* [[Light Settings]]
 * [[Light Emissive]]
 * [[Decal]]
 
