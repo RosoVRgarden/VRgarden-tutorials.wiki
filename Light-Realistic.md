@@ -6,19 +6,19 @@ This tutorial is based on Sykoo's tutorial called [Realistic Lighting](https://w
 
 1. A useful tip is to start from scratch so you can understand the influence of each light and how they interact with one another. Begin by removing all lighting, including the directional light and any environmental lighting such as the skybox. 
 
-2. Light Setting > Start with the directional light. Play with the rotations X/Y. 
+2. Light Setting > Start with the directional light. Play with the rotations X/Y: rotating around X tilts the sun up/down and rotating around Y rotates it horizontally (east/west). 
 
 <p align="left"><img src="images/realight02.jpg" width = 50%></p>
 
-3. Go to Window > Rendering > Lighting. 
+3. Go to Window > Rendering > Lighting to add the Lighting tab next to the inspector. 
 
 <p align="left"><img src="images/realight03.jpg" width = 50%></p>
 
-In the Environment tab, change the Environment Lighting to Color and Environment Reflections to Skybox (for example). 
+In the Environment tab, change the Environment Lighting to Color and Environment Reflections to Skybox or let them both on Skybox, see the impact of one or another.
 
 <p align="left"><img src="images/realight04.jpg"width = 50%></p>
 
-4. Turn the object to static.
+4. Turn the object to static, you can specifically choose the Global Illumination setting.
 
 <p align="left"><img src="images/realight05.jpg" width = 50%></p>
 
