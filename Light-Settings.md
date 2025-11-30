@@ -1,6 +1,6 @@
 # VRgarden tutorials: Light Settings
 
-If you are new to the light settings, have a look at the following tutorial [Lightmapping](https://www.youtube.com/watch?v=Dv2CtcvkA4Q). For a more advanced perspective, have a look at this tutorial on [Realistic Lighting](https://www.youtube.com/watch?v=zmF29YGEMUU) that uses Archviz 6.
+If you are new to the light settings, have a look at the following tutorial [Lightmapping](https://www.youtube.com/watch?v=Dv2CtcvkA4Q).
 
 ## Mixed Lighting
 
