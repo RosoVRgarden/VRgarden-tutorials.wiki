@@ -1,4 +1,4 @@
-# VRgarden tutorials: Terrain
+# VRgarden tutorials: Terrain Advanced
 
 There are many parameters to consider with terrains and best practice when you work with them in a VR project. You will find those parameters in the Terrain Settings.
 
