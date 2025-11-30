@@ -18,7 +18,7 @@ In the Environment tab, change the Environment Lighting to Color and Environment
 
 <p align="left"><img src="images/realight04.jpg"width = 50%></p>
 
-4. Turn the object to static, you can specifically choose the Global Illumination setting.
+4. Turn the object to static, you can specifically choose Contribute GI to contribute to the Global Illumination.
 
 <p align="left"><img src="images/realight05.jpg" width = 50%></p>
 
