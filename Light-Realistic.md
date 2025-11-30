@@ -22,13 +22,13 @@ In the Environment tab, change the Environment Lighting to Color and Environment
 
 <p align="left"><img src="images/realight05.jpg" width = 50%></p>
 
-5. In the Scene tab, turn on the Realtime Global Illumination and click generate lighting.
+5. In the Scene tab, turn on the **Realtime Global Illumination** and click generate lighting.
 
 <p align="left"><img src="images/realight06.jpg"width = 50% ></p>
 
-<p align="left"><img src="images/realight07.jpg"/></p>
+<p align="left"><img src="images/realight07.jpg" width = 50%></p>
 
-6. If you have windows or reflexive objects (metal), add some reflexive probes to improve the reflexion on these objects. Make sure they are set to realtime. Place them close to these 
+6. If you have windows or reflexive objects (metal), add some **reflexive probes** to improve the reflexion on these objects. Make sure they are set to realtime (or bake if you use bake instead). Place them close to these 
 
 <p align="left"><img src="images/realight08.jpg"/></p>
 
