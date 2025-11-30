@@ -2,29 +2,29 @@
 
 This tutorial is based on Sykoo's tutorial called [Realistic Lighting](https://www.youtube.com/watch?v=zmF29YGEMUU) that uses Archviz 6. You can download most of the Archviz from the package manager. 
 
-<p align="left"><img src="images/realight01.jpg" width = 50%></p>
+<p align="left"><img src="images/realight01.jpg"></p>
 
 1. A useful tip is to start from scratch so you can understand the influence of each light and how they interact with one another. Begin by removing all lighting, including the directional light and any environmental lighting such as the skybox. 
 
 2. Light Setting > Start with the directional light. Play with the rotations X/Y. 
 
-<p align="left"><img src="images/realight02.jpg"/></p>
+<p align="left"><img src="images/realight02.jpg" width = 50%></p>
 
 3. Go to Window > Rendering > Lighting. 
 
-<p align="left"><img src="images/realight03.jpg"/></p>
+<p align="left"><img src="images/realight03.jpg" width = 50%></p>
 
 In the Environment tab, change the Environment Lighting to Color and Environment Reflections to Skybox (for example). 
 
-<p align="left"><img src="images/realight04.jpg"/></p>
+<p align="left"><img src="images/realight04.jpg"width = 50%></p>
 
 4. Turn the object to static.
 
-<p align="left"><img src="images/realight05.jpg"/></p>
+<p align="left"><img src="images/realight05.jpg" width = 50%></p>
 
 5. In the Scene tab, turn on the Realtime Global Illumination and click generate lighting.
 
-<p align="left"><img src="images/realight06.jpg"/></p>
+<p align="left"><img src="images/realight06.jpg"width = 50% ></p>
 
 <p align="left"><img src="images/realight07.jpg"/></p>
 
