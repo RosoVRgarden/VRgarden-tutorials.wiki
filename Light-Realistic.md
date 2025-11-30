@@ -42,7 +42,7 @@ In the Environment tab, change the Environment Lighting to Color and Environment
 
 9. ... go to the **Project Settings > Graphics**. Double click on **URP-HighFidelity** and you will get to the settings. Here you can find the **Depth and Opaque texture** which are useful with certain plugins such as water plugins.
 
-<p align="left"><img src="images/realight11.jpg" width = 50%></p>
+<p align="left"><img src="images/realight11.jpg"></p>
 
 <p align="left"><img src="images/realight12.jpg" width = 50%></p>
 
