@@ -22,7 +22,7 @@ In the Environment tab, change the Environment Lighting to Color and Environment
 
 <p align="left"><img src="images/realight05.jpg" width = 50%></p>
 
-5. In the Scene tab, turn on the **Realtime Global Illumination** and click generate lighting.
+5. In the Scene tab, turn on the **Realtime Global Illumination** and click generate lighting (alternatively, you can use Bake Global Illumination to have better results but it takes more time)
 
 <p align="left"><img src="images/realight06.jpg"width = 50% ></p>
 
@@ -30,26 +30,26 @@ In the Environment tab, change the Environment Lighting to Color and Environment
 
 6. If you have windows or reflexive objects (metal), add some **reflexive probes** to improve the reflexion on these objects. Make sure they are set to realtime (or bake if you use bake instead). Place them close to these 
 
-<p align="left"><img src="images/realight08.jpg"/></p>
+<p align="left"><img src="images/realight08.jpg" width = 50%></p>
 
-7. In the Global Volume, add tonemapping, bloom and shadows midtone (use Add Override).
+7. In the Global Volume, add tonemapping, bloom and shadows midtone (use **Add Override**).
 
-<p align="left"><img src="images/realight09.jpg"/></p>
+<p align="left"><img src="images/realight09.jpg" width = 50%></p>
 
-8. Ambient Occlusion. The AO setting is slighly more difficult to setup. You either can go to the Assets > Settings or... 
+8. Ambient Occlusion. The AO setting is slighly more difficult to setup than in previous versions of Unity such as the one explained in the tutorial. You either can go to the **Assets > Settings > URP-HighFidelity-Renderer** or... 
 
-<p align="left"><img src="images/realight10.jpg"/></p>
+<p align="left"><img src="images/realight10.jpg" width = 50%></p>
 
-9. ... Or go to the Project Settings > Graphics. Double click on URP-HighFidelity and you will get to the settings. Here you can find the Depth and Opaque texture which are useful with certain plugins such as water plugins.
+9. ... go to the **Project Settings > Graphics**. Double click on **URP-HighFidelity** and you will get to the settings. Here you can find the **Depth and Opaque texture** which are useful with certain plugins such as water plugins.
 
-<p align="left"><img src="images/realight11.jpg"/></p>
+<p align="left"><img src="images/realight11.jpg" width = 50%></p>
 
-<p align="left"><img src="images/realight12.jpg"/></p>
+<p align="left"><img src="images/realight12.jpg" width = 50%></p>
 
-10. Double click on the URP-HighFidelity-Renderer to access the renderer. At the bottom of the renderer, you will find the Screen Space Ambient Occlusion (SSAO) which is the new Ambient Occlusion (AO). Play with the radius and intensity. In the quality settings, keep the sample count to low, and turn on the downsampling. 
+10. Double click on the **URP-HighFidelity-Renderer** to access the renderer. At the bottom of the renderer, you will find the **Screen Space Ambient Occlusion (SSAO)** which replaces Ambient Occlusion (AO). Play with the radius and intensity. In the quality settings, keep the sample count to low, and turn on the downsampling to keep a good frame rate. 
 
-<p align="left"><img src="images/realight13.jpg"/></p>
+<p align="left"><img src="images/realight13.jpg" width = 50%></p>
 
-11. Finally, and that's a nice trick from Sykoo, use spotlight to intensify the effect of the directional light and metallic objects. Turn off shadows and use the cull option to work on specific objects.  
+11. Finally, and that's a nice trick from Sykoo, add a spotlight (Game Object > Light > Spotlight) to intensify the effect of the directional light and metallic objects. Turn off shadows and use the cull option to work on specific objects.  
 
 <p align="left"><img src="images/realight14.jpg"/></p>
