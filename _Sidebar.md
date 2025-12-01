@@ -22,14 +22,13 @@
 * [[Light Basics]]
 * [[Light Indoor]]
 * [[Light Realistic]]
-* [[Light Settings]]
 * [[Light Emissive]]
+* [[Light Settings]]
 * [[Lens Flare]]
 * [[Decal]]
 
 **VR Tutorials**
 * [[VR Climbable]]
-* [[VR Builder]]
 * [[Controllers]]
 
 **Animation**
