@@ -24,6 +24,7 @@
 * [[Light Realistic]]
 * [[Light Settings]]
 * [[Light Emissive]]
+* [[Lens Flare]]
 * [[Decal]]
 
 **VR Tutorials**
