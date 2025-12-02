@@ -41,7 +41,7 @@ The installation will start and you will get a new menu called Reallusion.</p>
 6. You can tweak the material in the inspector (normal on the skin, roughness, skin colour, hair colour, ...) or tweak the face movements by selecting the CC_Base_Body prefab under Kevin. In the inspector, they are under <i>Blendshape</i>. 
 
 <b>Part IV Import Animations (or Motions)</b></p>
-Once the character is setup, you can use animations from CC4 or Unity's Asset Store, see the tutorial [[CC4_Timeline] if you want animations from Unity. 
+Once the character is setup, you can use animations from CC4 or Unity's Asset Store, see the tutorial [[CC4_Timeline]] if you want animations from Unity.<br>
 
 <p class="p4"><span class="s1">(see <a href="https://www.youtube.com/watch?v=tgirPjknAv4&amp;t=57s"><span class="s2">https://www.youtube.com/watch?v=tgirPjknAv4&amp;t=57s</span></a>)</span></p>
 
