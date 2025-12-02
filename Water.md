@@ -31,7 +31,7 @@ The best looking water is <b>KWS Water System</b> where you can create underwate
 <p align="left"><img src="images/water05.jpg"/></p>
 <p align="left"><img src="images/water06.jpg"/></p>
 
-2.2 In order to make an underwater object, you need to manually add a shader to the surfaces that are inside: **KWS>WaterMask_Ignore**. If you do a window underwater, then you need to use the opposite shader called **KWS>WaterMask_DrawAlways**
+2.2 In order to create an underwater object, you need to consider the depth of your habitation. If it is too deep, there will be less light. Additionally, you must manually assign a shader to the surface materials that are inside: **KWS/WaterMask_Ignore**. If you create a window underwater, then you need to use the opposite shader called **KWS/WaterMask_DrawAlways**.
 
 <p align="left"><img src="images/depth.jpg" width=50%></p>
 
