@@ -8,7 +8,7 @@ A good and easy tool is R.A.M - River Auto Material 2023. Once you have imported
 
 <p align="left"><img src="images/water01.jpg"/></p>
 
-1.1 You want to have a terrain before you get started. Once it’s done, go to GameObject &gt; 3D Object &gt; Create a River Spline (or a Lake Spline). In order to add points, use <b>CTRL + click on Left Button</b>. You can remove them using CTRL + SHIFT + click on Left Button and if you want to add a point in between, use SHIFT + click on Left Button. If you make lake, just make sure that you close your circle.
+1.1 You want to have a terrain before you get started. Once it’s done, go to **GameObject > 3D Object > Create a River Spline** (or a Lake Spline). In order to add points, use **CTRL + click on Left Button**. You can remove them using CTRL + SHIFT + click on Left Button and if you want to add a point in between, use SHIFT + click on Left Button. If you make lake, just make sure that you close your circle.
 
 <p align="left"><img src="images/water02.jpg"/></p>
 
@@ -16,7 +16,9 @@ A good and easy tool is R.A.M - River Auto Material 2023. Once you have imported
 
 <p align="left"><img src="images/water03.jpg"/></p>
 
-1.3 You have many other options such as the the River width (it can be changed for a specific part of the river in the Points Tab) or the UV (the resolution and the direction of the texture). An interesting option is the Snap/Unsnap mesh to the terrain so the river follows the shape of the terrain.
+1.3 You have many other options such as the the River width (it can be changed for a specific part of the river in the Points Tab) or the UV (the resolution and the direction of the texture). An interesting option is the **Snap/Unsnap mesh to the terrain** so the river follows the shape of the terrain.
+
+1.4 If you are using Microverse, install Genesis for MicroVerse. See this tutorial on (Genesis + RAM3)[https://www.youtube.com/watch?v=INl6p1uANEY&themeRefresh=1]
 
 <p align="left"><img src="images/water04.jpg"/></p>
 
