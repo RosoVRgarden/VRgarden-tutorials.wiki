@@ -70,7 +70,7 @@ Affects: distant terrain appearance, rendering performance at far distance
 
 ## Unity Terrain Resolution Guide for VR
 
-| Setting | Unity Default | Meaning|
+| Setting | Unity | Note|
 | ------- | ------------- | -------|
 |**The mesh resolution**|||
 |Detail Resolution Per Patch| 32 | patch is 32×32 detail pixels|
