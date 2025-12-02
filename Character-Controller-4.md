@@ -15,7 +15,7 @@
 2. Select URP Latest Release:</p>
 https://github.com/soupday/cc_unity_tools_URP/releases/
 
-3. Select CC/iC Unity Tools 1.6.x URP14 for Unity 2023.3 or URP17 for Unity 6.000. Click on Source Code to download the program. Unzip it on your computer and put it in the Commun folder on your desktop (in RosoVRgarden) or somewhere where it will not move.
+3. Select CC/iC Unity Tools URP14 for Unity 2023.3 or URP17 for Unity 6.000. Click on Source Code to download the program. Unzip it on your computer and put it in the **Common folder** on your desktop (in RosoVRgarden) or somewhere where it will not move.
 
 4. In Unity, go to Windows/Package manager and click on + and select add package from disk. Find the folder in Commun > cc_unity_tools_URP-1.6.3.URP14 and select the package.json file.
 
