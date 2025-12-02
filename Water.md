@@ -35,7 +35,7 @@ The best looking water is <b>KWS Water System</b> where you can create underwate
 
 <p align="left"><img src="images/depth.jpg" width=50%></p>
 
-2.3 Finally KWS also works with Microverse, check these tutorials. 
+2.3 Finally KWS also works with Microverse, check these tutorials.<br>
 [KWS Integration](https://www.youtube.com/watch?v=yug1nQ66L6U)<br>
 [KWS2 Integration](https://www.youtube.com/watch?v=QqtzCWUgEW4)
 
