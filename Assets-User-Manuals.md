@@ -9,7 +9,6 @@ Here are the manuals of some of the Unity assets available on the VRgarden compu
 [Dotween](https://dotween.demigiant.com/pro.php#dotweenAnimation)<br>
 [Emerald AI](https://black-horizon-studios.gitbook.io/emerald-ai-wiki/getting-started/getting-started)<br>
 [Final IK](http://www.root-motion.com/finalikdox/html/index.html)<br>
-[Gaia Pro](https://canopy.procedural-worlds.com/library/tools/gaia-pro-2021/)<br>
 [Hexabody](https://cloudwalker2020.github.io/HurricaneVR-Docs/manual/hexabody/hexabody.html)<br>
 [Microverse](https://docs.google.com/document/d/1R4Ru7GKdVLLNVmfVwcX7RPRPrvkN0l36LNqm9LIMtno/edit?tab=t.0)<br>
 [Motionwarping](https://kinemation.gitbook.io/motion-warping-for-unity)<br>
