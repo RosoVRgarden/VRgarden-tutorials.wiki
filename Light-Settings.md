@@ -103,7 +103,9 @@ Real time:
 
 ## Rendering Paths
 
-In URP, there are different **rendering paths** that you can change in Assets>Settings>URP Renderer
+In URP, there are different **rendering paths** that you can change in Assets>Settings>URP-HighFidelity-Renderer
+The MSAA (anti-aliasing) is quite important in VR, so don't forget to turn it on in in Assets>Settings>URP-HighFidelity
+The main difference between Forward and Forward+ is the number of lights, try to bake them.
 
 | Rendering path | Best for | Lights | MSAA | Transparency | VR friendly | Cost |
 |----------------|----------|--------|------|--------------|-------------|------|
