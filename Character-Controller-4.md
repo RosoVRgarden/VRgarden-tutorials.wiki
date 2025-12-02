@@ -1,9 +1,9 @@
 # VRgarden tutorials: Character Controller 4
 # from making you character to exporting it to Unity.
 
-<b>Part I - Getting started with Character Controller</b></p>
+## Part I - Getting started with Character Controller
 
-<p class="p4"><span class="s1">(<a href="https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE"><span class="s2">https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE</span></a>)</span></p>
+[Getting started](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
 
 <b>Part II - Installing Unity Auto Setup</b></p>
 <p class="p4"><span class="s1">(<a href="https://www.youtube.com/watch?v=GcjTYAHNe2A"><span class="s2">https://www.youtube.com/watch?v=GcjTYAHNe2A</span></a>)</span></p>
@@ -40,11 +40,11 @@ The installation will start and you will get a new menu called Reallusion.</p>
 
 6. You can tweak the material in the inspector (normal on the skin, roughness, skin colour, hair colour, ...) or tweak the face movements by selecting the CC_Base_Body prefab under Kevin. In the inspector, they are under <i>Blendshape</i>. 
 
-<b>Part IV Import Animations (or Motions)</b></p>
-Once the character is setup, you can use animations from CC4 or Unity's Asset Store, see the tutorial [[CC4_Timeline]] if you want animations from Unity.<br>
-
-<p class="p4"><span class="s1">(see <a href="https://www.youtube.com/watch?v=tgirPjknAv4&amp;t=57s"><span class="s2">https://www.youtube.com/watch?v=tgirPjknAv4&amp;t=57s</span></a>)</span></p>
+## Part IV Import Animations (or Motions)
+Once the character is setup, you can use animations from CC4 or Unity's Asset Store, see the tutorial [[CC4_Timeline]] if you want Unity animations.<br>
 
 1. You can import multiple animations. Find the animation tab, right click on one of the animation and select find file to locate them on your hard drive. Copy the entire file structure and go to FBX export menu (see 1).</p>
 2. Select Unity 3D and only Motion this time. Then go to Custom, click on the folder icone with an arrow and paste the file structure you have just copied. Select the animation(s) that you need and deselect First Frame in Bind Pose option.
 3. As you import the FBX in Unity, you need to go to the Rig panel and select Humanoid. import from other avatar and import from other avatar (select Kevin). you can select Kevin and see the motions.
+
+<p class="p4"><span class="s1">(see <a href="https://www.youtube.com/watch?v=tgirPjknAv4&amp;t=57s"><span class="s2">https://www.youtube.com/watch?v=tgirPjknAv4&amp;t=57s</span></a>)</span></p>
