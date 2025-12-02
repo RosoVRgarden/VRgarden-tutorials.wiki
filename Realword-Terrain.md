@@ -31,8 +31,8 @@ This tutorial teaches you a series of Unity assets and how to combine them so yo
 |---------|---|---|
 | MapBox |5 meters|needs registration|
 |SRTM30 |30 meters|needs registration|
-| SRTM |90 meters|needs registration|
-| Bing |900 meters (Asia)|needs registration|
+| SRTM |90 meters|free|
+| Bing |900 meters (Asia)|free|
 
 Once you are ready, click Start (bottom) and wait for the terrain to be generated.
 
