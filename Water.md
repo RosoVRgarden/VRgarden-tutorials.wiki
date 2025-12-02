@@ -4,7 +4,7 @@ There are many ways to create water in Unity. Is it a puddle, a small piece of w
 
 ## 1. River and Lake
 
-A good and easy tool is R.A.M - River Auto Material 2023. Once you have imported the package, go to the NatureManufacture Assets>River Auto Material>HD and URP Support Packs folder and install the URP package to make it compatible.
+A good and easy tool is R.A.M - River Auto Material 2023. Once you have imported the package, go to the **NatureManufacture Assets>River Auto Material>HD and URP Support Packs** folder and install the URP package to make it compatible.
 
 <p align="left"><img src="images/water01.jpg"/></p>
 
@@ -31,7 +31,7 @@ The best looking water is <b>KWS Water System</b> where you can create underwate
 <p align="left"><img src="images/water05.jpg"/></p>
 <p align="left"><img src="images/water06.jpg"/></p>
 
-2.2 In order to make underwater object, you need to manually add a shader to the surfaces that are inside: KWS>WaterMask_Ignore.
+2.2 In order to make underwater object, you need to manually add a shader to the surfaces that are inside: **KWS>WaterMask_Ignore**. If you do a window underwater, then you need to use the opposite shader called **KWS>WaterMask_DrawAlways**
 
 2.3 Finally KWS also works with Microverse, check these tutorials. 
 [KWS Integration](https://www.youtube.com/watch?v=yug1nQ66L6U)
