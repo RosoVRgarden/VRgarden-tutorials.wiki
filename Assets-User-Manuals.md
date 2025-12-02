@@ -14,6 +14,7 @@ Here are the manuals of some of the Unity assets available on the VRgarden compu
 [Motionwarping](https://kinemation.gitbook.io/motion-warping-for-unity)<br>
 [Obi](https://obi.virtualmethodstudio.com/manual/7.0/whatsnew.html)<br>
 [Rayfire](https://rayfirestudios.com/category/online-help-unity/)<br>
+[Super Level Optimiser](https://www.youtube.com/@NewGameStud1o)
 [VR Portal](https://docs.google.com/document/d/1H0ZYh-Rs5vwENm5eayC8ovxJjB5G0xh8EKm3325AQhM/edit?tab=t.0#heading=h.6jynaot9cbnq)<br>
 [World Streamer](https://www.dropbox.com/scl/fi/aozpmw5m5weyfbl74uwy2/World-Streamer-Manual.pdf?rlkey=79l9jkhraykhublovgy70wdtc&e=2&dl=0)<br>
 
