@@ -1,14 +1,14 @@
 # VRgarden tutorials: Water Effects
 
-There are many ways to create water in Unity. Is it a puddle, a small piece of water, a river, a lake or an ocean? It is recommended to use different pieces of softwares for different sizes of water. As an effect, it’s a particularly complicated one to render and since VR is a very constrained technology, it’s can be tricky to make water work. One important setting to check is the Render Mode (Edit &gt; Project Settings &gt; XR Plugin Management). The Single Pass Instanced is recommended as it is the fastest but if you can’t see the water in your headset, try Multi pass. Although it creates big files, consider Gaia Pro to create a complete environment with terrain and water. It works very well in VR and has underwater effects (see the Gaia Pro recipe).
+There are many ways to create water in Unity. Is it a puddle, a small piece of water, a river, a lake or an ocean? It is recommended to use different pieces of softwares for different sizes of water. As an effect, it’s a particularly complicated one to render and since VR is a very constrained technology, it’s can be tricky to make water work. One important setting to check is the Render Mode (Edit>Project Settings>XR Plugin Management). The Single Pass Instanced is recommended as it is the fastest but if you can’t see the water in your headset, try Multi pass. Although it creates big files, consider Gaia Pro to create a complete environment with terrain and water. It works very well in VR and has underwater effects (see the Gaia Pro recipe).
 
 ## 1. River and Lake
 
-A good and easy tool is R.A.M - River Auto Material 2023. Once you have imported the package, go to the NatureManufacture Assets&gt;River Auto Material&gt;HD and URP Support Packs folder<b> </b>and install the <b>URP package</b> to make it compatible with URP.
+A good and easy tool is R.A.M - River Auto Material 2023. Once you have imported the package, go to the NatureManufacture Assets>River Auto Material>HD and URP Support Packs folder and install the URP package to make it compatible.
 
 <p align="left"><img src="images/water01.jpg"/></p>
 
-1.1 You want to have a terrain before you get started. Once it’s done, go to **GameObject > 3D Object > Create a River Spline** (or a Lake Spline). In order to add points, use **CTRL + click on Left Button**. You can remove them using CTRL + SHIFT + click on Left Button and if you want to add a point in between, use SHIFT + click on Left Button. If you make lake, just make sure that you close your circle.
+1.1 You want to have a terrain before you get started. Once it’s done, go to **GameObject > 3D Object > Create a River Spline** (or a Lake Spline). In order to add points, use **CTRL + click on Left Button**. You can remove them using CTRL + SHIFT + click on Left Button and if you want to add a point in between, use **SHIFT + click on Left Button**. If you make lake, just make sure that you close your circle.
 
 <p align="left"><img src="images/water02.jpg"/></p>
 
@@ -18,7 +18,7 @@ A good and easy tool is R.A.M - River Auto Material 2023. Once you have imported
 
 1.3 You have many other options such as the the River width (it can be changed for a specific part of the river in the Points Tab) or the UV (the resolution and the direction of the texture). An interesting option is the **Snap/Unsnap mesh to the terrain** so the river follows the shape of the terrain.
 
-1.4 If you are using Microverse, install Genesis for MicroVerse. See this tutorial on (Genesis + RAM3)[https://www.youtube.com/watch?v=INl6p1uANEY&themeRefresh=1]
+1.4 If you are using Microverse, install Genesis for MicroVerse. See this tutorial on (Genesis+RAM3)[https://www.youtube.com/watch?v=INl6p1uANEY&themeRefresh=1]
 
 <p align="left"><img src="images/water04.jpg"/></p>
 
