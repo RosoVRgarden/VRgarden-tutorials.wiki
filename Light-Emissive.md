@@ -14,7 +14,7 @@
 
 5. Create a **Material** (assets&gt;create&gt;material) that you call Orange. Turn on the Emission and change the colour to Orange.
 
-<p align="left"><img src="images/monkey03.jpg"/></p>
+<p align="left"><img src="images/monkey03.jpg" width=50%></p>
 
 6. In order to re-enable the light, select the **static** option (Contribute GI) on all the layers and generate lighting (since it’s a small scene, you can toggle the Auto Generate option).
 
