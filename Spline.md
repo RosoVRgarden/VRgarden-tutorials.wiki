@@ -8,7 +8,7 @@ Splines make it easy to work with curves and paths. This tutorial demonstrates h
 
 2. Go to GameObject > Spline > Draw Spline Tool... And start drawing, it's very similar to Adobe Illustrator.
 
-<p align="left"><img src="images/sspline02.jpg"/></p>
+<p align="left"><img src="images/sspline02.jpg" width=50%></p>
 
 3. You can close the path such as the example below.
 
