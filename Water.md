@@ -31,7 +31,7 @@ The best looking water is <b>KWS Water System</b> where you can create underwate
 <p align="left"><img src="images/water05.jpg"/></p>
 <p align="left"><img src="images/water06.jpg"/></p>
 
-2.2 In order to make underwater object, you need to manually add a shader to the surfaces that are inside: **KWS>WaterMask_Ignore**. If you do a window underwater, then you need to use the opposite shader called **KWS>WaterMask_DrawAlways**
+2.2 In order to make an underwater object, you need to manually add a shader to the surfaces that are inside: **KWS>WaterMask_Ignore**. If you do a window underwater, then you need to use the opposite shader called **KWS>WaterMask_DrawAlways**
 
 2.3 Finally KWS also works with Microverse, check these tutorials. 
 [KWS Integration](https://www.youtube.com/watch?v=yug1nQ66L6U)
