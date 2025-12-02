@@ -12,13 +12,13 @@ A good and easy tool is R.A.M - River Auto Material 2023. Once you have imported
 
 <p align="left"><img src="images/water02.jpg"/></p>
 
-1.2 The material will be pink at first but when you have finished shaping the river, you can add a water profile. Go to NatureManufacture Assets&gt;River Auto Material&gt;River Profiles and drag a profile to the Spline Profile in the Inspector. I used <b><i>R2_Profile_River_Mountain</i></b>.
+1.2 The material will be pink at first but when you have finished shaping the river, you can add a water profile. Go to NatureManufacture Assets&gt;River Auto Material&gt;River Profiles and drag a profile to the Spline Profile in the Inspector. I used _R2_Profile_River_Mountain_.
 
 <p align="left"><img src="images/water03.jpg"/></p>
 
 1.3 You have many other options such as the the River width (it can be changed for a specific part of the river in the Points Tab) or the UV (the resolution and the direction of the texture). An interesting option is the **Snap/Unsnap mesh to the terrain** so the river follows the shape of the terrain.
 
-1.4 If you are using Microverse, install Genesis for MicroVerse. See this tutorial on (RAM3)[https://www.youtube.com/watch?v=INl6p1uANEY&themeRefresh=1]
+1.4 If you are using Microverse, install Genesis for MicroVerse. See this tutorial on [Genesis+RAM3](https://www.youtube.com/watch?v=INl6p1uANEY&themeRefresh=1).
 
 <p align="left"><img src="images/water04.jpg"/></p>
 
@@ -48,7 +48,7 @@ KWS or Gaia Pro have good underwater capabilities. If you are looking to create 
 
 <p align="left"><img src="images/water10.jpg"/></p>
 
-3.1 After installing the package, go to GameObject &gt; WaterCausticsModules&gt;TexGen and Effect.
+3.1 After installing the package, go to GameObject>WaterCausticsModules>TexGen and Effect.
 
 <p align="left"><img src="images/water11.jpg"/></p>
 
