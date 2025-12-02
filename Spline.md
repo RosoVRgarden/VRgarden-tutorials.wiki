@@ -12,7 +12,7 @@ Splines make it easy to work with curves and paths. This tutorial demonstrates h
 
 3. You can close the path such as the example below.
 
-<p align="left"><img src="images/sspline03.jpg"/></p>
+<p align="left"><img src="images/sspline03.jpg" width=50%></p>
 
 4. In the toolbar, select the spline tool (top) to either edit the points or move the spline. 
 
@@ -20,7 +20,7 @@ Splines make it easy to work with curves and paths. This tutorial demonstrates h
 
 5. Move the albedo to Base Map and the Mask to Normal Map and click Fix Now. It’s also recommended to enable the Advanced Options using the Enable GPU Instancing.
 
-<p align="left"><img src="images/sspline05.jpg"/></p>
+<p align="left"><img src="images/sspline05.jpg" width=50%></p>
 
 6. To use the spline as an animation path, create a cube (for example) and attach a script called Spline Animate. Drag your spline from hierarchy to the spline container. 
 
