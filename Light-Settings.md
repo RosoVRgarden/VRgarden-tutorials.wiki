@@ -109,4 +109,4 @@ In URP, there are different **rendering paths** that you can change in Assets>Se
 |----------------|----------|--------|------|--------------|-------------|------|
 | Forward        | VR mobile | Few | Yes | Excellent | Yes | Low |
 | Forward+       | VR PCVR, Indoor scenes | Many | Partial | Excellent | Mixed | Medium |
-| Deferred       | PC/console realism | Many | No | Mixed | No | High memory, efficient compute |
+| Deferred       | PC/console realism | Many | No | Mixed | No | High memory |
