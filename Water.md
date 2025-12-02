@@ -31,20 +31,13 @@ The best looking water is <b>KWS Water System</b> where you can create underwate
 <p align="left"><img src="images/water05.jpg"/></p>
 <p align="left"><img src="images/water06.jpg"/></p>
 
-2.2 Create an Empty 3D Object, reset the transform and add a component called <b>Crest Ocean Renderer </b>(see Water in the inspector). If you want to create a river, create another empty 3D Object to which you will add the Crest Spline component (see River).. Add a few points (they will place themselves in a line) then click Set Height, Add Flow and Add Wave in the inspector. You can also change the width of the river by selecting the splines directly in the hierarchy. The Lake is not much different as the splines need to close. Look at the Spectrum for any differences between the two.
+2.2
 
-<p align="left"><img src="images/water07.jpg"/></p>
-<p align="left"><img src="images/water08.jpg"/></p>
-
-2.3 Create a third Empty 3D Object (Waves) and add Crest Shape FFT to make waves.
-
-<p align="left"><img src="images/water09.jpg"/></p>
-
-2.4 Finally, you can add some underwater effect by adding the Crest Underwater Rendered in the camera (need testing in VR).
+2.3 Finally KWS also works with Microverse, check this tutorial. [KWS2 Integration](https://www.youtube.com/watch?v=QqtzCWUgEW4)
 
 ## 3. Underwater Effect
 
-KWS or Gaia Pro have good underwater capabilities. If you are looking to create a good underwater effect or add to the realism of your water, look for the caustic effect (see below). You can use <b>Water Caustics Effect for URP v2</b>. It is compatible with URP and give you a variety of renderings.
+As discussed earlier, KWS or Gaia Pro have good underwater capabilities. If you are looking to create a simple underwater effect or add to the realism of your water, a simple caustic effect might just do the trick. The **Water Caustics Effect for URP v2** gives a variety of renderings and is compatible with URP.
 
 <p align="left"><img src="images/water10.jpg"/></p>
 
@@ -58,18 +51,17 @@ KWS or Gaia Pro have good underwater capabilities. If you are looking to create 
 
 ## 4. Small piece of water
 
-URP Water is an easy to use water. First you need to set the Depth Texture and the Opaque Texture as in the previous examples.
+For a small piece of water, **URP Water** is an easy to use water. First you need to set the Depth Texture and the Opaque Texture as in the previous examples.
 
 <p align="left"><img src="images/water13.jpg"/></p>
 
-4.1 You need to create a material (+ sign, near the Assets) and choose URP Water&gt;Standard in the list of shaders. Play with the options and look at the demo. In the mode, the flow is an interesting way to create movement in the water. The reflexion can come from many places, use a reflexion probe as it is the easiest. The foam shows around the object that intersects with the water and the caustic is similar to the caustic effect seen earlier (only simpler).
+4.1 You need to create a material (+ sign, near the Assets) and choose URP Water > Standard in the list of shaders. Play with the options and look at the demo. In the mode, the flow is an interesting way to create movement in the water. The reflexion can come from many places, use a reflexion probe as it is the easiest. The foam shows around the object that intersects with the water and the caustic is similar to the caustic effect seen earlier (only simpler).
 
 ## 5. Add life to your water
 You can add life to your water by adding fish, such as the [Fish School Bundle](https://assetstore.unity.com/account/assets) or [corals](https://assetstore.unity.com/packages/3d/vegetation/plants/corals-153595)
 
 ## More information
 <p class="p4"><span class="s2">RAM 3 - <a href="https://www.youtube.com/watch?v=VI7CiHcemzU"><span class="s3">https://www.youtube.com/watch?v=VI7CiHcemzU</span></a></span></p>
-<p class="p4"><span class="s2">Crest User Manual: <a href="https://crest.readthedocs.io/en/stable/user/initial-setup.html?rp=urp"><span class="s3">https://crest.readthedocs.io/en/stable/user/initial-setup.html?rp=urp</span></a></span></p>
 <p class="p4"><span class="s2">KWS Water System: <a href="https://www.youtube.com/watch?v=8_NSuJBELus"><span class="s3">https://www.youtube.com/watch?v=8_NSuJBELus</span></a></span></p>
 <p class="p4"><span class="s2">Water Caustics Effect for URP v2: <a href="https://www.youtube.com/watch?v=0R-_6YSN31s"><span class="s3">https://www.youtube.com/watch?v=0R-_6YSN31s</span></a></span></p>
 <p class="p4"><span class="s2">Water Caustics Effect Manual: <a href="https://hacoapp.com/asset/wce/v2/ManualPDF.pdf"><span class="s3">https://hacoapp.com/asset/wce/v2/ManualPDF.pdf</span></a></span></p>
