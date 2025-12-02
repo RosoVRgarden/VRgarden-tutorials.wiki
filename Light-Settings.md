@@ -112,3 +112,5 @@ The main difference between Forward and Forward+ is the number of lights, try to
 | Forward        | VR mobile | Few | Yes | Excellent | Yes | Low |
 | Forward+       | VR PCVR, Indoor scenes | Many | Partial | Excellent | Mixed | Medium |
 | Deferred       | PC/console realism | Many | No | Mixed | No | High memory |
+
+Unity has published an in-depth tutorial on [URP for Unity 6](https://www.youtube.com/watch?v=HCXCmHgV7Sk)
