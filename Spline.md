@@ -24,7 +24,7 @@ Splines make it easy to work with curves and paths. This tutorial demonstrates h
 
 6. To use the spline as an animation path, create a cube (for example) and attach a script called Spline Animate. Drag your spline from hierarchy to the spline container. 
 
-<p align="left"><img src="images/sspline06.jpg"/></p>
+<p align="left"><img src="images/sspline06.jpg" width=50%></p>
 
 For more information, watch the excellent tutorial on Spline by the Unity team. 
 
