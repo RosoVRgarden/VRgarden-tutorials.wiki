@@ -100,3 +100,13 @@ Real time:
 - Moving lights
 - Moving objects
 - Real-time shadows (depending on shadowmask/subtractive mode)
+
+## Rendering Paths
+
+In URP, there are different **rendering paths** that you can change in Assets>Settings>URP Renderer
+
+| Rendering path | Best for | Lights | MSAA | Transparency | VR friendly | Cost |
+|----------------|----------|--------|------|--------------|-------------|------|
+| Forward        | VR, mobile, stylised | Few | Yes | Excellent | Yes | Low |
+| Forward+       | Indoor scenes, many lights | Many | Partial | Excellent | Mixed | Medium |
+| Deferred       | PC/console realism | Many | No | Mixed | No | High memory, efficient compute |
