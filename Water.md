@@ -43,7 +43,7 @@ As discussed earlier, KWS or Gaia Pro have good underwater capabilities. If you 
 
 <p align="left"><img src="images/water10.jpg"/></p>
 
-3.1 After installing the package, go to GameObject>WaterCausticsModules>TexGen and Effect.
+3.1 After installing the package, go to **GameObject > WaterCausticsModules > TexGen and Effect**.
 
 <p align="left"><img src="images/water11.jpg"/></p>
 
@@ -63,9 +63,9 @@ For a small piece of water, **URP Water** is an easy to use water. First you nee
 You can add life to your water by adding fish, such as the [Fish School Bundle](https://assetstore.unity.com/account/assets) or [corals](https://assetstore.unity.com/packages/3d/vegetation/plants/corals-153595)
 
 ## More information
-<p class="p4"><span class="s2">RAM 3 - <a href="https://www.youtube.com/watch?v=VI7CiHcemzU"><span class="s3">https://www.youtube.com/watch?v=VI7CiHcemzU</span></a></span></p>
-<p class="p4"><span class="s2">KWS Water System: <a href="https://www.youtube.com/watch?v=8_NSuJBELus"><span class="s3">https://www.youtube.com/watch?v=8_NSuJBELus</span></a></span></p>
-<p class="p4"><span class="s2">Water Caustics Effect for URP v2: <a href="https://www.youtube.com/watch?v=0R-_6YSN31s"><span class="s3">https://www.youtube.com/watch?v=0R-_6YSN31s</span></a></span></p>
-<p class="p4"><span class="s2">Water Caustics Effect Manual: <a href="https://hacoapp.com/asset/wce/v2/ManualPDF.pdf"><span class="s3">https://hacoapp.com/asset/wce/v2/ManualPDF.pdf</span></a></span></p>
-<p class="p4"><span class="s2">URP Water manual: <a href="https://yvgrafix.bitdocs.ai/share/d/NT0HV9q9FpgCZJZI"><span class="s3">https://yvgrafix.bitdocs.ai/share/d/NT0HV9q9FpgCZJZI</span></a></span></p>
+[RAM 3](https://www.youtube.com/watch?v=VI7CiHcemzU)
+[KWS Water System](https://www.youtube.com/watch?v=8_NSuJBELus)
+[Water Caustics Effect for URP v2](https://www.youtube.com/watch?v=0R-_6YSN31s)
+[Water Caustics Effect User Manual](https://hacoapp.com/asset/wce/v2/ManualPDF.pdf)
+[URP Water manual](https://yvgrafix.bitdocs.ai/share/d/NT0HV9q9FpgCZJZI)
 
