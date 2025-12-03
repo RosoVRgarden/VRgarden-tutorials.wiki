@@ -1,19 +1,19 @@
-# VRgarden tutorials: Character Controller 4
-# from making you character to exporting it to Unity.
+# VRgarden tutorials: Making your character and exporting it to Unity.
 
 ## Part I - Getting started with Character Controller
 
-[Getting started](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
+[Getting started Video](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
 
-<b>Part II - Installing Unity Auto Setup</b></p>
-<p class="p4"><span class="s1">(<a href="https://www.youtube.com/watch?v=GcjTYAHNe2A"><span class="s2">https://www.youtube.com/watch?v=GcjTYAHNe2A</span></a>)</span></p>
+## Part II - Installing Unity Auto Setup
+
+[Getting started Video](https://www.youtube.com/watch?v=GcjTYAHNe2A)
 
 1. Get the CC Auto Setup. There should be a copy of the file in the common folder but if it’s not there or requires update you can install it yourself.
 
-<p class="p4"><span class="s1">Go to<b> </b><a href="https://soupday.github.io/cc_unity_tools/installation.html"><span class="s2"><b>https://soupday.github.io/cc_unity_tools/installation.html</b></span></a></span></p>
+[CC Auto Setup](https://soupday.github.io/cc_unity_tools/installation.html)
 
 2. Here is the direct link to the URP Latest Release:</p>
-https://github.com/soupday/cc_unity_tools_URP/releases/
+[cc_unity_tools_URP](https://github.com/soupday/cc_unity_tools_URP/releases/)
 
 3. Select CC/iC Unity Tools **URP14 for Unity 2023.3** or **URP17 for Unity 6.000**. Click on Source Code to download the program. Unzip it on your computer and put it in the **Common folder** on your desktop (in RosoVRgarden) or somewhere where it will not move.
 
@@ -21,16 +21,17 @@ https://github.com/soupday/cc_unity_tools_URP/releases/
 
 <p align="left"><img src="images/character01.jpg"/></p>
 
-The installation will start and you will get a new menu called Reallusion.</p>
+The installation will start and you will get a new menu called Reallusion.
 
 <p align="left"><img src="images/character02.jpg"/></p>
 
-<b>Part III Character Export<span class="Apple-converted-space"> </span></b></p>
-<p class="p4"><span class="s1">(source: <a href="https://www.youtube.com/watch?v=EwdMSC8UjSY"><span class="s2">https://www.youtube.com/watch?v=EwdMSC8UjSY</span></a></span></p>
+## Part III Character Export
 
-1. Once your character is ready and the Unity project is setup, you can export the character from CC4. Go to file &gt; export &gt; clothed character (I’m using Kevin as an example).
+[Getting started Video](https://www.youtube.com/watch?v=EwdMSC8UjSY)
 
-2. In the export dialogue, select <b>Unity 3D</b>, <b>Mesh and Motion</b>, <b>Current Animation (ALL)</b>, <b>Delete Hidden faces</b> and <b>enable Subdivision Meshes</b>.
+1. Once your character is ready and the Unity project is setup, you can export the character from CC4. Go to file > export > clothed character (I’m using Kevin as an example).
+
+2. In the export dialogue, select **Unity 3D**, **Mesh and Motion**, **Current Animation (ALL)**, **Delete Hidden faces** and **enable Subdivision Meshes**.
 
 3. Next, find the files on your computer. You should have 4 folders/files. An fbx, fbm and json file and a folder called textures. The fbm file is an FBX Material file. Import all the files to your assets in Unity. 
 
