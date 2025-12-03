@@ -25,7 +25,7 @@ The installation will start and you will get a new menu called Reallusion.
 
 ## Part III Character Export
 
-1.[Getting started Video](https://www.youtube.com/watch?v=EwdMSC8UjSY)
+1. [Getting started Video](https://www.youtube.com/watch?v=EwdMSC8UjSY)
 
 2. Once your character is ready and the Unity project is setup, you can export the character from CC4. Go to file > export > clothed character (I’m using Kevin as an example).
 
