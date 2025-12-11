@@ -67,15 +67,15 @@ If you want to create some liquid simulation, [Orb fluid](https://assetstore.uni
 
 5.1 After installing the package, you will need to update the tool so it can work with URP. Open one of the scenes such as FluidViscosity. Open TestEnvironment in the hierarchy, move to the bottom, and change the material shader to lit.  
 
-<p align="left"><img src="images/water14.jpg"/></p>
+<p align="left"><img src="images/water14.jpg" width=30%></p>
 
 5.2 Then go to the Assets > Settings and select URP-HighFidelity. Tick on Depth Texture and Opaque Texture.
 
-<p align="left"><img src="images/water15.jpg"/></p>
+<p align="left"><img src="images/water15.jpg" width=30%></p>
 
 5.3 Then click on the URP-HighFidelity-Renderer. At the bottom, click **Add Rendered Feature** then choose **Obi Fluid Renderer Feature**. Finally, in passes, click + then choose the type of transparency you prefer. Fluid Pass Transparent is a nice one. Press play and it should work!
 
-<p align="left"><img src="images/water16.jpg"/></p>
+<p align="left"><img src="images/water16.jpg" width=30%></p>
 
 5.4 One more thing, in certain scenes, such as a FaucetAndBucket, some material are still pink (see bucket, for example). To update default materials, you will need to go to Window>Rendering>Render Pipeline Converter. At the Bottom, click Readonly Material Converter and Initialise and Convert.
 
