@@ -41,7 +41,7 @@ The best looking water is <b>KWS Water System</b> where you can create underwate
 
 ## 3. Underwater Effect
 
-As discussed earlier, KWS or Gaia Pro have good underwater capabilities. If you are looking to create a simple underwater effect or add to the realism of your water, a simple caustic effect might just do the trick. The **Water Caustics Effect for URP v2** gives a variety of renderings and is compatible with URP.
+If you are looking to create a simple underwater effect or add to the realism of your water, a simple caustic effect might just do the trick. The **Water Caustics Effect for URP v2** gives a variety of renderings and is compatible with URP.
 
 <p align="left"><img src="images/water10.jpg" width=40%></p>
 
