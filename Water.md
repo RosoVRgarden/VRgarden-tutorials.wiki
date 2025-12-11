@@ -43,7 +43,7 @@ The best looking water is <b>KWS Water System</b> where you can create underwate
 
 As discussed earlier, KWS or Gaia Pro have good underwater capabilities. If you are looking to create a simple underwater effect or add to the realism of your water, a simple caustic effect might just do the trick. The **Water Caustics Effect for URP v2** gives a variety of renderings and is compatible with URP.
 
-<p align="left"><img src="images/water10.jpg" width=60%></p>
+<p align="left"><img src="images/water10.jpg" width=40%></p>
 
 3.1 After installing the package, go to **GameObject > WaterCausticsModules > TexGen and Effect**.
 
