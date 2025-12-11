@@ -61,7 +61,27 @@ For a small piece of water, **URP Water** is an easy to use water. First you nee
 
 4.1 You need to create a material (+ sign, near the Assets) and choose URP Water > Standard in the list of shaders. Play with the options and look at the demo. In the mode, the flow is an interesting way to create movement in the water. The reflexion can come from many places, use a reflexion probe as it is the easiest. The foam shows around the object that intersects with the water and the caustic is similar to the caustic effect seen earlier (only simpler).
 
-## 5. Add life to your water
+## 5. Liquid Simulation
+
+If you want to create some liquid simulation, [Orb fluid](https://assetstore.unity.com/packages/tools/physics/obi-fluid-63067) is an excellent tool, although it requires a significant amount of CPU power. 
+
+5.1 After installing the package, you will need to update the tool so it can work with URP. Open one of the scenes such as FluidViscosity. Open TestEnvironment in the hierarchy, move to the bottom, and change the material shader to lit.  
+
+<p align="left"><img src="images/water14.jpg"/></p>
+
+5.2 Then go to the Assets > Settings and select URP-HighFidelity. Tick on Depth Texture and Opaque Texture.
+
+<p align="left"><img src="images/water15.jpg"/></p>
+
+5.3 Then click on the URP-HighFidelity-Renderer. At the bottom, click **Add Rendered Feature** then choose **Obi Fluid Renderer Feature**. Finally, in passes, click + then choose the type of transparency you prefer. Fluid Pass Transparent is a nice one. Press play and it should work!
+
+<p align="left"><img src="images/water16.jpg"/></p>
+
+5.4 One more thing, in certain scenes, such as a FaucetAndBucket, some material are still pink (see bucket, for example). To update default materials, you will need to go to Window>Rendering>Render Pipeline Converter. At the Bottom, click Readonly Material Converter and Initialise and Convert.
+
+<p align="left"><img src="images/water17.jpg"/></p>
+
+## 6. Add life to your water
 You can add life to your water by adding fish, such as the [Fish School Bundle](https://assetstore.unity.com/account/assets) or [corals](https://assetstore.unity.com/packages/3d/vegetation/plants/corals-153595)
 
 ## More information
