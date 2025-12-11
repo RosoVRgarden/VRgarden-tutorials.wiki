@@ -90,4 +90,5 @@ You can add life to your water by adding fish, such as the [Fish School Bundle](
 [Water Caustics Effect for URP v2](https://www.youtube.com/watch?v=0R-_6YSN31s)
 [Water Caustics Effect User Manual](https://hacoapp.com/asset/wce/v2/ManualPDF.pdf)
 [URP Water manual](https://yvgrafix.bitdocs.ai/share/d/NT0HV9q9FpgCZJZI)
+[Obi 7 User Manual](https://obi.virtualmethodstudio.com/manual/7.1/fluidrendering.html)
 
