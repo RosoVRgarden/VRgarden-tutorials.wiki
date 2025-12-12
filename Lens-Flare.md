@@ -2,7 +2,7 @@
 
 Lens flare is an optical phenomenon where a bright light source causes light to scatter and reflect inside a camera lens, resulting in visual artifacts like rings, streaks, or a hazy glow across the image. While it doesn't exist in reality, we got use to it through movies.
 
-1. You can create a lens flare by going to Assets > Create > Rendering > Lens Flare (SRP). It will go under your directional light. 
+1. You can create a lens flare by going to **Assets > Create > Rendering > Lens Flare (SRP)**. It will go under your directional light. 
 
 <p align="left"><img src="images/lensflare01.png" width=50%></p>
 
