@@ -2,10 +2,18 @@
 
 Doors in VR are particularly tricky. You can approach them as a purely physical object, using hinges, to move them around. It works but it is slightly cumbersome as it doesn't replicate the experience of opening a door in the real world. [Fist of Shrimp](https://www.youtube.com/watch?v=doT5O3wRQJY) has found a nice compromise by making the door physical then as an animation. The code to do is rather complicated however. An alternative is to use a ray to open doors from a distance as an animation which makes sense if you want to make the VR interaction visible while avoiding a complicated code. Finally, I have recently discovered that games use the collider as a responsive area for doors. The equivalent in reality to a motion sensor. The code is rather easy and it is easy to implement in your project. 
 
-1. In the hierarchy, we have two doors, the rotating door and the sliding door. Both are accompanied by their trigger zone. Once you enter the zone, the door will open. To test, I use a cube tagged 'Player' to check if the doors are working properly. You will need to name your XR Origin 'Player' as well when you are ready to use it in  your project.  
+1. In the hierarchy, we have two doors, the rotating door and the sliding door. Both are accompanied by their trigger zone. Once you enter the zone, the door will open. To test, I use a cube tagged 'Player' to check if the doors are working properly. You will need to name your XR Origin 'Player' as well when you are ready to use it in  your project.
+
+<p align="left"><img src="images/polydoor1.jog"/></p>
 
 2. The door itself doesn't have any script attached, the script is on the trigger. In the sliding door, you need to setup the Box collider so it opens when you enter the area. In the Poly Door script, drag the actual door in the door settings then choose slide or rotate. If it is sliding, you will need to find on which axis it is (here it is sliding on the Z axis) and by how much it is sliding (1.5 here).
 
+<p align="left"><img src="images/polydoor2.jog"/></p>
+
 3. If your door is a rotating one, the steps are similar but you need choose route instead of slide and the rotation angle (-90 degrees in this case). A bit trickier is to setup the pivot or the anchor of the door. To do so, you need to put the door in an empty Game Object. Make sure to reset its position then then move the door slightly to the right (to put the anchor on the left) or to the left.
 
-4. Test your door in a separate scene to make sure you understand how it works then move the door to your project and test again. 
+<p align="left"><img src="images/polydoor3.jog"/></p>
+
+4. Test your door in a separate scene to make sure you understand how it works then move the door to your project and test again.
+
+<p align="left"><img src="images/polydoor4.jog"/></p>
