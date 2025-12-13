@@ -42,4 +42,5 @@ Here are some of the roads available in your project:
 
 <p align="left"><img src="images/easyroad9.jpg" width=50%></p>
 
-[EasyRoad Manaual](https://www.easyroads3d.com/v3/html/shortcuts.html)
+[EasyRoad Shortcuts](https://www.easyroads3d.com/v3/html/shortcuts.html)
+[EasyRoad Manual](https://www.easyroads3d.com/v3/manualv3.html)
