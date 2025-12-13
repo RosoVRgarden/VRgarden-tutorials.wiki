@@ -8,11 +8,11 @@ Doors in VR are particularly tricky. You can approach them as a purely physical 
 
 2. The door itself doesn't have any script attached, the script is on the trigger. In **the sliding door**, you need to setup the **Box collider** so it opens when you enter the area. In the Poly Door script, drag the actual door in the door settings then choose slide or rotate. If it is sliding, you will need to find on which axis it is (here it is sliding on the Z axis) and by how much it is sliding (1.5 here).
 
-<p align="left"><img src="images/polydoor2.jpg" width=30%></p>
+<p align="left"><img src="images/polydoor2.jpg" width=70%></p>
 
 3. If your door is a **rotating one**, the steps are similar but you need choose route instead of slide and the rotation angle (-90 degrees in this case). A bit trickier is to setup the pivot or the anchor of the door. To do so, you need to put the door in an empty Game Object. Make sure to reset its position then then move the door slightly to the right (to put the anchor on the left) or to the left.
 
-<p align="left"><img src="images/polydoor3.jpg" width=30%></p>
+<p align="left"><img src="images/polydoor3.jpg" width=70%></p>
 
 4. Test your door in a separate scene to make sure you understand how it works then move the door to your project and test again.
 
