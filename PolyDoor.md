@@ -18,4 +18,4 @@ Doors in VR are particularly tricky. You can approach them as a purely physical 
 
 <p align="left"><img src="images/polydoor4.jpg" width=50%></p>
 
-Shift click to download the [Polydoor Package](Polydoor.unitypackage)
+Download the [Polydoor Package](Polydoor.unitypackage). You may need to remove the html from the extension in order to use the unitypackage. 
