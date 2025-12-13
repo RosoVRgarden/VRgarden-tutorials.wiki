@@ -17,3 +17,5 @@ Doors in VR are particularly tricky. You can approach them as a purely physical 
 4. Test your door in a separate scene to make sure you understand how it works then move the door to your project and test again.
 
 <p align="left"><img src="images/polydoor4.jpg" width=50%></p>
+
+[Polydoor Package](Polydoor.unitypackage)
