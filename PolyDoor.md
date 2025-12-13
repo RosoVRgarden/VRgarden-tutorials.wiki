@@ -6,7 +6,7 @@ Doors in VR are particularly tricky. You can approach them as a purely physical 
 
 <p align="left"><img src="images/polydoor1.jpg" width=50%></p>
 
-2. The door itself doesn't have any script attached, the script is on the trigger. In **the sliding door**, you need to setup the **Box collider** so it opens when you enter the area. In the Poly Door script, drag the actual door in the door settings then choose slide or rotate. If it is sliding, you will need to find on which axis it is (here it is sliding on the Z axis) and by how much it is sliding (1.5 here).
+2. The door itself doesn't have any script attached, the script is on **the trigger zone object**. First, you need to setup the **Box collider** so it opens when you enter the area. In the PolyDoor script, drag the actual door object in the door settings then choose slide or rotate. If it is sliding, you will need to find on which axis it is (here it is sliding on the Z axis) and by how much it is sliding (1.5 here).
 
 <p align="left"><img src="images/polydoor2.jpg" width=70%></p>
 
