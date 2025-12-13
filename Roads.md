@@ -18,28 +18,28 @@ You can also create bridges, and the system works particularly well with the Uni
 
 3. Once you are ready, open your scene and install EasyRoad into your project. The software will want to update your scene with all the new roads and sides available from the demo, you want to say yes for both. 
 
-<p align="left"><img src="images/easyroad3.jpg" width=30%><img src="images/easyroad4.jpg" width=30%></p>
+<p align="left"><img src="images/easyroad3.jpg" width=40%><img src="images/easyroad4.jpg" width=40%></p>
 
 4. It's advisable to create a terrain before starting. 
 
 5. Click on the Road Network in the hierarchy, choose one type of road and shift-click in the scene to create a spline. You will need two spines to see a road. 
 
-<p align="left"><img src="images/easyroad5.jpg" width=100%></p>
+<p align="left"><img src="images/easyroad5.jpg" width=50%></p>
 
 Here are some of the roads available in your project:
 
-<p align="left"><img src="images/easyroad6.jpg" width=20%></p>
+<p align="left"><img src="images/easyroad6.jpg" width=40%></p>
 
 6. Other options are to create a crossing.
 
-<p align="left"><img src="images/easyroad7.jpg" width=100%></p>
+<p align="left"><img src="images/easyroad7.jpg" width=50%></p>
 
 7. To rebuild the terrain when the road doesn't follow the terrain properly: click Build Terrain(s). 
 
-<p align="left"><img src="images/easyroad8.jpg" width=100%></p>
+<p align="left"><img src="images/easyroad8.jpg" width=50%></p>
 
 8. To add side objects, you can select them here.
 
-<p align="left"><img src="images/easyroad9.jpg" width=100%></p>
+<p align="left"><img src="images/easyroad9.jpg" width=50%></p>
 
 [EasyRoad Manaual](https://www.easyroads3d.com/v3/html/shortcuts.html)
