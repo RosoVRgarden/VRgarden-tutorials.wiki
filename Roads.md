@@ -18,7 +18,7 @@ You can also create bridges, and the system works particularly well with the Uni
 
 3. Once you are ready, open your scene and install EasyRoad into your project. The software will want to update your scene with all the new roads and sides available from the demo, you want to say yes for both. 
 
-<p align="left"><img src="images/easyroad3.jpg" width=100%><img src="images/easyroad4.jpg" width=10%></p>
+<p align="left"><img src="images/easyroad3.jpg" width=30%><img src="images/easyroad4.jpg" width=30%></p>
 
 4. It's advisable to create a terrain before starting. 
 
