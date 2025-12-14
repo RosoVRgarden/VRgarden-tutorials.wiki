@@ -4,7 +4,7 @@ This tutorial is based on Sykoo's tutorial called [Realistic Lighting](https://w
 
 <p align="left"><img src="images/realight01.jpg"></p>
 
-1. A useful tip is to start from scratch so you can understand the influence of each light and how they interact with one another. Begin by removing all lighting, including the directional light and any environmental lighting such as the skybox. 
+1. A useful tip is to start from scratch so you can understand the influence of each light and how they interact with one another. Begin by removing (or turn off) all lighting, including the directional light and any environmental lighting such as the skybox.
 
 2. Light Setting > Start with the directional light. Play with the rotations X/Y: **rotating around X tilts the sun up/down** and **rotating around Y rotates it east/west**. 
 
