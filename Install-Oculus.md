@@ -5,8 +5,7 @@ Setup.
 
 ## Prepare
 
-1.	Create a Meta Account at the Meta accounts center.  
-You can learn more at Getting Started with Meta Accounts (oculus.com).
+1.	Create a Meta Account at the [Meta accounts center](meta.com).  
 2.	Set up Meta Quest / Oculus developer account with Meta Account
 3.	Set up Meta Quest Companion App on a mobile device from the Google Play Store or the Apple App Store.
 4.	Turn on Quest and connect to Meta Quest Companion app Account.
@@ -15,20 +14,19 @@ You can learn more at Getting Started with Meta Accounts (oculus.com).
 
 ## Connecting Quest to PC<br>
 
-7.	Start the Oculus app and put Quest on.
-https://www.oculus.com/download_app/?id=1582076955407037 <br>
+7.	Download the [Meta Link app](https://www.meta.com/tw/en/quest/setup/?srsltid=AfmBOooYeVZJoLtnFxiMXLAwuqN61Kam1OrbyQeqp2bJsNO1wz29X3Kt) and put Quest on.
 8.	The Quest should prompt you to allow connection. Click Always Allow to enable.
 9.	In Oculus app; Settings->General
 	Turn Allow Apps from Unknown Sources toggle on
-	OpenXR Runtime should be set to Oculus
-10.	In the Quest, enable Oculus Link (preferred) or connect with AirLink (untested).
+	OpenXR Runtime should be set to Meta
+10.	In the Quest, enable Meta Link (preferred) or connect with AirLink (untested).
  
 ## Setting up Unity VR Application to connect to Quest.
 
-11.	Download https://github.com/RosoVRgarden/RosoVRgarden_OpenXR22 <br>
+11.	Download your version of [VRgarden](https://github.com/RosoVRgarden/)<br>
 12.	Open Unity Hub and ADD the RosoVRGarden to your Project list
-13.	Open RosoVRgarden OpenXR22 with Unity 2022.3.X. You will need to confirm opening in a newer version if it is a higher version, that’s ok. 
-14.	Put Quest on
+13.	Open VRgarden and you will need to confirm opening in a newer version if it is a higher version, that’s ok. 
+14.	Put the Quest on
 15.	Quest should prompt you to allow the connection. Click Always Allow to enable.
 16.	In the Quest, click Quick Setting (battery symbol on the left) then click on Quest Link, then Launch.
 	The Quest should be opening a new interface (Quest Link).
