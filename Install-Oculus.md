@@ -28,7 +28,7 @@ Setup.
 13.	Open VRgarden and you will need to confirm opening in a newer version if it is a higher version, that’s ok. 
 14.	Put the Quest on
 15.	Quest should prompt you to allow the connection. Click Always Allow to enable.
-16.	In the Quest, click Quick Setting (battery symbol on the left) then click on Quest Link, then Launch. The Quest should be opening a new interface (Quest Link). If it doesn’t work, you might have to disconnect the Quest from your computer then do it again.
-17.	When you are ready, take the Quest off and play the RosoVRGarden OpenXR22 scene. 
-18.	Press Play in the scene and put the Quest back on. You should see the scene in the headset.
+16.	In the Quest, click **Quick Setting** (battery symbol on the left) then click on **Quest Link**, then click **Launch**. The Quest should be opening a new interface (Quest Link). If it doesn’t work, you might have to disconnect the Quest from your computer then do it again.
+17.	When it's ready, click on the display button so you can see and control your PC from the Quest.
+18.	Press Play in the scene. You should see the scene in the headset.
 
