@@ -13,11 +13,11 @@ The elements of nature are the foliage (trees), grass, flowers, roots, trunk mod
 To get started, have a look at the packages from Naturemanufacture, 
 - the Advanced Foliage Pack 2.0 (Foliage)
 - the Advanced Rock Pack 2.0 (Rock)
-- the Advanced Terrain Grass 2.0 (Grass)
+- the Advanced Terrain Grass (Grass)
 
 You can find good textures for nature in the **Ready Made Nature** packages. They are also available in Landscape Ground Pack 2 or Landscape Ground Pack 3.
 
-You can good trees in **Ready Made Nature** packages but also in packages like Tropical Forest Pack. 
+You can good trees in **Ready Made Nature** packages but also in smaller packages like Tropical Forest Pack, Conifers or the Animated Trees Package which includes a [tutorial](the https://www.youtube.com/watch?v=GDQ9Vk1q1AI). If you are feeling adventurous, you can use the Broccoli Tree Creator with a [tutorial](https://www.youtube.com/watch?v=-2fN4E5tDNM).
 
 # Better Nature: Shaders and Vortex
 
@@ -36,5 +36,4 @@ Another improvement can be done to trees and grass by renormalising their vortex
 9. Generating the output mesh
 10. You can optionally revert back to your original mesh/normals with the “Restore Original Mesh” button.
 
-# Nature Textures
 
