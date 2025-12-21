@@ -8,15 +8,27 @@ Unity also provides its own nature example such as Book Of The Dead: Environment
 
 # Elements of Nature
 
-The elements of nature are the foliage (trees), grass, flowers, roots, trunk models, and ground textures. From Naturemanufacture, you have 
+The elements of nature are the foliage (trees), grass, flowers, roots, trunk models, and ground textures. From Naturemanufacture, have a look at;
 - the Advanced Foliage Pack 2.0
 - the Advanced Rock Pack 2.0 
 - the Advanced Terrain Grass.
 
 # Better Nature: Shaders and Vortex
 
-If you are looking at implementing movement in your foliage, I suggest using custom shaders. These are  programs that run on the GPU (fast) and help you control the appearance of objects in a scene. In nature making, the most famous one is **The Visual Engine** (previously known as The Vegetation Engine) or TVE. The package is extremely well done with great example. There is a good [tutorial](https://www.youtube.com/watch?v=OlYMLqkocso&t=3s) to get you started. The main point is that you can take any assets such as trees or grass and change the shader so they can move with the wind. It's extremely complete and a bit overwhelming in terms of possibilities. To change the shader to TVE, go to **Window > Boxophobic > The Visual Engine > Asset Converter**.
+If you are looking at implementing movement in your foliage, I suggest using custom shaders. These are  programs that run on the GPU (fast) and help you control the appearance of nature in a scene. To improve the look of nature, the most famous one is **The Visual Engine** (previously known as The Vegetation Engine) or TVE for short. The package is extremely well done with great examples (such as the Demo Diaorama). There is a good [tutorial](https://www.youtube.com/watch?v=OlYMLqkocso&t=3s) to get you started. The main advantage of this tool is that you can take any assets such as trees or grass and change the shader so they can move with the wind and follow the seasons. It's extremely complete and a bit overwhelming in terms of possibilities. To change the shader to TVE, go to **Window > Boxophobic > The Visual Engine > Asset Converter**.
 
-Another improvement can be done to trees and grass by renormalising their vortex. It's a little complex but makes a big difference to the quality of characters.
+Another improvement can be done to trees and grass by renormalising their vortex. It's a little complex but makes a big difference to the appearance of trees. From the package manager, download Foliage Renormalizer. It works out of the box in URP. 
+
+1. Add the ‘Foliage Renormalizer Utility’ Component to your Foliage (use parent if separated)
+2. Set your ‘Target Renderer’ to Leaves
+3. Set your save paths.
+4. Grass Mode Tickbox
+5. If the foliage mesh is grass (or a similar small detail, like clovers), select grass mode and move on to the Grass Mode guide. Otherwise, leave unchecked and move onto the General Mode guide.
+6. Grass mode: “Generate New Normals”
+7. General mode: General mode has 2 steps: Generating the proxy mesh, and then Generating the Output Mesh.
+8. You can then optionally view the generated proxy mesh by clicking “Show Proxy Mesh”
+9. Generating the output mesh
+10. You can optionally revert back to your original mesh/normals with the “Restore Original Mesh” button.
+
 
 # Beyond Nature
