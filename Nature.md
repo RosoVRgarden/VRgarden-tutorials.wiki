@@ -8,16 +8,22 @@ Unity also provides its own nature example such as Book Of The Dead: Environment
 
 # Elements of Nature
 
-The elements of nature are the foliage (trees), grass, flowers, roots, trunk models, and ground textures. From Naturemanufacture, have a look at;
-- the Advanced Foliage Pack 2.0
-- the Advanced Rock Pack 2.0 
-- the Advanced Terrain Grass.
+The elements of nature are the foliage (trees), grass, flowers, roots, trunk models, and ground textures. Trees, grass and flowers are either available as a meshes (you can put them anywhere) or as terrain elements, beware of that difference. 
+
+To get started, have a look at the packages from Naturemanufacture, 
+- the Advanced Foliage Pack 2.0 (Foliage)
+- the Advanced Rock Pack 2.0 (Rock)
+- the Advanced Terrain Grass 2.0 (Grass)
+
+You can find good textures for nature in the **Ready Made Nature** packages. They are also available in Landscape Ground Pack 2 or Landscape Ground Pack 3.
+
+You can good trees in **Ready Made Nature** packages but also in packages like Tropical Forest Pack. 
 
 # Better Nature: Shaders and Vortex
 
 If you are looking at implementing movement in your foliage, I suggest using custom shaders. These are  programs that run on the GPU (fast) and help you control the appearance of nature in a scene. To improve the look of nature, the most famous one is **The Visual Engine** (previously known as The Vegetation Engine) or TVE for short. The package is extremely well done with great examples (such as the Demo Diaorama). There is a good [tutorial](https://www.youtube.com/watch?v=OlYMLqkocso&t=3s) to get you started. The main advantage of this tool is that you can take any assets such as trees or grass and change the shader so they can move with the wind and follow the seasons. It's extremely complete and a bit overwhelming in terms of possibilities. To change the shader to TVE, go to **Window > Boxophobic > The Visual Engine > Asset Converter**.
 
-Another improvement can be done to trees and grass by renormalising their vortex. It's a little complex but makes a big difference to the appearance of trees. From the package manager, download Foliage Renormalizer. It works out of the box in URP. 
+Another improvement can be done to trees and grass by renormalising their vortex. It's a little complex but makes a big difference to the appearance of trees. From the package manager, download **Foliage Renormalizer**. It works out of the box in URP. 
 
 1. Add the ‘Foliage Renormalizer Utility’ Component to your Foliage (use parent if separated)
 2. Set your ‘Target Renderer’ to Leaves
@@ -30,5 +36,5 @@ Another improvement can be done to trees and grass by renormalising their vortex
 9. Generating the output mesh
 10. You can optionally revert back to your original mesh/normals with the “Restore Original Mesh” button.
 
+# Nature Textures
 
-# Beyond Nature
