@@ -25,6 +25,6 @@ The volume rolloff allows you to either change the volume linearly (easy) but on
 
 6. Sound source: [freesound.org](https://freesound.org) and [sounddogs.com](https://sounddogs.com)
 
-7. More [tutorials](https://www.youtube.com/watch?v=QHfLHLemnk0)
+7. Further tutorials on [Audiosource](https://www.youtube.com/watch?v=QHfLHLemnk0) and [Audio Spatialization](https://www.youtube.com/watch?v=qzHpkGtcUM0)
 
 8. Audio source is a relatively easy way to setup some sounds in your scene to improve immersion. There are other assets available that will allow you to work more precisely with space such as [Audiobounce](https://assetstore.unity.com/packages/tools/audio/audiobounce-265785)
