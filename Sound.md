@@ -23,4 +23,4 @@ The volume rolloff allows you to either change the volume linearly (easy) but on
 
 <p align="left"><img src="images/audio02.png"/></p>
 
-6. Sound source: [freesound.org](https://freesound.org) and [https://sounddogs.com](https://sounddogs.com)
+6. Sound source: [freesound.org](https://freesound.org) and [sounddogs.com](https://sounddogs.com)
