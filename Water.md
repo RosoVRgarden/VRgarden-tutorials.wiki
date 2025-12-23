@@ -83,7 +83,7 @@ If you want to create some liquid simulation, [Orb fluid](https://assetstore.uni
 
 ## 6. Liquid Simulation 
 
-[Liquid Volume Pro 2](https://assetstore.unity.com/packages/vfx/shaders/liquid-volume-pro-2-129967) is an easy to use asset to create liquids. It is similar to Liquid Volume but allows the use of multiple liquid at once. The package also contains multiple beakers and flasks as example of containers. It's also easy to use programmatically so to control the level of the liquid. Here is an example of code based on the scene with the CylinderFlask. Create an empty 3D object, insert the following code as a script and drag the flask into Liquid. Start the project and you should be able to change the level of the liquid interactively.
+[Liquid Volume Pro 2](https://assetstore.unity.com/packages/vfx/shaders/liquid-volume-pro-2-129967) is an easy to use asset to create liquids. It is similar to Liquid Volume but allows the use of multiple types of liquid at once, to create chemistry for example. The package contains multiple beakers and flasks as example of ready to use containers. It's also easy to use programmatically so to control the level of the liquid. Here is an example of code based on the scene with the CylinderFlask (all demo scenes are called Scene, unfortunately). Create an empty 3D object, insert the following code as a script and drag the flask into Liquid. Start the project and you should be able to change the level of the liquid interactively.
 
 ```
 using UnityEngine;
@@ -106,15 +106,15 @@ public class SliderController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        level = Mathf.Clamp(level, 0f, 1f); // redundant
+        level = Mathf.Clamp(level, 0f, 1f);
         lv.level = level;
     }
 }
 ```
 
-## 7. Unity Shader Graph
+## 7. DIY Liquid 
 
-Liquid Effect Tutorial
+You can create your liquid if you prefer, using Unity Shader Graph. The [liquid effect tutorial](https://www.youtube.com/watch?v=tI3USKIbnh0) is a complete tutorials on how to do that. The author also sells the result for $5. 
 
 ## 7. Add life to your water
 You can add life to your water by adding fish, such as the [Fish School Bundle](https://assetstore.unity.com/account/assets) or [corals](https://assetstore.unity.com/packages/3d/vegetation/plants/corals-153595)
