@@ -61,7 +61,7 @@ For a small piece of water, **URP Water** is an easy to use water. First you nee
 
 4.1 You need to create a material (+ sign, near the Assets) and choose URP Water > Standard in the list of shaders. Play with the options and look at the demo. In the mode, the flow is an interesting way to create movement in the water. The reflexion can come from many places, use a reflexion probe as it is the easiest. The foam shows around the object that intersects with the water and the caustic is similar to the caustic effect seen earlier (only simpler).
 
-## 5. Liquid Simulation
+## 5. Liquid Simulation (heavy)
 
 If you want to create some liquid simulation, [Orb fluid](https://assetstore.unity.com/packages/tools/physics/obi-fluid-63067) is an excellent tool, although it requires a significant amount of CPU power.
 
@@ -81,7 +81,7 @@ If you want to create some liquid simulation, [Orb fluid](https://assetstore.uni
 
 <p align="left"><img src="images/water17.jpg" width=50%></p>
 
-## 6. Liquid Simulation 
+## 6. Liquid Simulation (light)
 
 [Liquid Volume Pro 2](https://assetstore.unity.com/packages/vfx/shaders/liquid-volume-pro-2-129967) is an easy to use asset to create liquids. It is similar to Liquid Volume but allows the use of multiple types of liquid at once, to create chemistry for example. The package contains multiple beakers and flasks as example of ready to use containers. It's also easy to use programmatically so to control the level of the liquid. Here is an example of code based on the scene with the CylinderFlask (all demo scenes are called Scene, unfortunately). Create an empty 3D object, insert the following code as a script and drag the flask into Liquid. Start the project and you should be able to change the level of the liquid interactively.
 
