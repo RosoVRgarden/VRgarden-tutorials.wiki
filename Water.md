@@ -63,13 +63,13 @@ For a small piece of water, **URP Water** is an easy to use water. First you nee
 
 ## 5. Liquid Simulation
 
-If you want to create some liquid simulation, [Orb fluid](https://assetstore.unity.com/packages/tools/physics/obi-fluid-63067) is an excellent tool, although it requires a significant amount of CPU power. 
+If you want to create some liquid simulation, [Orb fluid](https://assetstore.unity.com/packages/tools/physics/obi-fluid-63067) is an excellent tool, although it requires a significant amount of CPU power.
 
 5.1 After installing the package, you will need to update the tool so it can work with URP. Open one of the scenes such as FluidViscosity. Open TestEnvironment in the hierarchy, move to the bottom, and change the material shader to lit.  
 
 <p align="left"><img src="images/water14.jpg" width=80%></p>
 
-5.2 Then go to the Assets > Settings and select URP-HighFidelity. Tick on Depth Texture and Opaque Texture.
+5.2 Then go to the **Assets > Settings** and select URP-HighFidelity. Tick on Depth Texture and Opaque Texture.
 
 <p align="left"><img src="images/water15.jpg" width=80%></p>
 
@@ -81,7 +81,42 @@ If you want to create some liquid simulation, [Orb fluid](https://assetstore.uni
 
 <p align="left"><img src="images/water17.jpg" width=50%></p>
 
-## 6. Add life to your water
+## 6. Liquid Simulation 
+
+[Liquid Volume Pro 2](https://assetstore.unity.com/packages/vfx/shaders/liquid-volume-pro-2-129967) is an easy to use asset to create liquids. It is similar to Liquid Volume but allows the use of multiple liquid at once. The package also contains multiple beakers and flasks as example of containers. It's also easy to use programmatically so to control the level of the liquid. 
+
+'''
+using UnityEngine;
+using LiquidVolumeFX;
+
+public class SliderController : MonoBehaviour
+{
+    public LiquidVolume liquid;
+    private LiquidVolume lv;
+
+    [Range(0f, 2f)]
+    public float level = 0.5f;
+    
+    // Start is called before the first frame update
+    void Start()
+    {
+        lv = liquid.GetComponent<LiquidVolume>();
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        level = Mathf.Clamp(level, 0f, 1f); // redundant
+        lv.level = level;
+    }
+}
+'''
+
+## 7. Unity Shader Graph
+
+Liquid Effect Tutorial
+
+## 7. Add life to your water
 You can add life to your water by adding fish, such as the [Fish School Bundle](https://assetstore.unity.com/account/assets) or [corals](https://assetstore.unity.com/packages/3d/vegetation/plants/corals-153595)
 
 ## More information
