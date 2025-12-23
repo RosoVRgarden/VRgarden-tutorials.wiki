@@ -114,7 +114,7 @@ public class SliderController : MonoBehaviour
 
 ## 7. DIY Liquid 
 
-You can create your liquid if you prefer, using Unity Shader Graph. The [liquid effect tutorial](https://www.youtube.com/watch?v=tI3USKIbnh0) is a complete tutorials on how to do that. The author also sells the result for $5. 
+You can create your liquid if you prefer, using Unity Shader Graph. [Shader Graphs](https://www.youtube.com/watch?v=TbZYoSu1w8Y) are powerful ways to create textures and effects in Unity.The [liquid effect tutorial](https://www.youtube.com/watch?v=tI3USKIbnh0) is a complete tutorials on how to do that. The author also sells the result for $5. 
 
 ## 7. Add life to your water
 You can add life to your water by adding fish, such as the [Fish School Bundle](https://assetstore.unity.com/account/assets) or [corals](https://assetstore.unity.com/packages/3d/vegetation/plants/corals-153595)
