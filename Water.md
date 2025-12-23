@@ -85,10 +85,10 @@ If you want to create some liquid simulation, [Orb fluid](https://assetstore.uni
 You can add life to your water by adding fish, such as the [Fish School Bundle](https://assetstore.unity.com/account/assets) or [corals](https://assetstore.unity.com/packages/3d/vegetation/plants/corals-153595)
 
 ## More information
-[RAM 3](https://www.youtube.com/watch?v=VI7CiHcemzU)
-[KWS Water System](https://www.youtube.com/watch?v=8_NSuJBELus)
-[Water Caustics Effect for URP v2](https://www.youtube.com/watch?v=0R-_6YSN31s)
-[Water Caustics Effect User Manual](https://hacoapp.com/asset/wce/v2/ManualPDF.pdf)
-[URP Water manual](https://yvgrafix.bitdocs.ai/share/d/NT0HV9q9FpgCZJZI)
-[Obi 7 User Manual](https://obi.virtualmethodstudio.com/manual/7.1/fluidrendering.html)
+[RAM 3](https://www.youtube.com/watch?v=VI7CiHcemzU)<br>
+[KWS Water System](https://www.youtube.com/watch?v=8_NSuJBELus)<br>
+[Water Caustics Effect for URP v2](https://www.youtube.com/watch?v=0R-_6YSN31s)<br>
+[Water Caustics Effect User Manual](https://hacoapp.com/asset/wce/v2/ManualPDF.pdf)<br>
+[URP Water manual](https://yvgrafix.bitdocs.ai/share/d/NT0HV9q9FpgCZJZI)<br>
+[Obi 7 User Manual](https://obi.virtualmethodstudio.com/manual/7.1/fluidrendering.html)<br>
 
