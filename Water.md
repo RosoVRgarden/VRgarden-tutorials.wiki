@@ -83,7 +83,7 @@ If you want to create some liquid simulation, [Orb fluid](https://assetstore.uni
 
 ## 6. Liquid Simulation 
 
-[Liquid Volume Pro 2](https://assetstore.unity.com/packages/vfx/shaders/liquid-volume-pro-2-129967) is an easy to use asset to create liquids. It is similar to Liquid Volume but allows the use of multiple liquid at once. The package also contains multiple beakers and flasks as example of containers. It's also easy to use programmatically so to control the level of the liquid. 
+[Liquid Volume Pro 2](https://assetstore.unity.com/packages/vfx/shaders/liquid-volume-pro-2-129967) is an easy to use asset to create liquids. It is similar to Liquid Volume but allows the use of multiple liquid at once. The package also contains multiple beakers and flasks as example of containers. It's also easy to use programmatically so to control the level of the liquid. Here is an example of code based on the scene with the CylinderFlask. Create an empty 3D object, insert the following code as a script and drag the flask into Liquid. Start the project and you should be able to change the level of the liquid interactively.
 
 ```
 using UnityEngine;
