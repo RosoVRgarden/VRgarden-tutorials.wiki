@@ -1,6 +1,6 @@
 # VRgarden tutorials: splines.
 
-Splines make it easy to work with curves and paths. This tutorial demonstrates how to use the Splines package to solve common spline use cases, animating a GameObject's position and rotation along a spline.</p>
+Splines tools make it easy to work with curves to create patterns or animations. This tutorial demonstrates how to use the Splines package to solve common spline use cases, animating a GameObject's position and rotation along a spline.</p>
 
 1. Using the package manager, download Spline package (Unity Registry).
 
