@@ -17,7 +17,7 @@ To get started, have a look at the packages from Naturemanufacture,
 
 You can find good textures for nature in the **Ready Made Nature** packages. They are also available in Landscape Ground Pack 2 or Landscape Ground Pack 3 if you need a smaller package.
 
-You can good trees in **Ready Made Nature** packages but also in smaller packages like Tropical Forest Pack, Conifers (free) or the Animated Trees Package which includes a [tutorial](the https://www.youtube.com/watch?v=GDQ9Vk1q1AI). If you are feeling adventurous, you can use the Broccoli Tree Creator with a [tutorial](https://www.youtube.com/watch?v=-2fN4E5tDNM).
+You can good trees in **Ready Made Nature** packages but also in smaller packages like Tropical Forest Pack, Conifers (free) or the Animated Trees Package which includes a [tutorial](the https://www.youtube.com/watch?v=GDQ9Vk1q1AI). If you are feeling adventurous, you can use the Broccoli Tree Creator with a [tutorial(https://www.youtube.com/watch?v=-2fN4E5tDNM).
 
 # Better Nature: Shaders and Vortex
 
