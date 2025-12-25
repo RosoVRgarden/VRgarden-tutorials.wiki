@@ -37,4 +37,4 @@ Another improvement can be done to trees and grass by renormalising their vortex
 10. You can optionally revert back to your original mesh/normals with the “Restore Original Mesh” button.
 
 # More
-[Speedtree](https://unity.com/products/speedtree) is one of the best tools to make trees. You can use it for free but you need to pay a license fee (USD 19) if you want to export your tree to Unity.
+[Speedtree](https://unity.com/products/speedtree) is one of the best tools to make trees. You can use it for free but you need to pay a license fee (USD 19) if you want to export your tree to Unity. Here is a [tutorial](https://www.youtube.com/watch?v=hI7lQq4m_J8) that shows how a professional studio uses this tool.
