@@ -6,8 +6,6 @@ In my opinion, the best and most up to date natures in Unity are from the compan
 
 Unity also provides its own nature example such as Book Of The Dead: Environment (HDRP only) and Unity Terrain - URP Demo that you can download for free from the asset store. There is another interesting one that you install from the Unity hub, it's part of the [Universal 3D sample](https://unity.com/demos/urp-3d-sample), and is called the Oasis. It's a simple scene in the desert from which you can learn the best practices but also use as an asset for a project. It also comes with a [tutorial](https://www.youtube.com/watch?v=lg1W3Deoprg) if you need a quick immersion into the possibilities offered by this assets.
 
-
-
 # Elements of Nature
 
 The elements of nature are the foliage (trees), grass, flowers, roots, trunk models, and ground textures. Trees, grass and flowers are either available as a meshes (you can put them anywhere) or as terrain elements, beware of that difference. The Quixel library has many meshes (standalone objects) such as roots, trunk models for added realism.
