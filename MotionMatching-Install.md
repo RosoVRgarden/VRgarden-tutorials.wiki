@@ -38,3 +38,5 @@ Click on Unity registry, click +, add package by name).
 15. Go to Assets\Plugins\Threepeat\MMCLocomotion\Integrations\DreamteckSplines_Integration and import.
 
 16. Open the scene: MMLCCore_ExampleScene_Splines and test the available splines (SplinePurple, SplineGreen or SplineYellow for example)
+
+17. See how to use [[MotionMatching]]
