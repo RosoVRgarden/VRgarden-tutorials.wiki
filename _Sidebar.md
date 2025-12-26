@@ -39,7 +39,8 @@
 * [[Character Controller 4]]
 * [[AI Navmesh]]
 * [[CC4_Timeline]]
-* [[MotionMatching]]
+* [[MotionMatching Install]]
+* [[MotionMatching Spline]]
 
 **Interaction**
 * [[PolyDoor]]
