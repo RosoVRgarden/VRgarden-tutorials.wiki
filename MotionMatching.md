@@ -25,6 +25,6 @@ If you can't find it, NGInputScheme_SplineCinematic1 is in Assets › Plugins > 
 
 7. Test your animation to see if it works as expected. 
 
-8. If you need your animation to loop, there are no options in the PlayerCharacter. It has to be done in the spline. Select your spline and look for the Triggers option. Add a trigger then click on +,  and drag thee PlayerCharacer in the target box. Select Runtime and MMCSplineHelperUtility.RestartSpline script. At the end of the spline, the script will restart the spline for you.
+8. If you need your animation to loop, there are no options in the PlayerCharacter, it has to be done in the spline. Select your spline and look for the **Triggers option**. Add a trigger then click on +. Drag the PlayerCharacer in the target box then select Runtime Only and choose the **MMCSplineHelperUtility.RestartSpline** script. At the end of the spline, the script will restart the spline for you.
 
 <p align="left"><img src="images/spline05.jpg" width=80%></p>
