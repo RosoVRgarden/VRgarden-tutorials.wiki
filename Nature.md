@@ -27,7 +27,7 @@ You can good trees in **Ready Made Nature** packages but also in smaller package
 
 If you are looking at implementing movement in your foliage, I suggest using custom shaders. These are  programs that run on the GPU (fast) and help you control the appearance of nature in a scene. To improve the look of nature, the most famous one is **The Visual Engine** (previously known as The Vegetation Engine) or TVE for short. The package is extremely well done with great examples (such as the Demo Diaorama). There is a good [tutorial](https://www.youtube.com/watch?v=OlYMLqkocso&t=3s) to get you started. The main advantage of this tool is that you can take any assets such as trees or grass from other collections and change the shader so they can move with the wind and follow the seasons. It's extremely complete and a bit overwhelming in terms of possibilities. To change the shader to TVE, go to **Window > Boxophobic > The Visual Engine > Asset Converter**.
 
-<p align="left"><img src="images/tve02.jpg" width=80%></p>
+<p align="left"><img src="images/tve02.jpg" width=50%></p>
 
 Another improvement can be done to trees and grass by renormalising their vortex. It's a little complex but makes a big difference to the appearance of trees which can then be used in the The Visual Engine. From the package manager, download **Foliage Renormalizer**. It works out of the box in URP. 
 
