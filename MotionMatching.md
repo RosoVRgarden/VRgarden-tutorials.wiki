@@ -1,53 +1,30 @@
-# VRgarden tutorials: Motion Matching
+# VRgarden tutorials: Motion Matching - Spline 
 
-1. Make sure Burst, Mathematics are installed (Package Manager: Unity Registry)
+1. You can either install through the procedure [[MotionMatching Install]] or use the installer in the common folder. 
 
-2. Install com.unity.playablegraph-visualizer, com.unity.jobs from the Package Manager. 
-Click on Unity registry, click +, add package by name).
+2. Open the scene: MMLCCore_ExampleScene_Splines and test the available splines (SplinePurple, SplineGreen or SplineYellow for example)
 
-3. Install Collections to use with Jobs and Burst compiler (Unity Registry)
+3. Click on PlayerCharacter > NG Character. 
+Double click on NGInputScheme_SplineCinematic1 and choose a spline that you drag into **Wanted Spline**. See [tutorial](https://www.youtube.com/results?search_query=MMLC+Dreamteck+Splines) for complete information. 
 
-4. Install <b>Motion Matching for Unity (MxM)</b> from the Package Manager. MMU is the original package, it's now free on the assets store. Video tutorials are available here: https://www.youtube.com/@animationuprising7107
-
-5. Install <b>Strider</b> (BUT skip the dependencies popup). This tool adds realism to the characters movement.
-
-6. Go to Assets\Plugins\AnimationUprising\Strider\Integrations\StriderMxMIntegration then import StriderBipedMxM integration
-
-7. Install <b>Motion-Matching Locomotion Controller (MMLC)</b> from the Package Manager. MMLC leverages the MxM asset along with several optional animation sets and integrations to provide realistic movements for your projects without having to learn how to configure motion matching yourself. Video tutorials are available here: https://www.youtube.com/results?search_query=Motion-Matching+Locomotion+Controller+(MMLC)
-
-8. Go to <b>Assets\Plugins\Threepeat\MMCLocomotion\Integrations\Strider_Integration</b> and import.
-
-9. Choose any object in the hierarchy. In the Inspector>Layer, click add layer then setup Layer 10 to be GrounderOnly and 11 to be GrounderIgnore (see below).
-
-<p align="left"><img src="images/grounder01.png"/></p>
-
-10. Adjust the layers to <b>GrounderOnly</b> for all the stairs in the environment
-
-<p align="left"><img src="images/grounder02.png"/></p>
-
-11. Adjust the layer to <b>GrounderIgnore</b> for all the NG Character Controller Wrappers.
-
-<p align="left"><img src="images/grounder03.png"/></p>
-
-12. If you see pink materials in the demo scenes: upgrade all materials to URP: Window -> Rendering -> Render Pipeline Converter -> Convert all Built-in Materials to URP
-
-13. Open the relevant demo scene for your configuration to confirm all advertised functions work as expected before moving on to setting up custom characters and behaviours.
-
-14. Install <b>Dreamteck Splines</b>. This tool allows to move characters along splines.
-
-15. Go to Assets\Plugins\Threepeat\MMCLocomotion\Integrations\DreamteckSplines_Integration and import.
-
-16. Open the scene: MMLCCore_ExampleScene_Splines and test the available splines (SplinePurple, SplineGreen or SplineYellow for example)
-
-17. Click on PlayerCharacter > NG Character. 
-Double click on NGInputScheme_SplineCinematic1 and choose a spline that you drag into Wanted Spline. See tutorials for more: https://www.youtube.com/results?search_query=MMLC+Dreamteck+Splines
-
-<p align="left"><img src="images/spline01.jpg" width="50%" height="50%"></p>
+<p align="left"><img src="images/spline01.jpg" width="50%"></p>
 
 If you can't find it, NGInputScheme_SplineCinematic1 is in Assets › Plugins > Threepeat › MMCLocomotion › Integrations › Splines.
 
-<p align="left"><img src="images/spline02.jpg" width="50%" height="50%"></p>
+<p align="left"><img src="images/spline02.jpg" width="50%"></p>
 
-18. Create your own spline, go to GameObject>3D Object>Spline Computer and drag it into the Wanted Spline to test. 
+4. Create your own spline, go to **GameObject>3D Object>Spline Computer** 
 
-<p align="left"><img src="images/spline03.jpg" width="50%" height="50%"></p>
+<p align="left"><img src="images/spline03.jpg" width="50%"></p>
+
+6. You can choose the type of spline in the preferences, such as Hermite (simple), Bezier, B-Spline and Linear. My favourite is the Bezier spline that you find in Adobe Illustrator. See [User Manual](https://dreamteck-splines.netlify.app/#/./pages/spline_computer_settings/spline_computer_settings) for more information. 
+
+<p align="left"><img src="images/spline04.jpg" width=10%></p>
+
+5. Once you have drawn your spline, drag it into the **Wanted Spline** to test. You may get a bug such as Type Unmatched which means that the spline is not recognised by the NGInputScheme. It's not correct and it's not quite clear yet where the issue orignates. I suggest restarting or re-installing the Dreamteck Spline for the moment. 
+
+6. Test your animation to see if it works as expected. 
+
+7. If you need your animation to loop, there are no options in the PlayerCharacter. It has to be done in the spline. Select your spline and look for the Triggers option. Add a trigger then click on +,  and drag thee PlayerCharacer in the target box. Select Runtime and MMCSplineHelperUtility.RestartSpline script. At the end of the spline, the script will restart the spline for you.
+
+p align="left"><img src="images/spline06.jpg" width=10%></p>
