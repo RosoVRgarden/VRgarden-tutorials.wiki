@@ -1,6 +1,6 @@
 Unity Terrain and assistive assets such as Gaia Pro or Microverse (preferred) are great ways to get you started with beautiful nature. Here, I'm examining other possibilities from ready made nature to improving existing natural elements such as trees and grass. 
 
-<p align="left"><img src="images/tve01.jpg" width=50%></p>
+<p align="left"><img src="images/tve01.jpg" width=80%></p>
 
 # Ready Made Nature
 
@@ -8,7 +8,7 @@ In my opinion, the best and most up to date natures in Unity are from the compan
 
 Unity also provides its own nature example such as Book Of The Dead: Environment (HDRP only) and Unity Terrain - URP Demo that you can download for free from the asset store. There is another interesting one that you install from the Unity hub, it's part of the [Universal 3D sample](https://unity.com/demos/urp-3d-sample), and is called the Oasis. It's a simple scene in the desert from which you can learn the best practices but also use as an asset for a project. It also comes with a [tutorial](https://www.youtube.com/watch?v=lg1W3Deoprg) if you need a quick immersion into the possibilities offered by this assets.
 
-<p align="left"><img src="images/tve03.jpg" width=50%></p>
+<p align="left"><img src="images/tve03.jpg" width=80%></p>
 
 # Elements of Nature
 
@@ -27,7 +27,7 @@ You can good trees in **Ready Made Nature** packages but also in smaller package
 
 If you are looking at implementing movement in your foliage, I suggest using custom shaders. These are  programs that run on the GPU (fast) and help you control the appearance of nature in a scene. To improve the look of nature, the most famous one is **The Visual Engine** (previously known as The Vegetation Engine) or TVE for short. The package is extremely well done with great examples (such as the Demo Diaorama). There is a good [tutorial](https://www.youtube.com/watch?v=OlYMLqkocso&t=3s) to get you started. The main advantage of this tool is that you can take any assets such as trees or grass from other collections and change the shader so they can move with the wind and follow the seasons. It's extremely complete and a bit overwhelming in terms of possibilities. To change the shader to TVE, go to **Window > Boxophobic > The Visual Engine > Asset Converter**.
 
-<p align="left"><img src="images/tve02.jpg" width=50%></p>
+<p align="left"><img src="images/tve02.jpg" width=80%></p>
 
 Another improvement can be done to trees and grass by renormalising their vortex. It's a little complex but makes a big difference to the appearance of trees which can then be used in the The Visual Engine. From the package manager, download **Foliage Renormalizer**. It works out of the box in URP. 
 
