@@ -1,6 +1,6 @@
 # VRgarden tutorials: Motion Matching - Spline 
 
-1. You can either install through the procedure [[MotionMatching Install]] or use the installer in the common folder. 
+1. You can either install through the procedure explained in the [[MotionMatching Install]] or use the installer in the common folder. 
 
 2. Open the scene: MMLCCore_ExampleScene_Splines and test the available splines (SplinePurple, SplineGreen or SplineYellow for example)
 
