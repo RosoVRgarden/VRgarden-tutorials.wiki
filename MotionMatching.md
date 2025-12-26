@@ -19,7 +19,7 @@ If you can't find it, NGInputScheme_SplineCinematic1 is in Assets › Plugins > 
 
 6. You can choose the type of spline in the preferences, such as Hermite (simple), Bezier, B-Spline and Linear. My favourite is the Bezier spline that you find in Adobe Illustrator. See [User Manual](https://dreamteck-splines.netlify.app/#/./pages/spline_computer_settings/spline_computer_settings) for more information. 
 
-<p align="left"><img src="images/spline04.jpg" width=10%></p>
+<p align="left"><img src="images/spline04.jpg" width=80%></p>
 
 5. Once you have drawn your spline, drag it into the **Wanted Spline** to test. You may get a bug such as Type Unmatched which means that the spline is not recognised by the NGInputScheme. It's not correct and it's not quite clear yet where the issue orignates. I suggest restarting or re-installing the Dreamteck Spline for the moment. 
 
@@ -27,4 +27,4 @@ If you can't find it, NGInputScheme_SplineCinematic1 is in Assets › Plugins > 
 
 7. If you need your animation to loop, there are no options in the PlayerCharacter. It has to be done in the spline. Select your spline and look for the Triggers option. Add a trigger then click on +,  and drag thee PlayerCharacer in the target box. Select Runtime and MMCSplineHelperUtility.RestartSpline script. At the end of the spline, the script will restart the spline for you.
 
-p align="left"><img src="images/spline05.jpg" width=10%></p>
+<p align="left"><img src="images/spline05.jpg" width=80%></p>
