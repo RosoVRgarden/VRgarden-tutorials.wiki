@@ -2,7 +2,7 @@
 
 1. You can either install through the procedure explained in the [[MotionMatching Install]] or use the installer in the common folder. 
 
-2. Open the scene: MMLCCore_ExampleScene_Splines and test the available splines (SplinePurple, SplineGreen or SplineYellow for example)
+2. One of the easiest way to use MotionMatching is to create a spline so the character follows your direction but also adapt the animation on the type of terrain. Open the scene: MMLCCore_ExampleScene_Splines and test the available splines (SplinePurple, SplineGreen or SplineYellow for example)
 
 3. Click on PlayerCharacter > NG Character. 
 Double click on NGInputScheme_SplineCinematic1 and choose a spline that you drag into **Wanted Spline**. See [tutorial](https://www.youtube.com/results?search_query=MMLC+Dreamteck+Splines) for complete information. 
