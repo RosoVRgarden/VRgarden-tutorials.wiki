@@ -4,7 +4,7 @@ Splines make it easy to work with curves and paths. This tutorial demonstrates h
 
 1. Using the package manager, download Spline package (Unity Registry).
 
-<p align="left"><img src="images/sspline01.jpg" width=10%></p>
+<p align="left"><img src="images/sspline01.jpg" width=50%></p>
 
 For more information, watch the excellent tutorial on Spline by the Unity team. 
 
