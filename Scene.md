@@ -10,5 +10,8 @@ Prefab World Builder is a good tool for collecting prefabs (objects) in one scen
 
 YAPP is another good tool but it has a different use. It allows you to organise a space that requires a certain level of randomness (a pile of rubbish, for example). 
 
+## Pivot
+
+Pivots (or anchors) is one of the most annoying things in Unity. This tools doesn't allow you to change the pivot definitely but to do so temporarily do you can rotate and scale from the this pivot. By temporarily, it means that that the settings will not change in the way you handle the object in the Transform. So, it's a good, practical tool to setup a scene, but it won't help you to make a pivot for a window or a door. 
 
 
