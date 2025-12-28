@@ -16,9 +16,10 @@ Go to **Assets>Create>Audio Mixer**</p>
 
 4. Import and choose your AudioClip, decide to **Play on Awake** (off if you trigger the sound through programming) and **Loop** the sound. Move **Spatial Blend** to 1. Then, define the **distance** at which the volume is set to the maximum, the min distance. The max distance is how the sound will be heard from the player. 1/500 as suggest by Unity doesn't make mush sense, it will look like 5/10 for a sound that bleeds to the outside or even 10/11 if you want the sound to transition quickly.</p>
 
-The **volume rolloff** allows you to either change the volume linearly (easy) but once you know what you want, you may want to change it to logarithmic which is closer to reality.
+The **volume rolloff** allows you to change the volume linearly (easy) but once you know what you want, you may want to change it to a logarithmic setting which is closer to reality.
 
 <p align="left"><img src="images/audio04.png"/></p>
+
 5. In the **Output** of the Audio Source, choose Master (that’s your Audio Mixer).</p>
 
 <p align="left"><img src="images/audio02.png"/></p>
