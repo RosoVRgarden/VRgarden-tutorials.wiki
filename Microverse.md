@@ -32,7 +32,7 @@
 
 8. Objects are houses in the basic module and the audio is just birds, you can ignore.</p>
 
-9. Road are easy to setup. I recommend using the spline tool (2) in order to place them in your scene. It’s then really easy to move them around if necessary.</p>
+9. Road are easy to setup. I recommend checking the specific tutorial that I have made about [[roads]], specifically the second part that is dedicated to Microverse Roads.</p>
 
 10. The Global setting gives you a series of option of light from sunrise to sunset. It helps a lot with the lighting of the scene.</p>
 
@@ -40,6 +40,5 @@
 
 Basic: <a href="https://www.youtube.com/watch?v=MoUk0R9XM_w&amp;t=371s"><span class="s3">https://www.youtube.com/watch?v=MoUk0R9XM_w&amp;t=371s</span></a></span></p>
 <p class="p4"><span class="s2">Filter system: <a href="https://www.youtube.com/watch?v=J1a2JIKKhqI"><span class="s3">https://www.youtube.com/watch?v=J1a2JIKKhqI</span></a></span></p>
-<p class="p4"><span class="s2">Roads: <a href="https://www.youtube.com/watch?v=PI0HSqP78EY"><span class="s3">https://www.youtube.com/watch?v=PI0HSqP78EY</span></a></span></p>
 <p class="p4"><span class="s2">Version 1.5: <a href="https://www.youtube.com/watch?v=dVE0DOGrmhg&amp;t=2s"><span class="s3">https://www.youtube.com/watch?v=dVE0DOGrmhg&amp;t=2s</span></a></span></p>
 
