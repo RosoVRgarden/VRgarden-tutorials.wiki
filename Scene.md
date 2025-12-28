@@ -2,7 +2,7 @@ The scene page recommends a series of tools that you will want to use to facilit
 
 ## Navigation
 
-SceneNav and QuickNav are two essential tools that will set then you navigate between folders (QickNav) or places in your scene (SceneMark) in Unity.
+SceneNav and QuickNav are two essential tools that will set then you navigate between folders (QuickNav) or places in your scene (SceneMark) in Unity.
 
 SceneMark
 <p align="left"><img src="images/scenmark.jpg" width=50%></p>
