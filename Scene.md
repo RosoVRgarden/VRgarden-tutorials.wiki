@@ -40,7 +40,7 @@ Create a container by clicking new. In Unity, a container is a data reference th
 
 Pivots (or anchors) is one of the most annoying things in Unity. This tool will allow you to change the pivot temporarily or definitively. Once installed, press the 'u' button to call power pivot. Then use the 'v' button to snap to one of the vertices or vertex. To modify a pivot permanently you will have to select the Cursor tab (first one) and then choose the Change Pivot Mode. Once you have placed the pivot at the right place, you can then click Save. The mesh will be changed to a new mesh ending with pp (power pivot). You can always revert back if necessary. 
 
-Alternatively,you can either change the [[pivot]] manually or by exporting your object in Rhino by centering it on [0,0,0] which is the easiest.
+Alternatively, you can either change the [[pivot]] manually or by exporting your object in Rhino by centering it on [0,0,0] which is the easiest.
 
 <p align="left"><img src="images/pivot.jpg" width=50%></p>
 
