@@ -7,7 +7,7 @@ SceneNav and QuickNav are two essential tools that will set then you navigate be
 SceneMark
 <p align="left"><img src="images/scenmark.jpg" width=50%></p>
 
-QickNav
+QuickNav
 <p align="left"><img src="images/quicknav.jpg" width=50%></p>
 
 ## Prefab Management
