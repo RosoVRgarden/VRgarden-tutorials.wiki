@@ -63,7 +63,7 @@ In order to use the road in Microverse, you need to install the Microverse-core 
 
 4. You can also extend the road by adding (click +) some splines in the road. 
 
-<p align="left"><img src="images/mv04.jpg" width=80%></p>
+<p align="left"><img src="images/mv04.jpg" width=100%></p>
 
 5. In the road script, you can correct some issue with the road such as modifies terrain and allow roll. You can also choose some options particular to this road.
 
