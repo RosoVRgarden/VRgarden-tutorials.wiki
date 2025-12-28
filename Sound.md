@@ -20,7 +20,7 @@ Go to **Assets>Create>Audio Mixer**</p>
 
 5. In the **Output** of the Audio Source, choose Master (that’s your Audio Mixer).</p>
 
-<p align="left"><img src="images/audio02.png"/></p>
+<p align="left"><img src="images/audio02.png" width=50%></p>
 
 6. Sound source: [freesound.org](https://freesound.org) and [sounddogs.com](https://sounddogs.com)
 
