@@ -26,7 +26,7 @@ It also allows you to make a copy of the objects that you use and eventually del
 
 At the end of your building session, I recommend deleting the Prefab World Builder from your project as it takes a big part of your scene screen.
 
-<p align="left"><img src="images/prefab3.jpg" width=100%></p>
+<p align="left"><img src="images/prefab3.jpg"></p>
 
 YAPP is another good tool but it has a different use. It allows you to organise a space that requires a certain level of randomness (a pile of rubbish, for example, see [tutorial](https://www.youtube.com/watch?v=zcMkZx0v8eg)). To use YAPP, select it from the GameObject menu.
 
