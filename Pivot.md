@@ -21,3 +21,5 @@
 7. If you scale / rotate the Pivot layer, it will scale / rotate from the new pivot
 
 <p align="left"><img src="images/pivot04.jpg"/></p>
+
+8. Alternatively, you can either change the pivot using the pivot tool (in [[scene]]) or by exporting your object in Rhino by centring it on [0,0,0] which is the easiest.
