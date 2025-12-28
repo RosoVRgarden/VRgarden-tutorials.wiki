@@ -47,7 +47,7 @@ Here are some of the roads available in your project:
 
 ## Microverse Roads
 
-In order to use the road in Microverse, you need to install the Microverse-core and the Microverse Road. The road will only work on a terrain that has Microverse installed. Additionally, for more choices in textures, you should install Road Texture for Micoverse Roads.
+In order to use the road in [[Microverse]], you need to install the Microverse-core and the Microverse Road. The road will only work on a terrain that has Microverse installed. Additionally, for more choices in textures, you should install Road Texture for Micoverse Roads.
 
 1. In the Microverse browser, choose the **Roads tab** then pick up an intersection.
 
