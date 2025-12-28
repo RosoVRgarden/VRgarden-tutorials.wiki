@@ -12,7 +12,7 @@ QuickNav
 
 ## Prefab Management
 
-**Prefab World Builder** is a good tool for collecting prefabs (objects) in one scene then place, and organise them in another scene. Once installed, you can find it in the Tool menu, under Plugin Master. Open the Palette and place it next to the hierarchy. 
+**Prefab World Builder** is a good tool for collecting prefabs (objects) in one scene then place them in another scene. Once installed, you can find it in the **Tool menu**, under Plugin Master. Open the Palette and place it next to the hierarchy. 
 
 <p align="left"><img src="images/prefab.jpg" width=50%></p>
 
@@ -32,13 +32,13 @@ YAPP is another good tool but it has a different use. It allows you to organise 
 
 <p align="left"><img src="images/prefab4.jpg" width=50%></p>
 
-Create a container by clicking new. In Unity, a container is a data reference that holds data rather than objects. Then you can drop some prefabs from your assets then use the brush / spline to organise those objects in an interesting way. If you are building an hydroponic farm, it will help you organise the plants verstically or horizontally. 
+Create a **container** by clicking new. In Unity, a container is a data reference that holds data rather than objects. Then you can drop some prefabs from your assets then use the brush / spline to organise those objects in an interesting way. If you are building an hydroponic farm, for example, it will help you organise the plants vertically or horizontally. 
 
 <p align="left"><img src="images/prefab4.jpg" width=50%></p>
 
 ## Pivot Settings
 
-Pivots (or anchors) is one of the most annoying things in Unity. This tool will allow you to change the pivot temporarily or definitively. Once installed, press the 'u' button to call power pivot. Then use the 'v' button to snap to one of the vertices or vertex. To modify a pivot permanently you will have to select the Cursor tab (first one) and then choose the Change Pivot Mode. Once you have placed the pivot at the right place, you can then click Save. The mesh will be changed to a new mesh ending with pp (power pivot). You can always revert back if necessary. 
+Pivots (or anchors) are one of the most annoying things in Unity. This tool will allow you to change the pivot temporarily or definitively. Once installed, press the 'u' button to call power pivot. Then use the 'v' button to snap to one of the vertices or vertex. To modify a pivot permanently you will have to select the Cursor tab (first one) and then choose the Change Pivot Mode. Once you have placed the pivot at the right place, you can then click Save. The mesh will be changed to a new mesh ending with pp (power pivot). You can always revert back if necessary. 
 
 <p align="left"><img src="images/pivot.jpg" width=50%></p>
 
