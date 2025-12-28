@@ -14,7 +14,7 @@ You can also create bridges, and the system works particularly well with the Uni
 
 2. After importing the main package and the demo, you will need to update the URP shader to the current version. They are in the SRP Support Packages (URP 14.0.x for Unity 2022.2; URP 17.2.x for Unity 6.2, etc...). Update the main package and the demo. Also check the demo to see the possibilities. 
 
-<p align="left"><img src="images/easyroad2.jpg" width=100%></p>
+<p align="left"><img src="images/easyroad2.jpg" width=50%></p>
 
 3. Once you are ready, open your scene and install EasyRoad into your project. The software will want to update your scene with all the new roads and sides available from the demo, you want to say yes for both. 
 
