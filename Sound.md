@@ -1,4 +1,4 @@
-# VRgarden tutorials: Adding Sound
+# VRgarden: Adding Sound
 
 ## Introduction
 
