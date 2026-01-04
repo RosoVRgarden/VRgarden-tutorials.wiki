@@ -1,3 +1,5 @@
+# VRgarden tutorials: Physics Layer
+
 In many situations, you will want to interact with an object that has physical properties (a rigibody) but once you get to close to that object, it will interact in ways that are unexpected. In other words, if you will need to allow this object to interact with the world but disable the interaction when it is close to you. This is the reason why you need physics layer. 
 
 1. As a test, create two objects, a box and a plane. Once you add a rigidbody to the box, it will bounce on the plane
