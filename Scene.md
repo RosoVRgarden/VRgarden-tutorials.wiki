@@ -1,3 +1,5 @@
+# VRgarden: working with a scene
+
 This page recommends a series of tools that you will want to use to facilitate work when you working on your scene such as navigation, to help you navigate in your project or in the scene itself, prefab management to help you transfer and organise your prefabs and pivot settings to help you fix the pivot (or anchor) of your project.
 
 ## Navigation
