@@ -1,6 +1,6 @@
 # VRgarden: Unity basics
 
-1. The Scene Gizmo let you know in which direction you are. You can also select your view by clicking Y/X/Z as it might make it easier to place an object. The camera can also switched between &lt;Persp (perspective) and &lt;Iso (orthographic) when you click on the word.
+1. The Scene Gizmo let you know in which direction you are. You can also select your view by clicking Y/X/Z as it might make it easier to place an object. The camera can also switched between **Persp** (perspective) and **Iso** (orthographic) when you click on the words in the gizmo.
 
 <p align="left"><img src="images/basic02.png"/></p>
 
