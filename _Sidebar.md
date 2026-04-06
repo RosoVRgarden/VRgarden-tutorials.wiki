@@ -34,6 +34,7 @@
 **VR Tutorials**
 * [[VR Climbable]]
 * [[Controllers]]
+* [[PolyDoor]]
 
 **Animation**
 * [[Mixamo]]
@@ -42,9 +43,6 @@
 * [[AI Navmesh]]
 * [[CC4_Timeline]]
 * [[MotionMatching]]
-
-**Interaction**
-* [[PolyDoor]]
 
 **Optimisation**
 * [[LOD]]
