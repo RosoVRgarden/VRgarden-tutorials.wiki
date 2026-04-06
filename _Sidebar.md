@@ -46,6 +46,9 @@
 **Interaction**
 * [[PolyDoor]]
 
+**Optimisation**
+* [[LOD]]
+
 **Ressources**
 * [[Assets User Manuals]]
 * [[Archviz Pro]]
