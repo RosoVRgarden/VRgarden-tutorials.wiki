@@ -10,7 +10,7 @@ Unity’s new Mesh LOD system automatically creates and manages levels of detail
 
 Runs at model import time, collapsing edges while preserving shape and avoiding visual artifacts. In the model’s Mesh LODs section, tick Generate Mesh LODs, tweak settings, and click Apply. Import time will increase slightly. Use the LOD slider in the Mesh Inspector to preview results. 
 
-<p align="left"><img src="images/meshLOD1.jpg" width=50%></p>
+<p align="left"><img src="images/mesLOD1.jpg" width=50%></p>
 
 **Project-wide control**
 
@@ -21,15 +21,15 @@ higher values make Unity switch to lower-detail LODs sooner.
 
 In the Mesh Renderer’s Mesh LOD section, adjust LOD Override or LOD Selection Bias.
 
-<p align="left"><img src="images/meshLOD3.jpg" width=50%></p>
+<p align="left"><img src="images/mesLOD3.jpg" width=50%></p>
 
 **Cross-Fading**
 
 Smooths LOD swaps by blending the current and next LOD with dithering or transparency.
 It works by enabling LOD Cross Fade in the URP Asset and turn on GPU Resident Drawer.
 
-<p align="left"><img src="images/meshLOD4.jpg" width=50%></p>
-<p align="left"><img src="images/meshLOD5.jpg" width=50%></p>
+<p align="left"><img src="images/mesLOD4.jpg" width=50%></p>
+<p align="left"><img src="images/mesLOD5.jpg" width=50%></p>
 
 ## Manual LOD
 
