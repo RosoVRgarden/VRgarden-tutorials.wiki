@@ -6,4 +6,7 @@ Performance Tools: Actively use the Oculus Debug Tool to analyze performance, mo
 
 Mobile-Specific Settings: Utilize Fixed Foveated Rendering to lower resolution at the edges of the screen.
 
-Unity/Unreal Setup: Set up your project in Unity or Unreal for Android. Use the Meta Quest Runtime Optimizer to improve performance. 
+Unity/Unreal Setup: Set up your project in Unity or Unreal for Android. Use the Meta Quest Runtime Optimizer to improve performance.
+
+[Unity Game Settings for the Meta Quest](https://www.youtube.com/watch?v=swQFRKlgL24)
+[Optimize VR Settings](https://www.youtube.com/watch?v=BeB9Cx_msKA)
