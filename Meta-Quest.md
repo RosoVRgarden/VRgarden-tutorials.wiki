@@ -8,5 +8,5 @@ Mobile-Specific Settings: Utilize Fixed Foveated Rendering to lower resolution a
 
 Unity/Unreal Setup: Set up your project in Unity or Unreal for Android. Use the Meta Quest Runtime Optimizer to improve performance.
 
-[Unity Game Settings for the Meta Quest](https://www.youtube.com/watch?v=swQFRKlgL24)
+[Unity Game Settings for the Meta Quest](https://www.youtube.com/watch?v=swQFRKlgL24)<BR>
 [Optimize VR Settings](https://www.youtube.com/watch?v=BeB9Cx_msKA)
