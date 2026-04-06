@@ -4,34 +4,24 @@ In Unity 6, the process is fairly automatic, as it is now integrated into the im
 
 ## Unity 6 LOD
 
-Unity’s new Mesh LOD system automatically creates and manages levels of detail for meshes on import, reducing polygon count and improving performance. Unlike traditional LOD tools, it doesn’t create extra GameObjects or duplicate meshes; all LODs are stored in the original mesh’s index buffer, reusing the same vertex buffer.
+Unity’s new Mesh LOD system automatically creates and manages levels of detail for meshes on import, reducing polygon count and improving performance. Unlike traditional LOD tools, it doesn’t create extra GameObjects or duplicate meshes; all LODs are stored in the original mesh’s index buffer, reusing the same vertex buffer. Best results on organic or high-density meshes like rocks, creatures, and sculptures.
 
-How It Works
-
-Runs at model import time, collapsing edges while preserving shape and avoiding visual artifacts.
-Needs at least 256 triangles to start simplification, and stops if too few remain (~64), if it hits the Limit LODs setting, or if no more vertices can be removed.
-Each LOD has roughly half the indices of the previous one.
-Best results on organic or high-density meshes like rocks, creatures, and sculptures.
-Maximum memory increase is ~100% of the index buffer, far smaller than LOD Groups which duplicate full vertex data.
 Generating LODs
 
-In the model’s Mesh LODs section, tick Generate Mesh LODs, tweak settings, and click Apply.
-Import time will increase slightly.
-Use the LOD slider in the Mesh Inspector to preview results.
-Not recommended for meshes already using _LODx naming unless required
-To remove LOD data, untick the box and re-apply.
-Runtime LOD Selection
+Runs at model import time, collapsing edges while preserving shape and avoiding visual artifacts. In the model’s Mesh LODs section, tick Generate Mesh LODs, tweak settings, and click Apply.
+Import time will increase slightly. Use the LOD slider in the Mesh Inspector to preview results. 
 
-Unity picks the LOD based on the object’s screen size.
-Project-wide control: Quality > Level of Detail > Mesh LOD Threshold — higher values make Unity switch to lower-detail LODs sooner.
-Per-object control: In the Mesh Renderer’s Mesh LOD section, adjust LOD Override or LOD Selection Bias.
-Test with different assets and camera movement to balance quality, performance, and smoothness.
+Project-wide control
+Quality > Level of Detail > Mesh LOD Threshold
+higher values make Unity switch to lower-detail LODs sooner.
+
+Per-object control
+In the Mesh Renderer’s Mesh LOD section, adjust LOD Override or LOD Selection Bias.
+
 Cross-Fading
-
 Smooths LOD swaps by blending the current and next LOD with dithering or transparency.
 In URP: enable LOD Cross Fade in the URP Asset and turn on GPU Resident Drawer.
-In Built-in RP: enable LOD Cross Fade in Project Settings > Quality > Level of Detail.
 
-Manual LOD
+## Manual LOD
 
-Impostors
+## Impostors
