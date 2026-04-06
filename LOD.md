@@ -12,13 +12,16 @@ Runs at model import time, collapsing edges while preserving shape and avoiding 
 Import time will increase slightly. Use the LOD slider in the Mesh Inspector to preview results. 
 
 **Project-wide control**
+
 Quality > Level of Detail > Mesh LOD Threshold
 higher values make Unity switch to lower-detail LODs sooner.
 
 **Per-object control**
+
 In the Mesh Renderer’s Mesh LOD section, adjust LOD Override or LOD Selection Bias.
 
 **Cross-Fading**
+
 Smooths LOD swaps by blending the current and next LOD with dithering or transparency.
 In URP: enable LOD Cross Fade in the URP Asset and turn on GPU Resident Drawer.
 
