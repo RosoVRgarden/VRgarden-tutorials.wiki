@@ -1,4 +1,4 @@
-# VR recipe - Install the latest Unity 6000.2.10+
+# VR recipe - Install Unity 6000.3.12+
 
 1. Download the Unity hub here: https://unity.com/download
 
