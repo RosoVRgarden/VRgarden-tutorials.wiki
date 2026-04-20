@@ -14,6 +14,6 @@ This course is structured as a live project organised by Prof. Lee Shwu-Ting, in
 initiated by private or public developers. Virtual reality serves as a medium for presenting ideas and for exploring alternative modes of engaging with architecture.
 
 We are currently using Unity 6.3, find more about the [class schedule](Unity-6).
-**Click on the sidebar to access the tutorials.**
+<p>**Click on the sidebar to access the tutorials.**
 
 
