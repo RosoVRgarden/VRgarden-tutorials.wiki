@@ -18,7 +18,7 @@ Note: the screenshot is from a Mac where you can choose the Intel or ARM version
 
 <p align="left"><img src="images/unity22_03.jpg"/></p>
 
-4. Select <b>Licenses</b> on the right, then click on Add.</p>
+4. Select <b>Licenses</b> on the right, then click on **Add**.</p>
 
 <p align="left"><img src="images/unity22_04.jpg"/></p>
 
@@ -27,7 +27,7 @@ Note: the screenshot is from a Mac where you can choose the Intel or ARM version
 <p align="left"><img src="images/unity22_05.jpg"/></p>
 
 6. Once you have a license, click on Installs, then Install Editor.
-Install the version we use in the VRgarden lab.
+Install the version advised above to ensure compatibility with the computers in the lab.
 
 <p align="left"><img src="images/unity22_06.jpg"/></p>
 
