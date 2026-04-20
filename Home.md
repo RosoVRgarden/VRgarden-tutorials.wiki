@@ -12,6 +12,8 @@ We are currently using Unity 6.3, find more about the [class schedule](Unity-6).
 
 This course is part of the architectural design studio course for YR4 students in the School of Architecture. It is offered in both the first and second semester each year. This course is design led and presents VR as a window into the future by asking: What is the future, and how do we engage with it using architecture as a medium? We engage with difficult probable futures (e.g., war, climate change) and preferable futures as response to the uncertainty of the world (e.g., community living). We aim to rethink architecture through a socio-material approach, emphasizing the interplay between social dynamics and material conditions. To achieve this, we view VR as a discursive and performative tool, allowing us to move beyond the established habits of modernity while also crafting meaningful immersive experiences. 
 
+<BR>
+
 ## THEME ORIENTED DESIGN (MA)
 
 This course is structured as a live project organised by Prof. Lee Shwu-Ting, in which students engage with real-world scenarios
