@@ -36,7 +36,7 @@ YAPP is another good tool but it has a different use. It allows you to organise 
 
 Create a **container** by clicking new. In Unity, a container is a data reference that holds data rather than objects. Then you can drop some prefabs from your assets then use the brush / spline to organise those objects in an interesting way. If you are building an hydroponic farm, for example, it will help you organise the plants vertically or horizontally. 
 
-<p align="left"><img src="images/prefab4.jpg" width=50%></p>
+<p align="left"><img src="images/prefab5.jpg" width=50%></p>
 
 ## Pivot Settings
 
