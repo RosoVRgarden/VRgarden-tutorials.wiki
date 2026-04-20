@@ -10,7 +10,7 @@ On the course, we will be using version 6000.2.10+ for the semester.
 Note: the screenshot is from a Mac where you can choose the Intel or ARM version of Unity.
 <BR>
 
-2. Create an account here and make sure to use your FCU address. dxxxxx@o365.fcu.edu.tw</p>
+2. Create an account here and make sure to use your FCU address if you later want to have an education version where the license can last a whole year. dxxxxx@o365.fcu.edu.tw</p>
 
 <p align="left"><img src="images/unity22_02.jpg"/></p>
 
