@@ -22,7 +22,11 @@ You can open the project in Unity 6.3 (tested).
 
 7. Drag your scan to the Asset in the Gaussian Splat Renderer.
 
-Thanks to [Cam Ayres](https://www.youtube.com/watch?v=BtHNZLrPuhs) for the excellent video explaining the procedure. 
+Thanks to Aras Pranckevičius for the asset and [Cam Ayres](https://www.youtube.com/watch?v=BtHNZLrPuhs) for the excellent video explaining the procedure.
+
+For virtual reality, also check [Constantin Kleinbeck](https://github.com/ninjamode/Unity-VR-Gaussian-Splatting) experiments based on the UnityGaussianSplatting. I haven't tried it yet but it adds Virtual Reality support and rendering multi-layer to allow more interaction with the splat. Here is a [video](https://www.youtube.com/watch?v=a6B9Ljci6iw) demonstrating his research. 
+
+
 
 
 
