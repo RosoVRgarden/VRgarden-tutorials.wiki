@@ -16,6 +16,8 @@ You can open the project in Unity 6.3 (tested).
 
 4. To import your splat, go to tools >> Gaussian Splats >> Create GaussianSplatAsset
 
+<p align="left"><img src="images/GaussianSplatAsset.jpg" width=50%></p>
+
 5. In the assets, find the GaussianAsset folder and locate your scan (xxxxx scan). 
 
 6. Go to the hierarchy, select GaussianSplats in the GSTestScene scene.
