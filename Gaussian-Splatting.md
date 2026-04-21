@@ -1,8 +1,6 @@
 Gaussian Splatting is a new approach for creating photorealistic 3D scenes. Rather than constructing a traditional 3D model, as in photogrammetry, it focuses on representing scenes through image-based rendering, often producing more detailed and realistic results.
 
-Watch the following video:
-
-[How Gaussian Splatting is Changing 3D](https://www.youtube.com/watch?v=2Vx0pn9s1R4)
+If you want to learn the basics, I recommend watching the following video: [How Gaussian Splatting is Changing 3D](https://www.youtube.com/watch?v=2Vx0pn9s1R4)
 
 In order to use Gaussian Splatting in Unity, download [UnityGaussianSplatting](https://github.com/aras-p/UnityGaussianSplatting) from Github. It's easy, click on code then select Download Zip. Once on your computer, open Unity and open the project GaussianExample-URP in UnityGaussianSplatting >> GaussianExample-URP.
 
