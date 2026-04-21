@@ -31,7 +31,8 @@ For more information, watch the excellent tutorial on Spline by the Unity team.
 
 Also, install the package **Spline Tools for Unity Splines** which provides more options
 
-<br>Other Splines:[Dreamteck Splines](https://assetstore.unity.com/packages/tools/utilities/dreamteck-splines-61926)
+Other Splines:
+<br>[Dreamteck Splines](https://assetstore.unity.com/packages/tools/utilities/dreamteck-splines-61926)
 [User Manual](https://dreamteck-splines.netlify.app/#/)
 <br>[Spline Architect](https://assetstore.unity.com/packages/package/324111)
 <br>[Spline Mesher Pro](https://assetstore.unity.com/packages/package/338468)
