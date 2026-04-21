@@ -1,6 +1,6 @@
 Here are some technical tutorials and resources for Prof. Nicolas Marechal’s classes on Virtual Reality at Feng-Chia University. 
 
-## DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES (open to all)
+## DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES
 
 This is an elective course that runs every second semester, from September to January (18 weeks). It is open to all students from any discipline. The course takes a design-oriented approach, encouraging students to experiment with virtual reality as a cultural experience rather than just a technical one. It begins with a series of hands-on recipes that introduce the fundamentals of unity and virtual reality. After this introduction, there are two possible briefings. In the first, students choose a film, analyse a sequence, and adapt it into an experience. The second briefing invites students to engage with the theme of the post-apocalypse. It is often suggested in the press that if an apocalypse were to occur, it would start in Taiwan. Students first develop their own approach to this theme, then translate it into a narrative using virtual reality. They apply the skills they have learned, supported by our extensive library of textures and assets to help them achieve professional results. 
 
