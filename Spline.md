@@ -27,12 +27,12 @@ Splines tools make it easy to work with curves to create patterns or animations.
 <p align="left"><img src="images/sspline06.jpg" width=50%></p>
 
 For more information, watch the excellent tutorial on Spline by the Unity team. 
-[Spline Package] (https://www.youtube.com/watch?v=IJbH5OZa_is)
+[Spline Package](https://www.youtube.com/watch?v=IJbH5OZa_is)
 
-Also, install the package **Spline Tools for Unity Splines** which provides more options
+<br>Also, install the package **Spline Tools for Unity Splines** which provides more options.
 
-Other Splines:
+Other Splines packages:
 <br>[Dreamteck Splines](https://assetstore.unity.com/packages/tools/utilities/dreamteck-splines-61926)
-[User Manual](https://dreamteck-splines.netlify.app/#/)
+<br>[User Manual](https://dreamteck-splines.netlify.app/#/)
 <br>[Spline Architect](https://assetstore.unity.com/packages/package/324111)
 <br>[Spline Mesher Pro](https://assetstore.unity.com/packages/package/338468)
