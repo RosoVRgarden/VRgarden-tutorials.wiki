@@ -1,6 +1,6 @@
 [[Home]]
 
-**Class**
+**Classes**
 * [[Unity 6]]
 * [[Unity 2022]]
 
@@ -47,6 +47,9 @@
 **Optimisation**
 * [[LOD]]
 * [[Meta Quest]]
+
+**Experiments**
+* [[Gaussian Splatting]]
 
 **Ressources**
 * [[Assets User Manuals]]
