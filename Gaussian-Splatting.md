@@ -1,6 +1,6 @@
 Gaussian Splatting is a new approach for creating photorealistic 3D scenes. Rather than constructing a traditional 3D model, as in photogrammetry, it focuses on representing scenes through image-based rendering, often producing more detailed and realistic results.
 
-If you want to learn the basics, I recommend watching the following video: [How Gaussian Splatting is Changing 3D](https://www.youtube.com/watch?v=2Vx0pn9s1R4)
+If you want to learn the basics, I recommend watching the following video: [How Gaussian Splatting is Changing 3D](https://www.youtube.com/watch?v=2Vx0pn9s1R4).
 
 In order to use Gaussian Splatting in Unity, download [UnityGaussianSplatting](https://github.com/aras-p/UnityGaussianSplatting) from Github. It's easy, click on code then select Download Zip. Once on your computer, open Unity and open the project GaussianExample-URP in UnityGaussianSplatting >> GaussianExample-URP.
 
@@ -25,6 +25,8 @@ You can open the project in Unity 6.3 (tested).
 Thanks to Aras Pranckevičius for the asset and [Cam Ayres](https://www.youtube.com/watch?v=BtHNZLrPuhs) for the excellent video explaining the procedure.
 
 For virtual reality, also check [Constantin Kleinbeck](https://github.com/ninjamode/Unity-VR-Gaussian-Splatting) experiments based on the UnityGaussianSplatting. I haven't tried it yet but it adds Virtual Reality support and rendering multi-layer to allow more interaction with the splat. Here is a [video](https://www.youtube.com/watch?v=a6B9Ljci6iw) demonstrating his research. 
+
+The following project demonstrates the use of the Insta360 camera and how to transfer your project into Unreal. I haven't tested it yet but the workflow would be be very similar to Unity. [Capture and Import Any Real Environments](https://www.youtube.com/watch?v=qrKhMgOlrF8)
 
 
 
