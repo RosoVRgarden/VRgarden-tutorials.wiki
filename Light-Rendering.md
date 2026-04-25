@@ -92,3 +92,8 @@ Objects → G-buffer → lights → final image
 | Forward | VR, mobile, simple lighting | Compatible and efficient with few lights | Many lights are expensive |
 | Forward+ | VR/desktop with more lights | More lights while staying forward-based | Platform/version support varies |
 | Deferred | Desktop/console with many lights | Efficient with many dynamic lights | Higher memory cost, weaker transparency/MSAA support |
+
+## More
+[forward-vs-deferred](https://theknightsofu.com/forward-vs-deferred-rendering-paths-2/)
+[deferred-vs-deferred+](https://docs.unity3d.com/6000.1/Documentation/Manual/urp/rendering/deferred-rendering-path-landing.html)
+[forward-vs-forward+](https://docs.unity3d.com/6000.4/Documentation/Manual/urp/rendering/forward-rendering-paths.html)
