@@ -24,16 +24,12 @@ Forward rendering draws each object and calculates lighting while the object is 
 Object → material/shader → lights → final pixels
 ```
 
-### +
-
 | Strength | Explanation |
 |---|---|
 | Best compatibility | Works well with most shaders, transparency, VR, mobile, and many platforms. |
 | Good for simple lighting | Efficient when you only have a few lights. |
 | Better for transparent objects | Transparency is naturally handled in forward rendering. |
 | Often good for VR | Especially when performance and compatibility matter. |
-
-### -
 
 | Weakness | Explanation |
 |---|---|
@@ -47,7 +43,7 @@ Object → material/shader → lights → final pixels
 
 Forward+ is a more modern version of forward rendering.
 
-It keeps the compatibility benefits of forward rendering but improves how lights are handled. Instead of every object checking many lights, the screen is divided into tiles or clusters, and Unity determines which lights affect each region.
+It keeps the compatibility benefits of forward rendering but improves how lights are handled. Instead of every object checking many lights, the screen is divided into tiles or clusters, and Unity determines which lights affect each region. **Good for** VR/desktop scenes with more lights, architectural scenes, mixed indoor/outdoor spaces, and projects needing many lights while keeping forward compatibility.
 
 ```text
 Screen divided into zones → each zone gets a list of relevant lights → forward rendering uses that list
@@ -70,10 +66,6 @@ Screen divided into zones → each zone gets a list of relevant lights → forwa
 | Slightly more complex internally | May not always outperform Forward in very simple scenes. |
 | Still not identical to Deferred | Deferred can still be better for very light-heavy opaque scenes. |
 
-### Good for
-
-VR/desktop scenes with more lights, architectural scenes, mixed indoor/outdoor spaces, and projects needing many lights while keeping forward compatibility.
-
 ## Simple Comparison
 
 | Rendering path | Best use | Main advantage | Main weakness |
@@ -92,16 +84,12 @@ Lighting is then calculated afterwards using those buffers.
 Objects → G-buffer → lights → final image
 ```
 
-### Advantages
-
 | Strength | Explanation |
 |---|---|
 | Handles many lights better | Especially many small point lights or spotlights. |
 | Good for complex scenes | Useful for indoor environments with many dynamic lights. |
 | Lighting cost depends more on screen area | It depends less on how many objects are affected. |
 | Good for desktop/console | More suitable for powerful hardware. |
-
-### Disadvantages
 
 | Weakness | Explanation |
 |---|---|
