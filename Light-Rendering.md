@@ -24,7 +24,7 @@ Forward rendering draws each object and calculates lighting while the object is 
 Object → material/shader → lights → final pixels
 ```
 
-### Advantages
+### +
 
 | Strength | Explanation |
 |---|---|
@@ -33,7 +33,7 @@ Object → material/shader → lights → final pixels
 | Better for transparent objects | Transparency is naturally handled in forward rendering. |
 | Often good for VR | Especially when performance and compatibility matter. |
 
-### Disadvantages
+### -
 
 | Weakness | Explanation |
 |---|---|
