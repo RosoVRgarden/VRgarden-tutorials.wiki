@@ -47,16 +47,12 @@ It keeps the compatibility benefits of forward rendering but improves how lights
 Screen divided into zones → each zone gets a list of relevant lights → forward rendering uses that list
 ```
 
-### Advantages
-
 | Strength | |
 |---|---|
 | Handles more lights than standard Forward | Better for scenes with many point lights or spotlights. |
 | Still forward-based | Better compatibility with materials, transparency, and some VR workflows. |
 | More efficient light culling | Lights are organised spatially rather than per object. |
 | Often a good middle ground | Better lighting capacity without going fully deferred. |
-
-### Disadvantages
 
 | Weakness | |
 |---|---|
