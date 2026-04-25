@@ -24,14 +24,14 @@ Forward rendering draws each object and calculates lighting while the object is 
 Object → material/shader → lights → final pixels
 ```
 
-| Strength | Explanation |
+| Strength | |
 |---|---|
 | Best compatibility | Works well with most shaders, transparency, VR, mobile, and many platforms. |
 | Good for simple lighting | Efficient when you only have a few lights. |
 | Better for transparent objects | Transparency is naturally handled in forward rendering. |
 | Often good for VR | Especially when performance and compatibility matter. |
 
-| Weakness | Explanation |
+| Weakness | |
 |---|---|
 | Many lights become expensive | Each object may need to calculate several lights. |
 | Light limits | In URP, standard Forward has limits on how many additional lights affect each object. |
@@ -84,14 +84,14 @@ Lighting is then calculated afterwards using those buffers.
 Objects → G-buffer → lights → final image
 ```
 
-| Strength | Explanation |
+| Strength | |
 |---|---|
 | Handles many lights better | Especially many small point lights or spotlights. |
 | Good for complex scenes | Useful for indoor environments with many dynamic lights. |
 | Lighting cost depends more on screen area | It depends less on how many objects are affected. |
 | Good for desktop/console | More suitable for powerful hardware. |
 
-| Weakness | Explanation |
+| Weakness | |
 |---|---|
 | More memory use | G-buffers consume GPU memory. |
 | Transparency still needs forward rendering | Transparent objects are usually rendered in a separate forward pass. |
