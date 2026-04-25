@@ -66,14 +66,6 @@ Screen divided into zones → each zone gets a list of relevant lights → forwa
 | Slightly more complex internally | May not always outperform Forward in very simple scenes. |
 | Still not identical to Deferred | Deferred can still be better for very light-heavy opaque scenes. |
 
-## Simple Comparison
-
-| Rendering path | Best use | Main advantage | Main weakness |
-|---|---|---|---|
-| Forward | VR, mobile, simple lighting | Compatible and efficient with few lights | Many lights are expensive |
-| Forward+ | VR/desktop with more lights | More lights while staying forward-based | Platform/version support varies |
-| Deferred | Desktop/console with many lights | Efficient with many dynamic lights | Higher memory cost, weaker transparency/MSAA support |
-
 ## Deferred Rendering
 
 Deferred rendering separates geometry rendering from lighting. It first renders information about the scene into buffers, often called G-buffers (position/depth, normals, albedo, metallic, smoothness). It's good for PC/console games, indoor scenes, many dynamic lights, and architectural visualisation on desktop.
@@ -98,3 +90,11 @@ Objects → G-buffer → lights → final image
 | Can be less ideal for VR | Higher memory bandwidth and compatibility issues. |
 | MSAA support is limited or unavailable | This matters a lot in VR, where MSAA is often useful. |
 | More expensive on tile-based mobile GPUs | Usually not ideal for mobile or standalone VR. |
+
+## Simple Comparison
+
+| Rendering path | Best use | Main advantage | Main weakness |
+|---|---|---|---|
+| Forward | VR, mobile, simple lighting | Compatible and efficient with few lights | Many lights are expensive |
+| Forward+ | VR/desktop with more lights | More lights while staying forward-based | Platform/version support varies |
+| Deferred | Desktop/console with many lights | Efficient with many dynamic lights | Higher memory cost, weaker transparency/MSAA support |
