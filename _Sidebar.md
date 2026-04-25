@@ -23,6 +23,7 @@
 * [[Nature]]
 
 **Light**
+* [[Light Rendering]]
 * [[Light Basics]]
 * [[Light Indoor]]
 * [[Light Realistic]]
