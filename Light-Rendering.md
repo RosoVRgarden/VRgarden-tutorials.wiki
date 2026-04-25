@@ -8,7 +8,7 @@ Deferred should usually be avoided unless you are targeting powerful PC VR and h
 
 For VR and architectural work in URP:
 
-| Situation | Recommended rendering path |
+| Situation | |
 |---|---|
 | Standalone VR headset | Forward |
 | PC VR with moderate lighting | Forward+ |
