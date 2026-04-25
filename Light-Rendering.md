@@ -51,7 +51,7 @@ Screen divided into zones → each zone gets a list of relevant lights → forwa
 
 ### Advantages
 
-| Strength | Explanation |
+| Strength | |
 |---|---|
 | Handles more lights than standard Forward | Better for scenes with many point lights or spotlights. |
 | Still forward-based | Better compatibility with materials, transparency, and some VR workflows. |
@@ -60,7 +60,7 @@ Screen divided into zones → each zone gets a list of relevant lights → forwa
 
 ### Disadvantages
 
-| Weakness | Explanation |
+| Weakness | |
 |---|---|
 | Not always supported on every platform | Depends on Unity version, URP version, and target hardware. |
 | Slightly more complex internally | May not always outperform Forward in very simple scenes. |
