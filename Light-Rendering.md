@@ -2,7 +2,7 @@
 
 Forward, Forward+, and Deferred are different rendering paths. You find them in **Assets > Settings > PC_Renderer**. They mainly decide how lights are calculated and how much lighting complexity your scene can handle. I recommend using Forward+ if your platform supports it. Use Forward if you need maximum compatibility. Use Deferred only for complex, mostly opaque, light-heavy desktop scenes.
 
-For Unity VR Work, it is usually better to start with Forward or Forward+
+For VR, it is usually better to start with Forward or Forward+
 
 Deferred should usually be avoided unless you are targeting powerful PC VR and have a strong reason, such as many dynamic lights in an indoor architectural scene.
 
