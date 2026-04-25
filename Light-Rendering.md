@@ -6,8 +6,6 @@ For VR, it is usually better to start with Forward or Forward+
 
 Deferred should usually be avoided unless you are targeting powerful PC VR and have a strong reason, such as many dynamic lights in an indoor architectural scene.
 
-For VR and architectural work in URP:
-
 | Situation | |
 |---|---|
 | Standalone VR headset | Forward |
