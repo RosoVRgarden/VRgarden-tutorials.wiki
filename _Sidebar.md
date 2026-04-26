@@ -23,12 +23,12 @@
 * [[Nature]]
 
 **Light**
-* [[Light Rendering]]
 * [[Light Basics]]
 * [[Light Indoor]]
 * [[Light Realistic]]
 * [[Light Emissive]]
 * [[Light Settings]]
+* [[Light Rendering]]
 * [[Lens Flare]]
 * [[Decal]]
 
