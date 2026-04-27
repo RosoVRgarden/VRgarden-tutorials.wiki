@@ -1,11 +1,11 @@
 # VRgarden tutorials: ArchvizPro collection
 ## Archviz Pro 2
 
-<p align="left"><img src="images/archviz/archviz01.jpg" width=80%></p>
-<p align="left"><img src="images/archviz/archviz02.jpg" width=80%></p>
-<p align="left"><img src="images/archviz/archviz03.jpg" width=80%></p>
-<p align="left"><img src="images/archviz/archviz04.jpg" width=50%></p>
-<p align="left"><img src="images/archviz/archviz05.jpg" width=50%></p>
+<p align="left"><img src="images/archviz/archviz01.jpg" width=70%></p>
+<p align="left"><img src="images/archviz/archviz02.jpg" width=70%></p>
+<p align="left"><img src="images/archviz/archviz03.jpg" width=70%></p>
+<p align="left"><img src="images/archviz/archviz04.jpg" width=70%></p>
+<p align="left"><img src="images/archviz/archviz05.jpg" width=70%></p>
 
 
 ## Archviz Pro 3
