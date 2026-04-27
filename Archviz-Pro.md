@@ -1,4 +1,7 @@
 # VRgarden tutorials: ArchvizPro collection
+
+The collection was created by the company [oneirosvr.com](https://oneirosvr.com/portfolio/archvizpro/).
+
 ## Archviz Pro 2
 
 <p align="left"><img src="images/archviz/archviz01.jpg" width=70%></p>
@@ -67,7 +70,7 @@
 
 <p align="left"><img src="images/archviz/archviz47.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz48.jpg"/></p>
-<p align="left"><img src="images/archviz/archviz49.jpg"/></p>
+<p align="left"><img src="images/archviz/archviz49.jpg" width=80%></p>
 
 ## Archviz Pro 10
 
