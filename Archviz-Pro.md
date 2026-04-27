@@ -31,7 +31,7 @@
 <p align="left"><img src="images/archviz/archviz21.jpg"/></p>
 
 
-## Archviz Pro 7
+## Archviz Pro 6
 
 <p align="left"><img src="images/archviz/archviz24.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz25.jpg"/></p>
@@ -41,6 +41,9 @@
 <p align="left"><img src="images/archviz/archviz29.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz30.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz31.jpg"/></p>
+
+
+## Archviz Pro 7
 
 
 ## Archviz Pro 8
