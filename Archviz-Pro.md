@@ -7,7 +7,6 @@
 <p align="left"><img src="images/archviz/archviz04.jpg" width=70%></p>
 <p align="left"><img src="images/archviz/archviz05.jpg" width=70%></p>
 
-
 ## Archviz Pro 3
 
 <p align="left"><img src="images/archviz/archviz06.jpg"/></p>
@@ -37,28 +36,28 @@
 <p align="left"><img src="images/archviz/archviz24.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz25.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz26.jpg"/></p>
-
-
-## Archviz Pro 8
-
 <p align="left"><img src="images/archviz/archviz27.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz28.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz29.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz30.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz31.jpg"/></p>
-<p align="left"><img src="images/archviz/archviz32.jpg"/></p>
-<p align="left"><img src="images/archviz/archviz33.jpg"/></p>
-<p align="left"><img src="images/archviz/archviz34.jpg"/></p>
-<p align="left"><img src="images/archviz/archviz35.jpg"/></p>
-<p align="left"><img src="images/archviz/archviz36.jpg"/></p>
 
-## Archviz Pro 9
+
+## Archviz Pro 8
 
 <p align="left"><img src="images/archviz/archviz37.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz38.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz39.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz40.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz41.jpg"/></p>
+
+## Archviz Pro 9
+
+<p align="left"><img src="images/archviz/archviz32.jpg"/></p>
+<p align="left"><img src="images/archviz/archviz33.jpg"/></p>
+<p align="left"><img src="images/archviz/archviz34.jpg"/></p>
+<p align="left"><img src="images/archviz/archviz35.jpg"/></p>
+<p align="left"><img src="images/archviz/archviz36.jpg"/></p>
 
 ## Archviz Pro 10
 
