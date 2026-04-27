@@ -51,7 +51,7 @@ The collection was created by the company [oneirosvr.com](https://oneirosvr.com/
 <p align="left"><img src="images/archviz/archviz33.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz34.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz35.jpg"/></p>
-<p align="left"><img src="images/archviz/archviz36.jpg"width=60%></p>
+<p align="left"><img src="images/archviz/archviz36.jpg"width=55%></p>
 
 ## Archviz Pro 8
 
@@ -80,4 +80,4 @@ The collection was created by the company [oneirosvr.com](https://oneirosvr.com/
 <p align="left"><img src="images/archviz/archviz59.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz60.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz61.jpg"/></p>
-<p align="left"><img src="images/archviz/archviz62.jpg" width=60%></p>
+<p align="left"><img src="images/archviz/archviz62.jpg" width=55%></p>
