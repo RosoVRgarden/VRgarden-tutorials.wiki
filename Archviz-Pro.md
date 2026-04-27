@@ -34,8 +34,6 @@
 
 ## Archviz Pro 7
 
-<p align="left"><img src="images/archviz/archviz22.jpg"/></p>
-<p align="left"><img src="images/archviz/archviz23.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz24.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz25.jpg"/></p>
 <p align="left"><img src="images/archviz/archviz26.jpg"/></p>
