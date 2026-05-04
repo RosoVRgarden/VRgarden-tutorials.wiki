@@ -32,7 +32,7 @@
 * [[Lens Flare]]
 * [[Decal]]
 
-*Interior*
+**Interior**
 * [[Archviz Pro]]
 * [[Survivor Base]]
 
