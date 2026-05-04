@@ -34,6 +34,7 @@
 
 *Interior*
 * [[Archviz Pro]]
+* [[Survivor Base]]
 
 **VR Tutorials**
 * [[PolyDoor]]
