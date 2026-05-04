@@ -32,6 +32,9 @@
 * [[Lens Flare]]
 * [[Decal]]
 
+*Interior*
+* [[Archviz Pro]]
+
 **VR Tutorials**
 * [[PolyDoor]]
 * [[VR Climbable]]
@@ -54,6 +57,5 @@
 
 **Ressources**
 * [[Assets User Manuals]]
-* [[Archviz Pro]]
 * [VRgarden assets](https://docs.google.com/spreadsheets/d/1x2y1gdYyp0o8gbY3wD-uo0aP3StBli9tVHWoTX45USY/edit?gid=0#gid=0)
 * [[Install Meta Quest]]
