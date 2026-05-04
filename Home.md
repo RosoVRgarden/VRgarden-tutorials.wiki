@@ -1,4 +1,4 @@
-This page presents the virtual reality courses taught by Prof. Nicolas Marechal at Feng-Chia University (Taiwan), along with an extensive collection of tutorials designed to support students in achieving high-quality technical outcomes.
+This page presents the virtual reality courses taught by Prof. Nicolas Marechal at Feng-Chia University (Taiwan), along with an extensive collection of tutorials designed to support students in achieving the best technical outcomes.
 
 ## DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES
 
