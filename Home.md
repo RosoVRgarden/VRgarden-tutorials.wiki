@@ -11,7 +11,7 @@ This course is part of the architectural design studio course for YR4 students i
 ## THEME ORIENTED DESIGN (MA)
 
 This course is structured as a live project organised by Prof. Lee Shwu-Ting. Students engage with real-world scenarios
-initiated by private or public developers in Taiwan. In this case, virtual reality serves as a medium for presenting your ideas and for exploring alternative modes of engaging with architecture.
+initiated by private or public developers in Taiwan. In this case, virtual reality serves as a medium for presenting ideas and for exploring alternative modes of engaging with architecture.
 
 We are currently using Unity 6.3, find more about the [class schedule](Unity-6).
 <BR><BR>
