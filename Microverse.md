@@ -38,7 +38,7 @@
 
 11. I recommend watching the tutorials, there are a lot of details that are not covered here. For example, there are some advanced modules such as the Genesis for MicroVerse (<a href="https://www.youtube.com/watch?v=oHfhpPqlc2o"><span class="s1">https://www.youtube.com/watch?v=oHfhpPqlc2o</span></a>) which allows you to create worlds faster. It’s an impressive feature but also complex to implement.</p>
 
-[Quick intro](https://www.youtube.com/shorts/5hKpJGFG1nE)
-[Basic](https://www.youtube.com/watch?v=MoUk0R9XM_w&amp;t=371s)
-[Filter system](https://www.youtube.com/watch?v=J1a2JIKKhqI)
-[Version 1.5](https://www.youtube.com/watch?v=dVE0DOGrmhg&amp;t=2s)
+[Quick intro](https://www.youtube.com/shorts/5hKpJGFG1nE)<br>
+[Basic](https://www.youtube.com/watch?v=MoUk0R9XM_w&amp;t=371s)<br>
+[Filter system](https://www.youtube.com/watch?v=J1a2JIKKhqI)<br>
+[Version 1.5](https://www.youtube.com/watch?v=dVE0DOGrmhg&amp;t=2s)<br>
