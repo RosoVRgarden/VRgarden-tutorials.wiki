@@ -11,15 +11,15 @@
 2. Get the [CC Auto Setup](https://soupday.github.io/cc_unity_tools/installation.html). There should be a copy of the file in the common folder but if it’s not there or requires update you can install it yourself.
 
 3. Here is the direct link to the URP Latest Release:</p>
-[cc_unity_tools_URP](https://github.com/soupday/cc_unity_tools_URP/releases/)
+[CC/iC Unity Tools](https://github.com/soupday/CCiC-Unity-Tools/releases)
 
-4. Select CC/iC Unity Tools **URP14 for Unity 2023.3** or **URP17 for Unity 6.000**. Click on Source Code to download the program. Unzip it on your computer and put it in the **Common folder** on your desktop (in RosoVRgarden) or somewhere where it will not move.
+4. Download CC/iC Unity Tools 2.x.x - for Unity 2022.3 - 6000.3. Unzip it on your computer and put it in the **Common folder** on your desktop (in RosoVRgarden) or somewhere where it will not move.
 
-5. In Unity, go to Windows/Package manager and click on + and select add package from disk. Find the folder in Commun > cc_unity_tools_URP-X.x.x.URP14 and select the package.json file.
+5. In Unity, go to Windows/Package manager and click on + and select add package from disk. Find the folder in Commun > CCiC-Unity-Tools and select the package.json file.
 
 <p align="left"><img src="images/character01.jpg"/></p>
 
-The installation will start and you will get a new menu called Reallusion.
+The installation will start and you will get a new menu in Unity called Reallusion.
 
 <p align="left"><img src="images/character02.jpg"/></p>
 
