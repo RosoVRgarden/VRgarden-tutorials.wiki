@@ -9,9 +9,9 @@
 
 <p align="left"><img src="images/femalasian01.png"/></p>
 
-2. Import animations from the package manager. I currently have four packs: Kawai Animation, Omni Animation - Core Locomotion, Synthi Animation, Amplify Animation Pack and AA Sleep Animations Package.
+2. Import animations from the package manager. I currently have 8 packs: Kawai Animation, Omni Animation - Core Locomotion, Synthi Animation, Amplify Animation Pack and AA Sleep Animations Package. The MC collection is a good starter: MC Seated, MC Great and Talk and MC Idles.
 
-See what you are looking for such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ... Kawai has got a wide range of cute animation and AA Sleep Animations has got plenty of sleeping animations. 
+See what you are looking for such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ... 
 
 https://docs.google.com/spreadsheets/d/1x2y1gdYyp0o8gbY3wD-uo0aP3StBli9tVHWoTX45USY/edit?gid=1607146699#gid=1607146699
 
@@ -19,15 +19,15 @@ https://docs.google.com/spreadsheets/d/1x2y1gdYyp0o8gbY3wD-uo0aP3StBli9tVHWoTX45
 
 <p align="left"><img src="images/femalasian02.png" width="40%" height="40%"></p>
 
-4. Go to the Assets folder > AA_Sleep > Animation. Click on the triangle to access all the animations clips. Click and grab the animation clip and put it in the timeline. For example, add AA_sleep_on_back_to_left_idle then AA_sleep_on_left_loop for a while then AA_sleep_on_left_to_back to create an animation where the character sleeps from one side to the other side then back. 
+4. In that tab, go to the Assets folder > AA_Sleep > Animation. Click on the triangle to access all the animations clips. Click and grab the animation clip and put it in the timeline. For example, add AA_sleep_on_back_to_left_idle then AA_sleep_on_left_loop for a while then AA_sleep_on_left_to_back to create an animation where the character sleeps from one side to the other side then back. 
 
 <p align="left"><img src="images/femalasian03.png" width="40%" height="40%"></p>
 
-5. Test the combination of animations by clicking the play button in the timeline.
+5. Test the combination of animations by clicking the play button in the timeline. If two animations don't match, drag the last one on top of the first one and timeline will make it smoother.
 
 <p align="left"><img src="images/femalasian07.png"></p>
 
-6. When you play the clips, the characters might not be in the right place. You will need to offset their position. You can do it manually by selecting the clip and changing the offset. 
+6. When you play the clips, the character might not be in the right place. You will need to offset the position. You can do it manually by selecting the clip and changing the offset. 
 
 <p align="left"><img src="images/femalasian04.png" width="40%" height="40%"></p>
 
@@ -35,7 +35,7 @@ Or or you can use a tool that I have made to help you place the clips wherever y
 
 <p align="left"><img src="images/femalasian05.png" width="40%" height="40%"></p>
 
-In the scene, you then can use the orange circle to show you where you want the character, press SHIFT and the offset will done for you. 
+In the scene, you then can use the orange circle to show you where you want the character, press **SHIFT** and click on the desired position to offset the position. 
 
 <p align="left"><img src="images/femalasian06.png" width="40%" height="40%"></p>
 
