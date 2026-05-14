@@ -9,7 +9,7 @@
 
 3. In the timeline, click the + button and select animation track. Then drag the character from the hierarchy to the animation track. 
 
-<p align="left"><img src="images/femalasian01.jpg"/></p>
+<p align="left"><img src="images/femalasian01.jpg" width=80%></p>
 
 4. Import animations from the package manager. I currently have 8 packs: Kawai Animation, Omni Animation - Core Locomotion, Synthi Animation, Amplify Animation Pack and AA Sleep Animations Package. The MC collection is a good starter: MC Seated, MC Great and Talk and MC Idles.
 
@@ -19,7 +19,7 @@ https://docs.google.com/spreadsheets/d/1x2y1gdYyp0o8gbY3wD-uo0aP3StBli9tVHWoTX45
 
 5. Once you have installed one or another such as AA sleep. Control click on the Inspector and add a tab with a new project window. 
 
-<p align="left"><img src="images/femalasian02.png" width="40%" height="40%"></p>
+<p align="left"><img src="images/femalasian02.png" width="40%" height="60%"></p>
 
 6. In that tab, go to the Assets folder > AA_Sleep > Animation. Click on the triangle to access all the animations clips. Click and grab the animation clip and put it in the timeline. For example, add AA_sleep_on_back_to_left_idle then AA_sleep_on_left_loop for a while then AA_sleep_on_left_to_back to create an animation where the character sleeps from one side to the other side then back. 
 
