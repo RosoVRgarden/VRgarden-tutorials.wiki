@@ -7,9 +7,9 @@
 
 2. Select the CC4 character in the hierarchy then click **CREATE**, to automatically add a Director component and a Timeline Asset in your character. You will need to name it, usually name+Timeline is fine. 
 
-<p align="left"><img src="images/femalasian01.png"/></p>
-
 3. In the timeline, click the + button and select animation track. Then drag the character from the hierarchy to the animation track. 
+
+<p align="left"><img src="images/femalasian01.jpg"/></p>
 
 4. Import animations from the package manager. I currently have 8 packs: Kawai Animation, Omni Animation - Core Locomotion, Synthi Animation, Amplify Animation Pack and AA Sleep Animations Package. The MC collection is a good starter: MC Seated, MC Great and Talk and MC Idles.
 
