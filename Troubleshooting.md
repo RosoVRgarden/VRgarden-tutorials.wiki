@@ -1,6 +1,6 @@
 # Lightmapping Troubleshooting Guide
 
-Kristijonas_unity is an ex employee of Unity who developed a [troubleshooting guide](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352) to help developers to get the most out of Baked Global Illumination (GI) in the Unity Editor. He unpacks some of the most common lightmapping problems and their solutions, supported by images and links to pages in the [Unity Manual](https://docs.unity3d.com/Manual/index.html).
+Kristijonas_unity is an ex employee of Unity who developed a [troubleshooting guide](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352) to help developers to get the most out of Baked Global Illumination (GI) in the Unity Editor. He unpacks some of the most common lightmapping problems and their solutions, supported by images and links to pages in the [Unity manual](https://docs.unity3d.com/Manual/index.html).
 
 [Chapter 1: No baked global illumination in the scene](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/2)<br>
 
