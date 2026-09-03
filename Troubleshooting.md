@@ -9,6 +9,7 @@
 [Chapter 3: Emissive materials not rendering](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/4)<br>
 
 [Chapter 4: Flat normal maps](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/5)<br>
+
 [Chapter 5: Missing specular response](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/6)<br>
 
 [Chapter 6: Lights flicker or disappear](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/7)<br>
