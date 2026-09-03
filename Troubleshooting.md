@@ -22,11 +22,11 @@
 
 [Chapter 10: Lightmap UV seams](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/11)<br>
 
-[Chapter 11: Blurry lightmaps](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/12))<br>
+[Chapter 11: Blurry lightmaps](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/12)<br>
 
-[Chapter 12: Lightmap aliasing](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/13))<br>
+[Chapter 12: Lightmap aliasing](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/13)<br>
 
-[Chapter 13: Direct, indirect, and environment noise](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/14))<br>
+[Chapter 13: Direct, indirect, and environment noise](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/14)<br>
 
 [Chapter 14: Fireflies](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/15)<br>
 
