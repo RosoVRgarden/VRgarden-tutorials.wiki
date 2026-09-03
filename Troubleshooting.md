@@ -3,20 +3,20 @@
 [Troubleshooting](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352)
 
 
-[Chapter 1: No baked global illumination in the scene](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/2)
-[Chapter 2: Objects are missing lighting](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/3)
-[Chapter 3: Emissive materials not rendering](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/4)
-[Chapter 4: Flat normal maps](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/5)
-[Chapter 5: Missing specular response](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/6)
-[Chapter 6: Lights flicker or disappear](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/7)
-[Chapter 7: Mixed lights render as baked](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/8)
-[Chapter 8: Unexpected environment lighting](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/9)
-[Chapter 9: Lightmap UV artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/10)
-[Chapter 10: Lightmap UV seams](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/11)]([Chapter 10: Lightmap UV seams](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/11))
-[Chapter 11: Blurry lightmaps]([Chapter 11: Blurry lightmaps](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/12))
-[Chapter 12: Lightmap aliasing]([Chapter 12: Lightmap aliasing](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/13))
-[Chapter 13: Direct, indirect, and environment noise]([Chapter 13: Direct, indirect, and environment noise](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/14))
-[Chapter 14: Fireflies]([Chapter 14: Fireflies](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/15))
+[Chapter 1: No baked global illumination in the scene](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/2)<br>
+[Chapter 2: Objects are missing lighting](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/3)<br>
+[Chapter 3: Emissive materials not rendering](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/4)<br>
+[Chapter 4: Flat normal maps](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/5)<br>
+[Chapter 5: Missing specular response](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/6)<br>
+[Chapter 6: Lights flicker or disappear](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/7)<br>
+[Chapter 7: Mixed lights render as baked](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/8)<br>
+[Chapter 8: Unexpected environment lighting](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/9)<br>
+[Chapter 9: Lightmap UV artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/10)<br>
+[Chapter 10: Lightmap UV seams](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/11)]([Chapter 10: Lightmap UV seams](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/11))<br>
+[Chapter 11: Blurry lightmaps]([Chapter 11: Blurry lightmaps](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/12))<br>
+[Chapter 12: Lightmap aliasing]([Chapter 12: Lightmap aliasing](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/13))<br>
+[Chapter 13: Direct, indirect, and environment noise]([Chapter 13: Direct, indirect, and environment noise](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/14))<br>
+[Chapter 14: Fireflies]([Chapter 14: Fireflies](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/15))<br>
 [Chapter 15: Invalid texel artifacts]([Chapter 15: Invalid texel artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/16))
 [Chapter 16: Denoising artifacts]([Chapter 16: Denoising artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/17))
 [text]([Chapter 17: Filtering artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/18))
