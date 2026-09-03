@@ -31,6 +31,7 @@
 * [[Light Rendering]]
 * [[Lens Flare]]
 * [[Decal]]
+* [[Troubleshooting]]
 
 **Interior**
 * [[Archviz Pro]]
