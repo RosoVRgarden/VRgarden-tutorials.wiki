@@ -12,20 +12,32 @@
 [Chapter 7: Mixed lights render as baked](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/8)<br>
 [Chapter 8: Unexpected environment lighting](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/9)<br>
 [Chapter 9: Lightmap UV artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/10)<br>
-[Chapter 10: Lightmap UV seams](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/11)]([Chapter 10: Lightmap UV seams](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/11))<br>
-[Chapter 11: Blurry lightmaps]([Chapter 11: Blurry lightmaps](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/12))<br>
-[Chapter 12: Lightmap aliasing]([Chapter 12: Lightmap aliasing](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/13))<br>
+[Chapter 10: Lightmap UV seams](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/11)<br>
+[Chapter 11: Blurry lightmaps](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/12))<br>
+[Chapter 12: Lightmap aliasing](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/13))<br>
 [Chapter 13: Direct, indirect, and environment noise]([Chapter 13: Direct, indirect, and environment noise](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/14))<br>
-[Chapter 14: Fireflies]([Chapter 14: Fireflies](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/15))<br>
-[Chapter 15: Invalid texel artifacts]([Chapter 15: Invalid texel artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/16))
-[Chapter 16: Denoising artifacts]([Chapter 16: Denoising artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/17))
-[text]([Chapter 17: Filtering artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/18))
-[text]([Chapter 18: Lightmap leaking](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/19))
-[text]([Chapter 19: Compression artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/20))
-[text]([Chapter 20: Light probe ringing artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/21))
-[text]([Chapter 21: Light probe leaking](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/22))
-[text]([Chapter 22: Light probe noise](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/23))
-[text]([Chapter 23: Redundant light probes](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/24))
-[text]([Chapter 24: Optimize lighting settings for bake performance](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/25))
-[text]([Chapter 25: Optimize scene setup for bake performance](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/26))
+
+[Chapter 14: Fireflies]([Chapter 14: Fireflies](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/15)<br>
+
+[Chapter 15: Invalid texel artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/16)<br>
+
+[Chapter 16: Denoising artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/17)<br>
+
+[Chapter 17: Filtering artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/18)<br>
+
+[Chapter 18: Lightmap leaking](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/19)<br>
+
+[Chapter 19: Compression artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/20)<br>
+
+[Chapter 20: Light probe ringing artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/21))<br>
+
+[Chapter 21: Light probe leaking](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/22)<br>
+
+[Chapter 22: Light probe noise](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/23)<br>
+
+[Chapter 23: Redundant light probes](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/24)<br>
+
+[Chapter 24: Optimize lighting settings for bake performance](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/25)<br>
+
+[Chapter 25: Optimize scene setup for bake performance](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/26)<br>
 
