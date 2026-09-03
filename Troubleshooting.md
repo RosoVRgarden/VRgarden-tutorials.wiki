@@ -40,7 +40,7 @@
 
 [Chapter 19: Compression artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/20)<br>
 
-[Chapter 20: Light probe ringing artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/21))<br>
+[Chapter 20: Light probe ringing artifacts](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/21)<br>
 
 [Chapter 21: Light probe leaking](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352/22)<br>
 
