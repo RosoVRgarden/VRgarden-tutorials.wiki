@@ -2,7 +2,10 @@ This page presents the virtual reality courses taught by Prof. Nicolas Marechal 
 
 ## DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES
 
-This is an elective course that runs every second semester, from September to January (18 weeks). It is open to all students from any discipline. The course takes a design-oriented approach, encouraging students to experiment with virtual reality as a cultural experience rather than just a technical one. It begins with a series of hands-on recipes that introduce the fundamentals of unity and virtual reality. After this introduction, there are two possible briefings. In the first, students choose a film, analyse a sequence, and adapt it into an experience. The second briefing invites students to engage with a specific theme: the post-apocalypse. It is often suggested in the press that if an apocalypse were to occur, it would start in Taiwan. What history, movies and speculation can teach us and how do we present this as an experience. Students apply the skills they have learned within a cultural context. The course is supported by our extensive library of textures, assets and sounds to help them achieve professional results. 
+This is an elective course that runs every second semester, from September to January (18 weeks). It is open to all students from any discipline. The course takes a design-oriented approach, encouraging students to experiment with virtual reality as a cultural experience rather than just a technical one. It begins with a series of hands-on recipes that introduce the fundamentals of unity and virtual reality. After this introduction, there are two possible briefings. In the first, students choose a film, analyse a sequence, and adapt it into an experience. The second briefing invites students to engage with a specific theme: the post-apocalypse. It is often suggested in the press that if an apocalypse were to occur, it would start in Taiwan. What history, movies and speculation can teach us and how do we present this as an experience. Students apply the skills they have learned within a cultural context. The course is supported by our extensive library of textures, assets and sounds to help them achieve professional results.
+
+We are currently using Unity 6.3, find more about the [class schedule](Unity-6).
+<BR><BR>
 
 ## ARCHITECTURAL DESIGN (BA 7+8)
 
@@ -13,8 +16,6 @@ This course is part of the architectural design studio course for YR4 students i
 This course is structured as a live project organised by Prof. Lee Shwu-Ting. Students engage with real-world scenarios
 initiated by private or public developers in Taiwan. In this case, virtual reality serves as a medium for presenting ideas and for exploring alternative modes of engaging with architecture.
 
-We are currently using Unity 6.3, find more about the [class schedule](Unity-6).
-<BR><BR>
 **Click on the sidebar to access the tutorials.**
 
 
