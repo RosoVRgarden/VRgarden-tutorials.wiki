@@ -24,7 +24,7 @@ A good and easy tool is R.A.M - River Auto Material 2023. Once you have imported
 
 ## 2. Ocean
 
-The best looking water is <b>KWS Water System</b> where you can create underwater effect and create buildings underwater.
+The best looking water is <b>KWS Water System</b> where you can create underwater effect and create buildings underwater. Once installed, navigate to Game Object > Effect > Water. 
 
 2.1 Setting up **KWS Water**. In order to get transparency on the Ocean, you should activate the **Depth Texture** and the **Opaque Texture** in the URP Renderer. Go to the Project Settings, choose Graphics and click on URP-HighFidelity. 
 
