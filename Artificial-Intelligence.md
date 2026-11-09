@@ -1,20 +1,16 @@
 ## AI assistants for Unity
 
-| | **Unity AI** (Unity's own) | **Coplay** (paid plugin) | **MCP for Unity** (what we use) |
+| | **Unity AI** (Unity's own) | **Coplay** (paid plugin) | **Coplay using MCP** |
 |---|---|---|---|
 | Made by | Unity | Coplay (a startup) | Coplay, open source |
 | Where the chat is | Inside the Unity Editor | Inside the Unity Editor | Outside Unity: Claude, or another |
 | AI models | Third-party models chosen by Unity </br>(Gemini is mentioned) | Coplay's own Unity-tuned setup | Whichever AI you connect </br>(e.g. Claude) |
 | Cost | $10/month for 1,000 credits | Paid subscription | AI app |
 | Status | Unity 6 only | Commercial | Community project, regularly updated |
-| Strengths | Built in; generates sprites, textures and animations; </br> explains console errors; can undo its changes | More tools (about 86), understands images and assets, learns your project | Works with any AI |
+| Strengths | Built in; generates sprites, textures and animations; explains console errors; can undo its changes | More tools (about 86), understands images and assets, learns your project | Works with any AI |
 
-## Unity and AI
-**MCP (Model Context Protocol)** is an open standard that lets an AI assistant use outside software. The MCP for Unity server runs inside the Unity Editor and carries out the AI's requests (read scripts, add components, save scenes…). It is launched with `uvx`, so [uv](https://docs.astral.sh/uv/) must be installed.
-
-*Prices and features as of November 2026; check the vendors' sites for current details.*
-
-Sources: [Coplay vs Unity MCP](https://www.coplay.dev/blog/comparing-coplay-and-unity-mcp) · [Unity AI](https://unity.com/features/ai) · [MCP for Unity on GitHub](https://github.com/CoplayDev/unity-mcp)
+## Free Coplay using MCP
+With Unity AI or CodPlay AI, you can use AI from the editor. The **MCP (Model Context Protocol)** requires the installation of an extension inside Unity and in your AI. MCP is an open standard that lets an AI assistant use outside software. The MCP for Unity server runs inside the Unity Editor and carries out the AI's requests (read scripts, add components, save scenes…). It is launched with `uvx`, so [uv](https://docs.astral.sh/uv/) must be installed.
 
 # Unity and AI
 Unity uses MCP (Model Context Protocol), an open standard that lets an AI assistant use outside software through a common “plug”. An MCP server is a small program that tells the AI “here are the tools you can use”, and then carries out the AI’s requests. In this case, the MCP for Unity server sits inside Unity. When the AI ask it to read a script, add a component or save the scene, it does that in your Editor. It’s like a USB port for AI: Claude, ChatGPT, Cursor and others can all plug into the same server.
@@ -72,3 +68,8 @@ For MCP for Unity specifically: step 3 is optional. The server runs through uv, 
 
 After installing uv: restart Unity, open Window → MCP for Unity and click Configure for Claude Desktop (if you use Claude).
 Fully quit and reopen the Claude desktop app. If the MCP window still says uv isn’t found, it usually means Unity was opened before uv was installed. Restarting Windows sorts out the PATH.
+
+## Sources
+[Coplay vs Unity MCP](https://www.coplay.dev/blog/comparing-coplay-and-unity-mcp)<br>
+[Unity AI](https://unity.com/features/ai)<br>
+[MCP for Unity on GitHub](https://github.com/CoplayDev/unity-mcp)
