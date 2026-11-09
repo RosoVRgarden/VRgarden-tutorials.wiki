@@ -71,7 +71,7 @@ Fully quit and reopen the Claude desktop app. If the MCP window still says uv is
 
 ## Average cost per prompt
 
-### OpenAI models
+## Average cost per prompt
 
 ### Anthropic (Claude)
 *Strongest at coding, especially agentic and multi-file work.*
@@ -83,6 +83,8 @@ Fully quit and reopen the Claude desktop app. If the MCP window still says uv is
 | **Claude 4.5 Haiku** | $0.025 | Fast edits and sub-tasks |
 | **Claude 3.7 Sonnet** | $0.026 | Hybrid reasoning (standard or thinking mode) |
 | **Claude 3.5 Sonnet** | $0.082 | Legacy model, for project consistency |
+
+### OpenAI models
 | Model | Avg. cost / prompt | Best use case |
 | :- | :-: | :- |
 | **GPT-5.2** | $0.032 | High-stakes professional logic |
