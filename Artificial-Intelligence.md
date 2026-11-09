@@ -5,8 +5,8 @@ uv is a free tool made by the company Astral that installs and manages Python an
 On Windows:
 1. Install uv. Open PowerShell (Start menu → type “PowerShell”) and run:
 
-powershell
-powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+`powershell`
+`powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
 
 2. Close PowerShell and open a new window so it picks up the new uv command. Check it worked:
 powershell
