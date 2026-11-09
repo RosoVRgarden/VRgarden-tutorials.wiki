@@ -34,7 +34,8 @@ Install or remove packages (XR Interaction Toolkit, ProBuilder and so on). Gener
 ## Installation
 MCP for Unity by Coplay which works well with version Unity 6.3. uv is a free tool made by the company Astral that installs and manages Python and Python packages. It’s written in Rust, which makes it much faster than Python’s usual tools. It does several jobs in one program: You don’t install Python separately: you install uv, and uv downloads and manages Python for you. 
 
-1. You need [uv](https://docs.astral.sh/uv/), which handles the Python 3.10+ server. On a Mac you can install it in Terminal with `brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`. For PC, see below for the complete install.
+1. You need [uv](https://docs.astral.sh/uv/), which handles the Python 3.10+ server. On a Mac you can install it in Terminal with <br>`brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`
+For Windows, see below for the complete install.
 
 2.Add the package to your project. In Unity, open Window → Package Manager → + → Add package from git URL… and paste:
 `https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main`
