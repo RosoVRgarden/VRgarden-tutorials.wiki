@@ -76,10 +76,10 @@ _Example: “Refactor the camera script to smoothly ramp up and then immediately
 Tell the AI where the change should happen and how the output should be structured.
 _Example: “Provide the full C# script for @CameraControl.cs with the new logic, ensuring all public fields are serialized.”_
 
-### Important: always reference assets
+### * Important: always reference assets
 Avoid generalized language. Use file pinning (like the @ symbol) to ensure Coplay is working on the correct scripts, prefabs, or scenes. Example: “Please update the PlayerAttack() function inside @MeleeCombatSystem.cs to…” rather than: “Fix the player’s attack script…”. If AI generates an incorrect or incomplete response, resist the urge to debug it conversationally within the same thread, create a new thread.
 
-### [Best Practices](https://docs.coplay.dev/essentials/best-practices)
+### * [Best Practices](https://docs.coplay.dev/essentials/best-practices)
 
 ## Average cost per prompt
 
