@@ -69,7 +69,29 @@ For MCP for Unity specifically: step 3 is optional. The server runs through uv, 
 After installing uv: restart Unity, open Window → MCP for Unity and click Configure for Claude Desktop (if you use Claude).
 Fully quit and reopen the Claude desktop app. If the MCP window still says uv isn’t found, it usually means Unity was opened before uv was installed. Restarting Windows sorts out the PATH.
 
-## Average cost per prompt
+## Prompt Guide
+
+Master the art of [contextual prompting](https://docs.coplay.dev/getting-started#the-optimal-prompt-formula) to receive precise, actionable results. Effective communication is key to efficiency. By organising your requests using a clear framework, you eliminate guesswork and ensure the output—be it code, refactoring, or scene analysis—is always ready to use in your Unity project.
+
+###The Optimal Prompt Formula
+
+A great prompt is always focused: What is happening? ➡️ What should happen? ➡️ Where should it go?
+
+1. Initial State (The Context)
+Define where you are starting. Include the necessary background, the existing issue, or the component you plan to modify.
+_Example: “I have a third-person camera system using Cinemachine. The shake on impact is jarring.”_
+
+2. Desired Outcome (The Goal)
+State exactly what you want the AI to deliver. Be specific about the functionality and the performance criteria.
+_Example: “Refactor the camera script to smoothly ramp up and then immediately decay the shake effect over 0.75 seconds to feel more natural.”_
+
+3. Response Specifications (The Format)
+Tell the AI where the change should happen and how the output should be structured.
+_Example: “Provide the full C# script for @CameraControl.cs with the new logic, ensuring all public fields are serialized.”_
+
+###Always Reference Assets
+
+Avoid generalized language. Use file pinning (like the @ symbol) to ensure Coplay is working on the correct scripts, prefabs, or scenes. Example: “Please update the PlayerAttack() function inside @MeleeCombatSystem.cs to…” rather than: “Fix the player’s attack script…”. If AI generates an incorrect or incomplete response, resist the urge to debug it conversationally within the same thread, create a new thread.
 
 ## Average cost per prompt
 
@@ -99,8 +121,6 @@ Fully quit and reopen the Claude desktop app. If the MCP window still says uv is
 | :- | :-: | :- |
 | **Gemini 3 Pro** | $0.140 | Large-scale codebase ingestion |
 | **Gemini 2.5 Pro** | $0.062 | Reliable wide-context tasks |
-| **Nova Premier VL** | $0.083 | Multimodal video and image logic |
-| **Jamba Large 1.7** | $0.065 | Low latency, high throughput |
 
 *Average cost of one prompt and response when using your own API key, based on real-world usage.*
 
