@@ -79,6 +79,8 @@ _Example: “Provide the full C# script for @CameraControl.cs with the new logic
 ### Important: always reference assets
 Avoid generalized language. Use file pinning (like the @ symbol) to ensure Coplay is working on the correct scripts, prefabs, or scenes. Example: “Please update the PlayerAttack() function inside @MeleeCombatSystem.cs to…” rather than: “Fix the player’s attack script…”. If AI generates an incorrect or incomplete response, resist the urge to debug it conversationally within the same thread, create a new thread.
 
+### [Best Practices](https://docs.coplay.dev/essentials/best-practices)
+
 ## Average cost per prompt
 
 ### Anthropic (Claude)
