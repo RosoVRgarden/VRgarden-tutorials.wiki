@@ -10,10 +10,9 @@
 | Strengths | Built in; generates sprites, textures and animations; explains console errors; can undo its changes | More tools (about 86), understands images and assets, learns your project | Works with any AI |
 
 ## Free Coplay using MCP
-With Unity AI or CodPlay AI, you can use AI from the editor. The **MCP (Model Context Protocol)** requires the installation of an extension inside Unity and in your AI. MCP is an open standard that lets an AI assistant use outside software. The MCP for Unity server runs inside the Unity Editor and carries out the AI's requests (read scripts, add components, save scenes…). It is launched with `uvx`, so [uv](https://docs.astral.sh/uv/) must be installed.
+With Unity AI or CoPlay AI, you can use AI from the editor. 
 
-## Unity and AI
-Unity uses MCP (Model Context Protocol), an open standard that lets an AI assistant use outside software through a common “plug”. An MCP server is a small program that tells the AI “here are the tools you can use”, and then carries out the AI’s requests. In this case, the MCP for Unity server sits inside Unity. When the AI ask it to read a script, add a component or save the scene, it does that in your Editor. It’s like a USB port for AI: Claude, ChatGPT, Cursor and others can all plug into the same server.
+Unity also allows an **MCP (Model Context Protocol)** connexion from outside the editor. MCP is an open standard that lets an AI assistant use outside software through a common “plug”. An MCP server is a small program that tells the AI “here are the tools you can use”, and then carries out the AI’s requests. In this case, the MCP for Unity server sits inside Unity. When the AI ask it to read a script, add a component or save the scene, it does that in your Editor. It’s like a USB port for AI: Claude, ChatGPT, Cursor and others can all plug into the same server.The MCP requires the installation of an extension inside Unity and in your AI. The MCP for Unity server runs inside the Unity Editor and carries out the AI's requests (read scripts, add components, save scenes…). It is launched with `uvx`, so [uv](https://docs.astral.sh/uv/) must be installed.
 
 ## What can AI do for you?
 
@@ -40,7 +39,7 @@ MCP for Unity by Coplay which works well with version Unity 6.3.
 3. Connect it to Claude. In Unity, open Window → MCP for Unity. Make sure the server shows as running (start it if there’s a button), then click Configure All Detected Clients. If Claude Desktop is listed on its own, configure that one. This writes the server entry into Claude Desktop’s config.
 
 4. Restart the Claude desktop app completely (quit and reopen it). It only loads new MCP servers at launch.
-Keep Unity open with your project loaded whenever you want me to work in it. The server talks to the live Editor.
+Keep Unity open with your project loaded whenever you want the AI to work in it. The server talks to the live Editor.
 
 ## Install 'UV'
 
@@ -49,8 +48,8 @@ uv is a free tool made by the company Astral that installs and manages Python an
 On Windows:
 1. Install uv. Open PowerShell (Start menu → type “PowerShell”) and run:
 
-```powershell
-powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"```
+`powershell` <br>
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
 
 2. Close PowerShell and open a new window so it picks up the new uv command. Check it worked:
 `powershell` </br>
