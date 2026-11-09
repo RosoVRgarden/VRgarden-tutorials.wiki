@@ -1,6 +1,6 @@
 ## AI assistants for Unity
 
-| | **Unity AI** (Unity's own) | **Coplay** (paid plugin) | **Coplay using MCP** |
+| | **Unity AI** (Unity's own) | **Coplay** (paid plugin) | **Coplay using MCP** &nbsp;&nbsp;&nbsp;|
 |---|---|---|---|
 | Made by | Unity | Coplay (a startup) | Coplay, open source |
 | Location | Inside the Unity Editor | Inside the Unity Editor | Outside Unity: Claude, or another |
