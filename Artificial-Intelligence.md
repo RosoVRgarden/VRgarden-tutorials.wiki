@@ -12,7 +12,7 @@
 ## Free Coplay using MCP
 With Unity AI or CoPlay AI, you can use AI from the editor. 
 
-Unity also allows an **MCP (Model Context Protocol)** connexion from outside the editor. It’s like a USB port for AI: Claude, ChatGPT, Cursor and others can all plug into the same server. MCP is an open standard that lets an AI assistant use outside software through a common “plug”. Using the free MCP Coplay tools, you can access and control Unity. The software tells the AI “here are the tools you can use”, and then carries out the AI’s requests. In this case, MCP for Unity sits inside Unity and when the AI ask it to read a script, add a component or save the scene, it does that in your Editor.
+Unity also allows an **MCP (Model Context Protocol)** connexion from outside the editor which are free to use. It’s like a USB port for AI: Claude, ChatGPT, Cursor and others can all plug into the same server. MCP is an open standard that lets an AI assistant use outside software through a common “plug”. Using the free MCP Coplay tools, you can access and control Unity. The software tells the AI “here are the tools you can use”, and then carries out the AI’s requests. In this case, MCP for Unity sits inside Unity and when the AI ask it to read a script, add a component or save the scene, it does that in your Editor.
 
 The MCP requires the installation of an extension inside Unity and in your AI. The MCP for Unity server runs inside the Unity Editor and carries out the AI's requests (read scripts, add components, save scenes…). It is launched with `uvx`, so [uv](https://docs.astral.sh/uv/) must be installed.
 
