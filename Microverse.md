@@ -2,10 +2,10 @@
 
 [Microverse](https://assetstore.unity.com/packages/tools/terrain/microverse-core-collection-232976?srsltid=AYCX9vJqoDTp40vtbmwHHyzWDG9kOcPj2Vp7dXW_y-hT4VatdJnITACN) is a flexible approach to making terrain that allows you to easily setup a nice looking terrain with roads, textures and biomes (trees, plants, ...) in a simple way. It does what Unity terrain do but faster and better as the result is non-destructible.
 
-1. The essence of the package is in the [**Microverse - Core**](https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html) Collection. Here is a list of options available Download and import what you need for your project.</p>
-- ready made landscapes are called [**stamps**](https://rosovrgarden.github.io/vrgarden/VRgarden_Stamping.html). Search StampIT to find Desert and Dunes, Rugged Rocks, Canyons, Terraced Cliffs, Craters & Volcanos, Meadows, Alien Worlds, Rugged Sedimented Rocks, Alpine Mountains, Valleys,... </p>
-- you can add more textures and plants by installing other packages such as tropical forest pack, mountain trees - dynamic nature, landscape ground pack 2</p>
-- roads and rails: microverse - roads</p>
+1. The essence of the package is in the [**Microverse - Core**](https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html) Collection. Here is a list of options available Download and import what you need for your project.</br>
+- ready made landscapes are called [**stamps**](https://rosovrgarden.github.io/vrgarden/VRgarden_Stamping.html). Search StampIT to find Desert and Dunes, Rugged Rocks, Canyons, Terraced Cliffs, Craters & Volcanos, Meadows, Alien Worlds, Rugged Sedimented Rocks, Alpine Mountains, Valleys,... </br>
+- you can add more textures and plants by installing other packages such as tropical forest pack, mountain trees - dynamic nature, and other [compatible assets](https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html)by installing the [biomes and presets 5](https://assetstore.unity.com/packages/tools/terrain/biomes-and-presets-5-for-microverse-342292</br>
+- It has also its own roads and rails: microverse - roads</p>
 
 <p align="left"><img src="images/mivroverse01.jpg"/></p>
 
