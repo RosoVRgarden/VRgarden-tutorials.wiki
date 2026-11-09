@@ -1,15 +1,15 @@
-## Unity and AI
 ## AI assistants for Unity
 
 | | **Unity AI** (Unity's own) | **Coplay** (paid plugin) | **MCP for Unity** (what we use) |
 |---|---|---|---|
 | Made by | Unity | Coplay (a startup) | Coplay, open source |
-| Where the chat is | A panel inside the Unity Editor | A panel inside the Unity Editor | Outside Unity: Claude, or another AI app |
-| AI models | Third-party models chosen by Unity (Gemini is mentioned) | Coplay's own Unity-tuned setup | Whichever AI you connect (e.g. Claude) |
-| Cost | Included in Pro/Enterprise; Personal: 14-day trial, then about $10/month for 1,000 credits | Paid subscription | Free (MIT licence); you only pay for your AI app |
-| Status | Open beta since May 2026, Unity 6 only | Commercial product | Community project, regularly updated |
-| Strengths | Built in; generates sprites, textures and animations; explains console errors; can undo its changes | More tools (about 86), understands images and assets, learns your project | Works with any AI, free, open code, nothing tied to one company |
+| Where the chat is | Inside the Unity Editor | Inside the Unity Editor | Outside Unity: Claude, or another |
+| AI models | Third-party models chosen by Unity </br>(Gemini is mentioned) | Coplay's own Unity-tuned setup | Whichever AI you connect </br>(e.g. Claude) |
+| Cost | $10/month for 1,000 credits | Paid subscription | AI app |
+| Status | Unity 6 only | Commercial | Community project, regularly updated |
+| Strengths | Built in; generates sprites, textures and animations; </br> explains console errors; can undo its changes | More tools (about 86), understands images and assets, learns your project | Works with any AI |
 
+## Unity and AI
 **MCP (Model Context Protocol)** is an open standard that lets an AI assistant use outside software. The MCP for Unity server runs inside the Unity Editor and carries out the AI's requests (read scripts, add components, save scenes…). It is launched with `uvx`, so [uv](https://docs.astral.sh/uv/) must be installed.
 
 *Prices and features as of November 2026; check the vendors' sites for current details.*
