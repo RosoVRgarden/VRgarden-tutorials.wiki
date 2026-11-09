@@ -3,9 +3,9 @@
 | | **Unity AI** (Unity's own) | **Coplay** (paid plugin) | **Coplay using MCP** |
 |---|---|---|---|
 | Made by | Unity | Coplay (a startup) | Coplay, open source |
-| Where the chat is | Inside the Unity Editor | Inside the Unity Editor | Outside Unity: Claude, or another |
-| AI models | Third-party models such as Gemini | Coplay's model | Whichever AI you connect <br>(e.g. Claude) |
-| Cost | $10/month for 1,000 credits | Paid subscription | AI app |
+| Location | Inside the Unity Editor | Inside the Unity Editor | Outside Unity: Claude, or another |
+| AI models | Third-party models (Gemini) | Coplay's model | Whichever AI you connect <br>(e.g. Claude) |
+| Cost | $10/month for 1,000 credits | Coplay subscription | AI app subscription |
 | Status | Unity 6 only | Commercial | Community project, regularly updated |
 | Strengths | Built in; generates sprites, textures and animations; explains console errors; can undo its changes | More tools (about 86), understands images and assets, learns your project | Works with any AI |
 
@@ -69,7 +69,46 @@ For MCP for Unity specifically: step 3 is optional. The server runs through uv, 
 After installing uv: restart Unity, open Window → MCP for Unity and click Configure for Claude Desktop (if you use Claude).
 Fully quit and reopen the Claude desktop app. If the MCP window still says uv isn’t found, it usually means Unity was opened before uv was installed. Restarting Windows sorts out the PATH.
 
+#AI cost
+## Average cost per prompt (Coplay)
+
+*Average cost of one prompt and response when using your own API key (BYOK), based on real-world usage.*
+Source: [Coplay docs – Prompt cost](https://docs.coplay.dev/getting-started/promptcost)
+
+### OpenAI models
+*Dependable professional tasks and precise tool calling.*
+
+| Model | Avg. cost / prompt | Best use case |
+| :- | :-: | :- |
+| **GPT-5.2** | $0.032 | High-stakes professional logic |
+| **GPT-5.1** | $0.031 | High-throughput reasoning |
+| **GPT-5.1 Codex** | $0.030 | Complex C# architecture |
+| **GPT-5.1 Codex Max** | $0.023 | Large files: deep context, processing and scanning |
+| **GPT-4.1** | $0.035 | Stable legacy option (higher average cost) |
+
+### Anthropic (Claude)
+*Strongest at coding, especially agentic and multi-file work.*
+
+| Model | Avg. cost / prompt | Best use case |
+| :- | :-: | :- |
+| **Claude 4.5 Opus** | $0.110 | Multi-file refactors |
+| **Claude 4.5 Sonnet** | $0.100 | Favoured by Unity developers |
+| **Claude 4.5 Haiku** | $0.025 | Fast edits and sub-tasks |
+| **Claude 3.7 Sonnet** | $0.026 | Hybrid reasoning (standard or thinking mode) |
+| **Claude 3.5 Sonnet** | $0.082 | Legacy model, for project consistency |
+
+### Google & specialised models
+*Gemini 3 Pro handles context windows over 1 million tokens.*
+
+| Model | Avg. cost / prompt | Best use case |
+| :- | :-: | :- |
+| **Gemini 3 Pro** | $0.140 | Large-scale codebase ingestion |
+| **Gemini 2.5 Pro** | $0.062 | Reliable wide-context tasks |
+| **Nova Premier VL** | $0.083 | Multimodal video and image logic |
+| **Jamba Large 1.7** | $0.065 | Low latency, high throughput |
+
 ## Sources
 [Coplay vs Unity MCP](https://www.coplay.dev/blog/comparing-coplay-and-unity-mcp)<br>
 [Unity AI](https://unity.com/features/ai)<br>
 [MCP for Unity on GitHub](https://github.com/CoplayDev/unity-mcp)
+
