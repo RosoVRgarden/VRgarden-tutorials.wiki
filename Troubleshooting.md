@@ -8,9 +8,9 @@ Based on this guide, I have built two tools, the first check your Lighting setti
 
 | Setting | Where |
 |---|---|
-| Bake settings, Generate Lighting, Clear Baked Data | Window › Rendering › Lighting › **Scene** |
-| Contribute GI, Receive GI, Scale In Lightmap | Mesh Renderer › **Lighting** |
-| Light mode (Realtime / Mixed / Baked), Indirect Multiplier | Light component |
+| Bake settings, Generate Lighting, Clear Baked Data | Window › Rendering › **Lighting > Scene** |
+| Light mode (Realtime / Mixed / Baked), Indirect Multiplier | Window › Rendering › **Lighting > Scene** |
+| Contribute GI, Reflection Probe Static | Inspector › **Static Menu** |
 | Lightmap UVs for models | Model import settings › **Generate Lightmap UVs** |
 | Debug views (UV Overlap, Texel Validity, Light Overlap…) | Scene view › draw mode menu (top left) |
 
