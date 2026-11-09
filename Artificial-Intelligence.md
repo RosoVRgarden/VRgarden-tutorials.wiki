@@ -4,7 +4,7 @@
 |---|---|---|---|
 | Made by | Unity | Coplay (a startup) | Coplay, open source |
 | Where the chat is | Inside the Unity Editor | Inside the Unity Editor | Outside Unity: Claude, or another |
-| AI models | Third-party models chosen by Unity </br>(Gemini is mentioned) | Coplay's own Unity-tuned setup | Whichever AI you connect </br>(e.g. Claude) |
+| AI models | Third-party models such as Gemini | Coplay's model | Whichever AI you connect <br>(e.g. Claude) |
 | Cost | $10/month for 1,000 credits | Paid subscription | AI app |
 | Status | Unity 6 only | Commercial | Community project, regularly updated |
 | Strengths | Built in; generates sprites, textures and animations; explains console errors; can undo its changes | More tools (about 86), understands images and assets, learns your project | Works with any AI |
