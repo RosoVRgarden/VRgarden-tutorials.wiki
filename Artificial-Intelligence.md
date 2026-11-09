@@ -69,22 +69,9 @@ For MCP for Unity specifically: step 3 is optional. The server runs through uv, 
 After installing uv: restart Unity, open Window → MCP for Unity and click Configure for Claude Desktop (if you use Claude).
 Fully quit and reopen the Claude desktop app. If the MCP window still says uv isn’t found, it usually means Unity was opened before uv was installed. Restarting Windows sorts out the PATH.
 
-#AI cost
-## Average cost per prompt (Coplay)
-
-*Average cost of one prompt and response when using your own API key (BYOK), based on real-world usage.*
-Source: [Coplay docs – Prompt cost](https://docs.coplay.dev/getting-started/promptcost)
+## Average cost per prompt
 
 ### OpenAI models
-*Dependable professional tasks and precise tool calling.*
-
-| Model | Avg. cost / prompt | Best use case |
-| :- | :-: | :- |
-| **GPT-5.2** | $0.032 | High-stakes professional logic |
-| **GPT-5.1** | $0.031 | High-throughput reasoning |
-| **GPT-5.1 Codex** | $0.030 | Complex C# architecture |
-| **GPT-5.1 Codex Max** | $0.023 | Large files: deep context, processing and scanning |
-| **GPT-4.1** | $0.035 | Stable legacy option (higher average cost) |
 
 ### Anthropic (Claude)
 *Strongest at coding, especially agentic and multi-file work.*
@@ -96,9 +83,15 @@ Source: [Coplay docs – Prompt cost](https://docs.coplay.dev/getting-started/pr
 | **Claude 4.5 Haiku** | $0.025 | Fast edits and sub-tasks |
 | **Claude 3.7 Sonnet** | $0.026 | Hybrid reasoning (standard or thinking mode) |
 | **Claude 3.5 Sonnet** | $0.082 | Legacy model, for project consistency |
+| Model | Avg. cost / prompt | Best use case |
+| :- | :-: | :- |
+| **GPT-5.2** | $0.032 | High-stakes professional logic |
+| **GPT-5.1** | $0.031 | High-throughput reasoning |
+| **GPT-5.1 Codex** | $0.030 | Complex C# architecture |
+| **GPT-5.1 Codex Max** | $0.023 | Large files: deep context, processing and scanning |
+| **GPT-4.1** | $0.035 | Stable legacy option (higher average cost) |
 
 ### Google & specialised models
-*Gemini 3 Pro handles context windows over 1 million tokens.*
 
 | Model | Avg. cost / prompt | Best use case |
 | :- | :-: | :- |
@@ -107,8 +100,11 @@ Source: [Coplay docs – Prompt cost](https://docs.coplay.dev/getting-started/pr
 | **Nova Premier VL** | $0.083 | Multimodal video and image logic |
 | **Jamba Large 1.7** | $0.065 | Low latency, high throughput |
 
+*Average cost of one prompt and response when using your own API key, based on real-world usage.*
+
 ## Sources
 [Coplay vs Unity MCP](https://www.coplay.dev/blog/comparing-coplay-and-unity-mcp)<br>
+[Coplay docs – Prompt cost](https://docs.coplay.dev/getting-started/promptcost)<br>
 [Unity AI](https://unity.com/features/ai)<br>
 [MCP for Unity on GitHub](https://github.com/CoplayDev/unity-mcp)
 
