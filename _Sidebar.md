@@ -38,9 +38,11 @@
 * [[Survivor Base]]
 
 **VR Tutorials**
+* [[Controllers]]
 * [[PolyDoor]]
 * [[VR Climbable]]
-* [[Controllers]]
+* [[Swimming]]
+* [[Boating]]
 
 **Animation**
 * [[Mixamo]]
