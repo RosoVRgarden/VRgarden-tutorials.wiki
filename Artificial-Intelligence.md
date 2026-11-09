@@ -12,9 +12,11 @@
 ## Free Coplay using MCP
 With Unity AI or CoPlay AI, you can use AI from the editor. 
 
-Unity also allows an **MCP (Model Context Protocol)** connexion from outside the editor. It’s like a USB port for AI: Claude, ChatGPT, Cursor and others can all plug into the same server. Using the free MCP Coplay tools, you can access and control Unity. MCP is an open standard that lets an AI assistant use outside software through a common “plug”. The software tells the AI “here are the tools you can use”, and then carries out the AI’s requests. In this case, MCP for Unity sits inside Unity and when the AI ask it to read a script, add a component or save the scene, it does that in your Editor. .The MCP requires the installation of an extension inside Unity and in your AI. The MCP for Unity server runs inside the Unity Editor and carries out the AI's requests (read scripts, add components, save scenes…). It is launched with `uvx`, so [uv](https://docs.astral.sh/uv/) must be installed.
+Unity also allows an **MCP (Model Context Protocol)** connexion from outside the editor. It’s like a USB port for AI: Claude, ChatGPT, Cursor and others can all plug into the same server. MCP is an open standard that lets an AI assistant use outside software through a common “plug”. Using the free MCP Coplay tools, you can access and control Unity. The software tells the AI “here are the tools you can use”, and then carries out the AI’s requests. In this case, MCP for Unity sits inside Unity and when the AI ask it to read a script, add a component or save the scene, it does that in your Editor.
 
-## What can AI do for you?
+The MCP requires the installation of an extension inside Unity and in your AI. The MCP for Unity server runs inside the Unity Editor and carries out the AI's requests (read scripts, add components, save scenes…). It is launched with `uvx`, so [uv](https://docs.astral.sh/uv/) must be installed.
+
+## What can the free Coplay using MCP do for you?
 
 **Build and edit scenes**: Create, move, rotate, scale, rename or delete objects, and organise them into parents and groups.
 Add and set up components: colliders, Rigidbodies, lights, cameras, audio, and your own scripts.
@@ -30,7 +32,8 @@ Install or remove packages (XR Interaction Toolkit, ProBuilder and so on). Gener
 **Testing and output**: Enter and leave Play mode, and take screenshots from the scene or game cameras so I can check results visually. Run tests, run the profiler, and start builds.
 
 ## Installation
-MCP for Unity by Coplay which works well with version Unity 6.3. 
+MCP for Unity by Coplay which works well with version Unity 6.3. uv is a free tool made by the company Astral that installs and manages Python and Python packages. It’s written in Rust, which makes it much faster than Python’s usual tools. It does several jobs in one program: You don’t install Python separately: you install uv, and uv downloads and manages Python for you. 
+
 1. You need [uv](https://docs.astral.sh/uv/), which handles the Python 3.10+ server. On a Mac you can install it in Terminal with `brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`. For PC, see below for the complete install.
 
 2.Add the package to your project. In Unity, open Window → Package Manager → + → Add package from git URL… and paste:
@@ -41,12 +44,8 @@ MCP for Unity by Coplay which works well with version Unity 6.3.
 4. Restart the Claude desktop app completely (quit and reopen it). It only loads new MCP servers at launch.
 Keep Unity open with your project loaded whenever you want the AI to work in it. The server talks to the live Editor.
 
-## Install 'UV'
-
-uv is a free tool made by the company Astral that installs and manages Python and Python packages. It’s written in Rust, which makes it much faster than Python’s usual tools. It does several jobs in one program: You don’t install Python separately: you install uv, and uv downloads and manages Python for you. 
-
-On Windows:
-1. Install uv. Open PowerShell (Start menu → type “PowerShell”) and run:
+## Install 'UV' on Windows
+1. Open PowerShell (Start menu → type “PowerShell”) and run:
 
 `powershell` <br>
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
@@ -59,9 +58,7 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 `powershell` </br>
 `uv python install 3.12`
 
-For MCP for Unity specifically: step 3 is optional. The server runs through uv, which fetches a suitable Python version automatically the first time. 
-
-After installing uv: restart Unity, open Window → MCP for Unity and click Configure for Claude Desktop (if you use Claude).
+For MCP for Unity: step 3 is optional. The server runs through uv, which fetches a suitable Python version automatically the first time. After installing uv: restart Unity, open Window → MCP for Unity and click Configure for Claude Desktop (if you use Claude).
 Fully quit and reopen the Claude desktop app. If the MCP window still says uv isn’t found, it usually means Unity was opened before uv was installed. Restarting Windows sorts out the PATH.
 
 ## Prompt Guide
