@@ -12,22 +12,8 @@
 ## Free Coplay using MCP
 With Unity AI or CodPlay AI, you can use AI from the editor. The **MCP (Model Context Protocol)** requires the installation of an extension inside Unity and in your AI. MCP is an open standard that lets an AI assistant use outside software. The MCP for Unity server runs inside the Unity Editor and carries out the AI's requests (read scripts, add components, save scenes…). It is launched with `uvx`, so [uv](https://docs.astral.sh/uv/) must be installed.
 
-# Unity and AI
+## Unity and AI
 Unity uses MCP (Model Context Protocol), an open standard that lets an AI assistant use outside software through a common “plug”. An MCP server is a small program that tells the AI “here are the tools you can use”, and then carries out the AI’s requests. In this case, the MCP for Unity server sits inside Unity. When the AI ask it to read a script, add a component or save the scene, it does that in your Editor. It’s like a USB port for AI: Claude, ChatGPT, Cursor and others can all plug into the same server.
-
-## Installation
-MCP for Unity by Coplay.
-
-It works with version Unity 6.3. 
-1. You need [uv](https://docs.astral.sh/uv/), which handles the Python 3.10+ server. On a Mac you can install it in Terminal with `brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`. For PC, see below for the complete install.
-
-2.Add the package to your project. In Unity, open Window → Package Manager → + → Add package from git URL… and paste:
-`https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main`
-
-3. Connect it to Claude. In Unity, open Window → MCP for Unity. Make sure the server shows as running (start it if there’s a button), then click Configure All Detected Clients. If Claude Desktop is listed on its own, configure that one. This writes the server entry into Claude Desktop’s config.
-
-4. Restart the Claude desktop app completely (quit and reopen it). It only loads new MCP servers at launch.
-Keep Unity open with your project loaded whenever you want me to work in it. The server talks to the live Editor.
 
 ## What can AI do for you?
 
@@ -44,7 +30,17 @@ Install or remove packages (XR Interaction Toolkit, ProBuilder and so on). Gener
 
 **Testing and output**: Enter and leave Play mode, and take screenshots from the scene or game cameras so I can check results visually. Run tests, run the profiler, and start builds.
 
+## Installation
+MCP for Unity by Coplay which works well with version Unity 6.3. 
+1. You need [uv](https://docs.astral.sh/uv/), which handles the Python 3.10+ server. On a Mac you can install it in Terminal with `brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`. For PC, see below for the complete install.
 
+2.Add the package to your project. In Unity, open Window → Package Manager → + → Add package from git URL… and paste:
+`https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main`
+
+3. Connect it to Claude. In Unity, open Window → MCP for Unity. Make sure the server shows as running (start it if there’s a button), then click Configure All Detected Clients. If Claude Desktop is listed on its own, configure that one. This writes the server entry into Claude Desktop’s config.
+
+4. Restart the Claude desktop app completely (quit and reopen it). It only loads new MCP servers at launch.
+Keep Unity open with your project loaded whenever you want me to work in it. The server talks to the live Editor.
 
 ## Install 'UV'
 
@@ -89,11 +85,11 @@ _Example: “Refactor the camera script to smoothly ramp up and then immediately
 Tell the AI where the change should happen and how the output should be structured.
 _Example: “Provide the full C# script for @CameraControl.cs with the new logic, ensuring all public fields are serialized.”_
 
-###Always Reference Assets
+##Always Reference Assets
 
 Avoid generalized language. Use file pinning (like the @ symbol) to ensure Coplay is working on the correct scripts, prefabs, or scenes. Example: “Please update the PlayerAttack() function inside @MeleeCombatSystem.cs to…” rather than: “Fix the player’s attack script…”. If AI generates an incorrect or incomplete response, resist the urge to debug it conversationally within the same thread, create a new thread.
 
-## Average cost per prompt
+##Average cost per prompt
 
 ### Anthropic (Claude)
 *Strongest at coding, especially agentic and multi-file work.*
