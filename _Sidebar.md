@@ -1,6 +1,6 @@
 [[Home]]
 
-**Classes**
+**Elective Classes**
 * [[Unity 6]]
 * [[Unity 2022]]
 
