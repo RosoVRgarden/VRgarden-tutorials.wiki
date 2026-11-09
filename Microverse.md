@@ -1,6 +1,6 @@
 # VRgarden tutorials: Microverse Terrain Generator
 
-[Microverse](https://assetstore.unity.com/packages/tools/terrain/microverse-core-collection-232976?srsltid=AYCX9vJqoDTp40vtbmwHHyzWDG9kOcPj2Vp7dXW_y-hT4VatdJnITACN) is a flexible approach to making terrain that allows you to easily setup a nice looking terrain with roads, textures and biomes (trees, plants, ...) in a simple way. It can do what Unity terrain can do but it is about getting good result fast and non-destructible (you can easily move stuff around).
+[Microverse](https://assetstore.unity.com/packages/tools/terrain/microverse-core-collection-232976?srsltid=AYCX9vJqoDTp40vtbmwHHyzWDG9kOcPj2Vp7dXW_y-hT4VatdJnITACN) is a flexible approach to making terrain that allows you to easily setup a nice looking terrain with roads, textures and biomes (trees, plants, ...) in a simple way. It does what Unity terrain do but faster and better as the result is non-destructible.
 
 1. The essence of the package is in the <b>Microverse - Core</b> Collection. Here is a list of options available Download and import what you need for your project.</p>
 - ready made landscapes are called **stamps**. Search StampIT to find Desert and Dunes, Rugged Rocks, Canyons, Terraced Cliffs, Craters & Volcanos, Meadows, Alien Worlds, Rugged Sedimented Rocks, Alpine Mountains, Valleys,... </p>
