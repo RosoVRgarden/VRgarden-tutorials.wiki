@@ -24,7 +24,7 @@ You can open the project in Unity 6.3 (tested).
 
 Thanks to Aras Pranckevičius for the asset and [Cam Ayres](https://www.youtube.com/watch?v=BtHNZLrPuhs) for the excellent video explaining the procedure.
 
-Unity has now a new asset to manage Gaussian Splats: [Splatbridge-3d-gaussian-splatting]( https://assetstore.unity.com/packages/tools/utilities/splatbridge-3d-gaussian-splatting-import-stream-play-real-world--392164?srsltid=AYCX9vKOvXmJgtw9PPF1hIS-LQnXv3IM0Hqe6wdYKqpYv1xNXP-D_Hwr)
+Unity has now a new asset to manage Gaussian Splats: [Splatbridge-3d-gaussian-splatting]( https://assetstore.unity.com/packages/tools/utilities/splatbridge-3d-gaussian-splatting-import-stream-play-real-world--392164?srsltid=AYCX9vKOvXmJgtw9PPF1hIS-LQnXv3IM0Hqe6wdYKqpYv1xNXP-D_Hwr). Check the [videos](https://www.youtube.com/@straycats1797)
 
 For virtual reality, also check [Constantin Kleinbeck](https://github.com/ninjamode/Unity-VR-Gaussian-Splatting) experiments based on the UnityGaussianSplatting. I haven't tried it yet but it adds Virtual Reality support and rendering multi-layer to allow more interaction with the splat. Here is a [video](https://www.youtube.com/watch?v=a6B9Ljci6iw) demonstrating his research. 
 
