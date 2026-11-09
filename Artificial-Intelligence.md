@@ -47,7 +47,6 @@ Keep Unity open with your project loaded whenever you want the AI to work in it.
 
 ## Install 'UV' on Windows
 1. Open PowerShell (Start menu → type “PowerShell”) and run:
-
 <br>powershell `-ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
 
 2. Close PowerShell and open a new window so it picks up the new uv command. Check it worked:
@@ -77,8 +76,7 @@ _Example: “Refactor the camera script to smoothly ramp up and then immediately
 Tell the AI where the change should happen and how the output should be structured.
 _Example: “Provide the full C# script for @CameraControl.cs with the new logic, ensuring all public fields are serialized.”_
 
-### Always Reference Assets
-
+### Important: always reference assets
 Avoid generalized language. Use file pinning (like the @ symbol) to ensure Coplay is working on the correct scripts, prefabs, or scenes. Example: “Please update the PlayerAttack() function inside @MeleeCombatSystem.cs to…” rather than: “Fix the player’s attack script…”. If AI generates an incorrect or incomplete response, resist the urge to debug it conversationally within the same thread, create a new thread.
 
 ## Average cost per prompt
@@ -91,8 +89,6 @@ Avoid generalized language. Use file pinning (like the @ symbol) to ensure Copla
 | **Claude 4.5 Opus** | $0.110 | Multi-file refactors |
 | **Claude 4.5 Sonnet** | $0.100 | Favoured by Unity developers |
 | **Claude 4.5 Haiku** | $0.025 | Fast edits and sub-tasks |
-| **Claude 3.7 Sonnet** | $0.026 | Hybrid reasoning (standard or thinking mode) |
-| **Claude 3.5 Sonnet** | $0.082 | Legacy model, for project consistency |
 
 ### OpenAI models
 | Model | Avg. cost / prompt | Best use case |
@@ -110,7 +106,7 @@ Avoid generalized language. Use file pinning (like the @ symbol) to ensure Copla
 | **Gemini 3 Pro** | $0.140 | Large-scale codebase ingestion |
 | **Gemini 2.5 Pro** | $0.062 | Reliable wide-context tasks |
 
-*Average cost of one prompt and response when using your own API key, based on real-world usage.*
+*This is only indicative: average cost of one prompt and response when using your own API key, based on real-world usage.*
 
 ## Sources
 [Coplay vs Unity MCP](https://www.coplay.dev/blog/comparing-coplay-and-unity-mcp)<br>
