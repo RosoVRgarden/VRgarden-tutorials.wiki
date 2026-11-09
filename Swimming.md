@@ -16,7 +16,8 @@ The swimming script is already in the scene: **XR Origin › Locomotion › Swim
 This is what the player **sees**: a Plane with a water material, or the surface of a water asset (KWS, etc.).
 
 1. Put the surface at the height you want the water to be (for example **Y = 0**).
-2. **Remove or disable its collider** (Mesh Collider), or tick *Is Trigger*. ⚠️ A solid collider on the surface makes the player **walk on the water**.
+2. **Remove or disable its collider** (Mesh Collider), or tick *Is Trigger*. 
+Note: a solid collider on the surface makes the player **walk on the water**.
 
 ## Step 2 – Create the water volume
 
