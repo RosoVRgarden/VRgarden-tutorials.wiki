@@ -53,6 +53,7 @@
 **Optimisation**
 * [[LOD]]
 * [[Meta Quest]]
+* [[Artificial Intelligence]]
 
 **Experiments**
 * [[Gaussian Splatting]]
