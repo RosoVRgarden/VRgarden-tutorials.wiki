@@ -43,8 +43,8 @@ Sometimes one object needs different settings from the rest of the project, for 
 1. Select the object in the **Hierarchy**.
 2. In the **Mesh Renderer** component, find the **Mesh LOD** settings.
 3. Change the **Selection Bias**:
-   - to keep the detailed version for longer on this object, or
-   - to switch to the lighter versions sooner.
+   - Left: keep the detailed version for longer
+   - Right: switch to the lighter versions sooner.
 4. You can also **override** the level and force the object to always use one specific LOD.
 
 <p align="left"><img src="images/mesLOD3.jpg" width=70%></p>
