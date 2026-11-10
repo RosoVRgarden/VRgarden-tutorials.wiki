@@ -62,7 +62,7 @@
 * [[Gaussian Splatting]]
 
 **Ressources**
-* [[Assets User Manuals]]
 * [VRgarden assets](https://rosovrgarden.github.io/vrgarden/)
+* [[Assets User Manuals]]
 * [[Install Meta Quest]]
-* [[ArtnGame]]
+* [[ArtnGame Beta]]
