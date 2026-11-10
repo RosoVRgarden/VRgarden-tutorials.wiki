@@ -97,3 +97,24 @@ Line **3. LOD need** tells you if the model needs LODs:
 Always **multiply by the copies**: 40 chairs × 3,000 triangles = 120,000.
 
 If it's needed, follow the checklist from top to bottom: **2. Generate Mesh LODs** (press **Fix**), then **5–7** once for the whole project so the levels **fade** instead of "popping".
+
+## Other Optimisation tools
+
+### [Advanced Culling System 2](https://assetstore.unity.com/packages/slug/272830)
+Hides everything the camera cannot see, such as objects behind walls or outside the view, so Unity does not waste time drawing them. Works with meshes, LOD Groups, lights and custom objects.
+
+### [Auto VR Optimizer](https://assetstore.unity.com/packages/tools/utilities/auto-vr-optimizer-318687)
+Scans your project settings, scenes and files for common VR performance problems and lists them as "tickets". You can read each one and fix most of them in one click.
+
+### [Impostors](https://assetstore.unity.com/packages/slug/188562)
+Replaces distant objects with impostors: flat pictures of the object that turn to face the camera. A tree or a building far away costs only a few triangles. Works in VR with teleport movement or a steady camera.
+
+### [MeshFusion Pro: Ultimate Optimization Tool](https://assetstore.unity.com/packages/slug/255560)
+Combines many small objects into a few bigger meshes, so Unity has far fewer objects to draw (fewer draw calls). Useful for scenes full of props, furniture or modular pieces.
+
+### [MeshFusion & Advanced Culling Integration](https://assetstore.unity.com/packages/slug/346852)
+An add-on that makes MeshFusion Pro and Advanced Culling System 2 work together, so combined meshes can still be hidden when they are out of view.
+
+### [Super Level Optimizer 2](https://assetstore.unity.com/packages/slug/319098)
+*New Game Studio · Unity 6 · VR*
+Combines the meshes and materials of a whole level automatically. Easy to use, but the performance gain is modest.
