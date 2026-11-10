@@ -42,7 +42,7 @@ For Windows, see below for the complete install.
 
 3. Connect it to Claude. In Unity, open Window → MCP for Unity. Make sure the server shows as running (start session), then click Configure All Detected Clients. For transport, choose Stdio and install skills. If Claude Desktop is listed, configure that one. This writes the server entry into Claude Desktop’s config.
 
-![alt](mcpunity.jpg)
+![alt](images/mcpunity.jpg)
 
 4. Restart the Claude desktop app completely (quit and reopen it). It only loads new MCP servers at launch.
 Keep Unity open with your project loaded whenever you want the AI to work in it. The server talks to the live Editor.
