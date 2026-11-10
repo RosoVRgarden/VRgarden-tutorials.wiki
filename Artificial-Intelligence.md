@@ -6,7 +6,7 @@
 | Location | Inside the Unity Editor | Inside the Unity Editor | Outside Unity: Claude, or another |
 | AI models | Third-party models (Gemini) | Coplay's model | Whichever AI you connect |
 | Cost | $10/month for 1,000 credits | Coplay subscription | AI app subscription |
-| Status | Unity 6 only | Commercial | Community project, regularly updated |
+| Status | Unity Pro | Commercial | Community project |
 | Strengths | Built in; generates sprites, textures and animations; explains console errors; can undo its changes | More tools (about 86), understands images and assets, learns your project | Works with any AI |
 
 ## Free Coplay using MCP
@@ -40,7 +40,9 @@ For Windows, see below for the complete install.
 2.Add the package to your project. In Unity, open Window → Package Manager → + → Add package from git URL… and paste:
 `https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main`
 
-3. Connect it to Claude. In Unity, open Window → MCP for Unity. Make sure the server shows as running (start it if there’s a button), then click Configure All Detected Clients. If Claude Desktop is listed on its own, configure that one. This writes the server entry into Claude Desktop’s config.
+3. Connect it to Claude. In Unity, open Window → MCP for Unity. Make sure the server shows as running (start session), then click Configure All Detected Clients. For transport, choose Stdio and install skills. If Claude Desktop is listed, configure that one. This writes the server entry into Claude Desktop’s config.
+
+![alt](mcpunity.jpg)
 
 4. Restart the Claude desktop app completely (quit and reopen it). It only loads new MCP servers at launch.
 Keep Unity open with your project loaded whenever you want the AI to work in it. The server talks to the live Editor.
@@ -57,6 +59,8 @@ Keep Unity open with your project loaded whenever you want the AI to work in it.
 
 For MCP for Unity: step 3 is optional. The server runs through uv, which fetches a suitable Python version automatically the first time. After installing uv: restart Unity, open Window → MCP for Unity and click Configure for Claude Desktop (if you use Claude).
 Fully quit and reopen the Claude desktop app. If the MCP window still says uv isn’t found, it usually means Unity was opened before uv was installed. Restarting Windows sorts out the PATH.
+
+
 
 ## Prompt Guide
 Master the art of [contextual prompting](https://docs.coplay.dev/getting-started#the-optimal-prompt-formula) to receive precise, actionable results. Effective communication is key to efficiency. By organising your requests using a clear framework, you eliminate guesswork and ensure the output—be it code, refactoring, or scene analysis—is always ready to use in your Unity project.
@@ -108,7 +112,7 @@ Avoid generalized language. Use file pinning (like the @ symbol) to ensure Copla
 | **Gemini 3 Pro** | $0.140 | Large-scale codebase ingestion |
 | **Gemini 2.5 Pro** | $0.062 | Reliable wide-context tasks |
 
-*This is only indicative: average cost of one prompt and response when using your own API key, based on real-world usage.*
+*This is only indicative: average cost of one prompt and response when using your own API key.*
 
 ## Sources
 [Coplay vs Unity MCP](https://www.coplay.dev/blog/comparing-coplay-and-unity-mcp)<br>
