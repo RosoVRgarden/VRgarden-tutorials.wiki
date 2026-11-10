@@ -83,7 +83,7 @@ Select one of them in the Hierarchy: the Optimiser now shows **the specific mode
 
 - **This model**: how many copies are in the scene and their share of all triangles. *2 copies · 4.7 k triangles (21 % of the scene)* means this model is about a fifth of the scene's work.
 - **Mesh LOD / LOD Group**: the model already has LOD, e.g. 1,296 → 704 → 383 (that's 3 LOD). The further away from the model, the less Unity draws.
-- **LOD: None**: no levels. Press **Open** to read the LOD tutorial.
+- **LOD: None**: no levels. Check the [[LOD]] tutorial.
 
 ## Step 5 – Decide with the checklist
 
