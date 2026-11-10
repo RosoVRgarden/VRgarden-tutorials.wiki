@@ -58,5 +58,6 @@ By default, you may see the model "pop" when it changes level. To fade smoothly 
 3. Unity will ask you to set **BatchRendererGroup Variants** to **Keep All**. Go back to **Project Settings > Graphics** and change it.
 4. In the URP asset, make sure **LOD Cross Fade** is ticked.
 
-<p align="left"><img src="images/mesLOD4.jpg" width=70%></p>
 <p align="left"><img src="images/mesLOD5.jpg" width=70%></p>
+<p align="left"><img src="images/mesLOD4.jpg" width=70%></p>
+
