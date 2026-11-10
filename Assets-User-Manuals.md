@@ -1,20 +1,145 @@
-Here are the manuals of some of the Unity assets available on the VRgarden computers: [VRgarden Assets](https://docs.google.com/spreadsheets/d/1x2y1gdYyp0o8gbY3wD-uo0aP3StBli9tVHWoTX45USY/edit?gid=0#gid=0)<br><br>
+Here are the manuals of some of the Unity assets available on the VRgarden computers:<br>
 
-[A* Pathfinding](https://arongranberg.com/astar/docs/)<br>
-[Amplify Impostor](https://wiki.amplify.pt/index.php?title=Unity_Products:Amplify_Impostors/Manual)<br>
-[Animancer](https://kybernetik.com.au/animancer/)<br>
-[Autohand](https://earnest-robot.gitbook.io/auto-hand-docs)<br>
-[Simple Bicycle](https://3c69409d-b019-4481-9f83-ef9f4811dc3d.usrfiles.com/ugd/3c6940_ab5a7048fb4f4eb692d06ebcb317bf3b.pdf)<br>
-[Digger Pro manual](https://ofux.github.io/Digger-Documentation/)<br>
-[Dotween](https://dotween.demigiant.com/pro.php#dotweenAnimation)<br>
-[Emerald AI](https://black-horizon-studios.gitbook.io/emerald-ai-wiki/getting-started/getting-started)<br>
-[Final IK](http://www.root-motion.com/finalikdox/html/index.html)<br>
-[Hexabody](https://cloudwalker2020.github.io/HurricaneVR-Docs/manual/hexabody/hexabody.html)<br>
-[Microverse](https://docs.google.com/document/d/1R4Ru7GKdVLLNVmfVwcX7RPRPrvkN0l36LNqm9LIMtno/edit?tab=t.0)<br>
-[Motionwarping](https://kinemation.gitbook.io/motion-warping-for-unity)<br>
-[Obi](https://obi.virtualmethodstudio.com/manual/7.0/whatsnew.html)<br>
-[Rayfire](https://rayfirestudios.com/category/online-help-unity/)<br>
-[Super Level Optimiser](https://www.youtube.com/@NewGameStud1o)
-[VR Portal](https://docs.google.com/document/d/1H0ZYh-Rs5vwENm5eayC8ovxJjB5G0xh8EKm3325AQhM/edit?tab=t.0#heading=h.6jynaot9cbnq)<br>
-[World Streamer](https://www.dropbox.com/scl/fi/aozpmw5m5weyfbl74uwy2/World-Streamer-Manual.pdf?rlkey=79l9jkhraykhublovgy70wdtc&e=2&dl=0)<br>
+## Unity workflows
 
+- [Asset Inventory 4](https://www.wetzold.com/tools/assetinventory/docs/)
+- [EasyRoads3D Pro](https://www.easyroads3d.com/v3/manualv3.html)
+- [F Texture Tools](https://www.filipmoeglich.pl/download/F%20Texture%20Tools%20-%20User%20Manual.pdf)
+- [Grabbit 2 - Physics Placement & Collider Generation](https://jungleteam.org/docs/grabbit/)
+- [Inspector Gadgets Pro](https://kybernetik.com.au/inspector-gadgets/docs)
+- [Lattice Modifier](https://harryheath.com/lattice)
+- [Maintainer 2](https://docs.codestage.net/maintainer/)
+- [Mesh Deformation](https://struct9.com/matejvanco-assets/md-package/Introduction)
+- [Power Pivot](https://kamgam.com/unity/PowerPivotManual.pdf)
+- [Prefab World Builder](https://plugin-master.weebly.com/uploads/1/3/2/5/132538069/prefab_world_builder_documentation.pdf)
+- [Shapes](https://acegikmo.com/shapes/docs)
+- [Spline Mesher / Pro](https://staggart.xyz/sm-docs/)
+- [SplineMesh](https://github.com/benoit-dumas/SplineMesh)
+
+## World Building
+
+- [Forest Environment - Dynamic Nature](https://www.dropbox.com/s/qas7q4bl1eldpn6/Dynamic%20Nature%20Manual.pdf?dl=0)
+- [KWS2 Dynamic Water System (ALL)](https://kripto289.gitbook.io/kripto289-docs)
+- [Meadow Environment - Dynamic Nature](https://www.dropbox.com/s/qas7q4bl1eldpn6/Dynamic%20Nature%20Manual.pdf?dl=0)
+- [MicroVerse](https://docs.google.com/document/d/1R4Ru7GKdVLLNVmfVwcX7RPRPrvkN0l36LNqm9LIMtno/edit?usp=sharing)
+- [MicroVerse - Ambiance](https://docs.google.com/document/d/1R4Ru7GKdVLLNVmfVwcX7RPRPrvkN0l36LNqm9LIMtno/edit?usp=sharing)
+- [MicroVerse - Masks](https://docs.google.com/document/d/1mFY_H88cyvHL8rtae7f0fWhdW7o7oabjzE7G0Cnuw9w/edit?usp=sharing)
+- [MicroVerse - Objects](https://docs.google.com/document/d/1R4Ru7GKdVLLNVmfVwcX7RPRPrvkN0l36LNqm9LIMtno/edit?usp=sharing)
+- [MicroVerse - Roads](https://docs.google.com/document/d/1LuxGQwlUmB5J2ZhNJMX7ggJoyGCfFid4JC86n7f66UQ/edit?usp=sharing)
+- [MicroVerse - Splines](https://docs.google.com/document/d/1R4Ru7GKdVLLNVmfVwcX7RPRPrvkN0l36LNqm9LIMtno/edit?usp=sharing)
+- [MicroVerse - Vegetation](https://docs.google.com/document/d/1R4Ru7GKdVLLNVmfVwcX7RPRPrvkN0l36LNqm9LIMtno/edit?usp=sharing)
+- [Mountain Environment - Dynamic Nature](https://www.dropbox.com/s/qas7q4bl1eldpn6/Dynamic%20Nature%20Manual.pdf?dl=0)
+
+## Models
+
+- [Fake Interiors](https://wiki.amplify.pt/index.php?title=Unity_Products:Fake_Interiors/Manual)
+
+## Nature
+
+- [BEAST - advanced tesselation](https://amazing-assets.gitbook.io/beast-advanced-tessellation-shader)
+- [Brute Force Grass Shader](https://www.bruteforcegame.com/grass-gettingstarted)
+- [Crest Ocean System URP](https://crest.readthedocs.io/en/stable/)
+- [Digger - terrain caves & overhangs](https://github.com/ofux/Digger-Documentation)
+- [Digger Pro - voxel advanced operations](https://github.com/ofux/Digger-Documentation)
+- [Dynamic Water Physics 2](https://nwhcoding.com/DynamicWaterPhysics/)
+- [Edge Fusion: Smooth Surface Contacts](https://kronnect.com/docs/edge-fusion-urp/)
+- [Forest Environment - Dynamic Nature](https://www.dropbox.com/s/qas7q4bl1eldpn6/Dynamic%20Nature%20Manual.pdf?dl=0)
+- [Gaia Pro VS - Terrain Generator](https://canopy.procedural-worlds.com/library/tools/gaia-pro-2021/gaia-tutorials/introduction/)
+- [KWS2 Dynamic Water System (ALL)](https://kripto289.gitbook.io/kripto289-docs)
+- [Meadow Environment - Dynamic Nature](https://www.dropbox.com/s/qas7q4bl1eldpn6/Dynamic%20Nature%20Manual.pdf?dl=0)
+- [Mesh Terrain Editor Free](https://zwcloud.github.io/MeshTerrainEditor-issues/)
+- [Mesh to Terrain](https://infinity-code.com/documentation/mesh-to-terrain.html)
+- [MicroSplat - Digger Integration](https://docs.google.com/document/d/1r9a4VL9_Ge6Hr8KlQ7yrmvVZG6GSiDeKPEX1hYZs1m0/edit)
+- [Mountain Environment - Dynamic Nature](https://www.dropbox.com/s/qas7q4bl1eldpn6/Dynamic%20Nature%20Manual.pdf?dl=0)
+- [R.A.M 3 - River Auto Material](https://www.dropbox.com/scl/fi/ilke5ru85s6ky1wla9ab2/River-and-Lava-3-Manual.pdf?rlkey=4t2i0k3uops7wq55qszix13lb&dl=0)
+- [Real Ivy 2 Procedural Ivy](https://procedural-worlds.com/products/indie/real-ivy/real-ivy-tutorials/)
+- [Real-Time Weather PRO](https://assist-software.net/sites/default/files/RTW_Documentation_v1.6.0.pdf)
+- [Skybox Extended Shader](https://docs.google.com/document/d/1ughK58Aveoet6hpdfYxY5rzkOcIkjEoR0VdN2AhngSc/edit)
+- [Ultimate Foliage Renormalizer](https://milk-drinker01.github.io/FoliageRenormalizer/articles/overview.html)
+- [Volumetric Fog & Mist 2](https://kronnect.com/docs/volumetric-fog-urp/)
+- [Water Caustic (URP)](https://hacoapp.com/asset/wce/v2/ManualPDF.pdf)
+- [Weather Maker - Volumetric Clouds and Weather](https://www.digitalruby.com/unity-plugins/weather-maker/)
+
+## Animation
+
+- [A* Pathfinding Project Pro](https://arongranberg.com/astar/docs/)
+- [Animancer Pro](https://kybernetik.com.au/animancer/docs/)
+- [Animation Designer](https://www.filipmoeglich.pl/download/Animation%20Designer%20User%20Manual.pdf)
+- [Animation Importer](https://www.threepeatgames.com/anim_importer/)
+- [Behavior Designer](https://opsive.com/support/documentation/behavior-designer/)
+- [CIVIL-AI-System](https://bardtreelimited.com/docs/service-overview)
+- [DOTween Pro](https://dotween.demigiant.com/documentation.php)
+- [Final IK](http://www.root-motion.com/finalikdox/html/index.html)
+- [iTween](http://www.pixelplacement.com/itween/documentation.php)
+- [iTween Examples](http://www.pixelplacement.com/itween/documentation.php)
+- [LeanTween](http://dentedpixel.com/LeanTweenDocumentation/classes/LeanTween.html)
+- [Legs Animator](https://www.filipmoeglich.pl/download/Legs%20Animator%20-%20User%20Manual.pdf)
+- [Motion Matching for Unity (MxM)](https://motion-matching-for-unity.readthedocs.io/en/latest/)
+- [Motion-Matching Locomotion Controller](https://www.threepeatgames.com/mmc_locomotion/)
+- [Omni Animation - Core Locomotion](https://opsive.com/support/documentation/ultimate-character-controller/integrations/omni-animation-packs/)
+- [Pegasus](https://canopy.procedural-worlds.com/library/tools/pegasus/39_tutorials/)
+- [PrimeTween PRO](https://github.com/KyryloKuzyk/PrimeTween)
+- [Puppetmaster](http://root-motion.com/puppetmasterdox/html/index.html)
+- [Ragdoll Animator](https://www.filipmoeglich.pl/download/Ragdoll%20Animator%20-%20User%20Manual.pdf)
+- [Realistic Boars](https://malbersanimations.gitbook.io/animal-controller/quickstart/guide-to-use-malbers-unity-assets-with-ac)
+- [Simple Waypoint System](https://flobuk.gitlab.io/assets/docs/unity/sws/getting-started/)
+- [UMotion Pro - animation Editor](https://www.soxware.com/umotion-manual/UMotionManual.html)
+
+## Interaction
+
+- [Auto Hand - VR Interaction](https://earnest-robot.gitbook.io/auto-hand-docs/)
+- [Essential VR hands](https://docs.switchboard.studio/)
+- [FMOD](https://fmod.com/docs/unity)
+- [Hurricane VR - Physics Interaction Toolkit](https://cloudwalker2020.github.io/HurricaneVR-Docs/)
+- [Liquid Volume Pro 2](https://kronnect.com/docs/liquid-volume/)
+- [Magica Cloth 2](https://magicasoft.jp/en/magica-cloth-2-2/)
+- [Obi Cloth](https://obi.virtualmethodstudio.com/manual/7.1/)
+- [Obi Fluid](https://obi.virtualmethodstudio.com/manual/7.1/)
+- [Obi Rope](https://obi.virtualmethodstudio.com/manual/7.1/)
+- [OpenXR VR Motion Capture Animation Tool - R1Tools](https://docs.google.com/document/d/e/2PACX-1vQgq-jeMNXkLHZokAw1qOza8tetwmRDiebnfHgDgWF_wv1Gv6i1VBgMnNXYdR_0WSYCOB7Bjq6P7wnq/pub)
+- [PDollar Point-Cloud Gesture Recognizer](https://github.com/DaVikingCode/PDollar-Unity)
+- [Voxel Play 4](https://kronnect.com/docs/voxel-play-4/)
+- [VR builder](https://mindport-gmbh.github.io/VR-Builder-Documentation/index.html)
+- [VR Physics Player Controller (Hexabody VR)](https://cloudwalker2020.github.io/HurricaneVR-Docs/manual/hexabody/hexabody.html)
+
+## Finishing
+
+- [Amplify Color](https://wiki.amplify.pt/index.php?title=Unity_Products:Amplify_Color/Manual)
+- [Amplify LUT Pack](https://wiki.amplify.pt/index.php?title=Unity_Products:Amplify_LUT_Pack/Manual)
+- [Amplify Shader Editor](https://wiki.amplify.pt/index.php?title=Unity_Products:Amplify_Shader_Editor/Manual)
+- [Analytical Volumetric Lighting [URP]](https://docs.superhuman.com/@akidevcat/avl-documentation-v1-0)
+- [AutoLOD - Mesh Decimator](https://leochaumartin.com/wiki/index.php/AutoLOD)
+- [Bakery - GPU Lightmapper](https://geom.io/bakery/wiki/)
+- [Bakery Real-Time Preview](https://geom.io/bakery/wiki/index.php?title=RTPreview)
+- [Impostors (Amplify)](https://wiki.amplify.pt/index.php?title=Unity_Products:Amplify_Impostors/Manual)
+- [Loading Screen Studio](https://docs.michsky.com/docs/lss)
+- [Magic Light Probes](https://motiongamesstudio.gitbook.io/magic-light-probes)
+- [Mesh Baker](https://digitalopus.ca/site/mesh-baker-3-manual/)
+- [Radiant Global Illumination](https://kronnect.com/docs/radiant-gi-urp/introduction/)
+- [Sci-Fi Effects](https://docs.forge3d.com/sci-fi-effects)
+- [Volumetric Lights 2](https://kronnect.com/docs/volumetric-lights-urp/)
+- [World Streamer 2](https://www.dropbox.com/scl/fi/fb9zpakiv5ltz7xgq84di/World-Streamer-Manual-2.pdf?rlkey=tm3ewz5jh66qtkt2qola1dj39&dl=0)
+
+## User Interface
+
+- [DreamOS - Modern OS UI](https://docs.michsky.com/docs/dreamos/quick-start/)
+- [Modern UI Pack](https://docs.michsky.com/docs/modern-ui-pack/quick-start/)
+- [Nova](https://novaui.io/manual/)
+
+## Misc assets
+
+- [AI Toolbox for ChatGPT and DALL·E](https://ai-toolbox.dustyroom.com/getting-started/)
+- [Crest Ocean System HDRP](https://crest.readthedocs.io/en/stable/)
+- [Easy Build System](https://polarinteractive.gitbook.io/easy-build-system)
+- [Easy Grid Builder Pro](https://soulgamess-studio.gitbook.io/easy-grid-builder-pro-documentation)
+- [Easy Save](https://docs.moodkie.com/easy-save-3)
+- [extOSC - Open Sound Control](https://github.com/Iam1337/extOSC)
+- [Global Snow 2](https://kronnect.com/docs/global-snow-urp/)
+- [Paint 3D](https://carloswilkes.com/Documentation/PaintIn3D)
+- [Procedural Generation Grid (Beta)](https://www.filipmoeglich.pl/download/Procedural%20Generation%20Grid%20-%20User%20Manual.pdf)
+- [RayFire for Unity](http://rayfirestudios.com/category/online-help-unity/)
+- [Realtime CSG](https://realtimecsg.com/manual.html)
+- [SpaceNavigator Driver](https://github.com/PatHightree/SpaceNavigator)
+- [TileWorldCreator](https://giantgrey.gitbook.io/tileworldcreator-v4-documentation)
+- [Ultimate Editor Enhancer](https://infinity-code.com/documentation/ultimate-editor-enhancer.html)
+- [YamlDotNet](https://github.com/aaubry/YamlDotNet/wiki)
