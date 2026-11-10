@@ -33,12 +33,6 @@ It works by enabling LOD Cross Fade in the URP Asset and turn on GPU Resident Dr
 
 ## Manual LOD
 
-# VRgarden: Mantis LOD Editor
-
-Mantis LOD Editor (Professional Edition) reduces the number of triangles in your 3D models. Lighter models make your scene run faster, which matters a lot in VR, where the headset has to draw everything twice (once for each eye).
-
-The tool does this in two ways:
-
 - **Progressive mesh**: one model that automatically shows fewer triangles when it is far from the camera. This is the method we recommend.
 - **Simplified copy**: a lighter version of a model, made inside Unity, in a separate app or from the command line. This is useful for very heavy models, for example a scanned object or an archviz model with millions of triangles.
 
@@ -46,22 +40,9 @@ Mantis works with static models (furniture, rocks, buildings) and with skinned m
 
 [Asset Store page](https://assetstore.unity.com/packages/tools/modeling/mantis-lod-editor-professional-edition-37086) · [Official guide](https://www.mesh-online.net/guide.html) · [FAQ](https://www.mesh-online.net/faq.html) · [Video tutorial](https://youtu.be/j7DWZE-Hqag)
 
-## What is LOD?
-
-LOD means **Level of Detail**. An object close to you needs all its details. The same object 50 metres away only covers a few pixels on the screen, so most of its triangles are wasted. With LOD, Unity shows a lighter version of the model when it is far away.
-
-Normally you would have to make several versions of each model by hand (LOD0, LOD1, LOD2...). Mantis does it for you.
-
-## Installation
-
-1. Import the package from the Package Manager (**Window > Package Manager > My Assets**).
-2. Check that the **MantisLODEditor** folder is in your **Assets** folder.
-3. If you want the standalone app or the command-line tool, unzip `MantisLODEditor/Utility/Standalone.zip` and `MantisLODEditor/Utility/CommandLine.zip`.
-
 ## Before you start: enable Read/Write
 
 A progressive mesh needs to read the model's data while the game runs.
-
 1. In the **Project** window, select the model file (FBX).
 2. In the **Inspector**, open the **Model** tab.
 3. Tick **Read/Write** (it may be called **Read/Write Enabled**) and click **Apply**.
@@ -102,36 +83,6 @@ Use this when you have a whole folder of models, for example all the props from 
 3. Go to **Window > Mantis LOD Editor > Assets > Create > Mantis LOD Editor Batch**.
 4. Click **Batch Generate**. The progressive meshes are saved in the same folder.
 5. For each object in your scene, add a **Progressive Mesh Runtime** component and drag its progressive mesh asset onto it, as in Method 1, Step 2.
-
-## Method 3: Simplify a very heavy model outside Unity
-
-Some models are too heavy to open comfortably in Unity (scans, archviz models, CAD exports). Simplify them first, then import the lighter version.
-
-### With the standalone app
-
-1. Open the folder where you unzipped **Standalone.zip**.
-2. On Windows, open the **Win32** folder and double-click **MantisLODEditor.exe**. On Mac, open the **Mac** folder and double-click **MantisLODEditor.app**. If your Mac blocks it, right-click the app, choose **Open**, then click **Open** again.
-3. Open your model (FBX is recommended; DAE, OBJ, DXF and 3DS also work).
-4. Drag the quality slider or type a number until the model looks right with fewer triangles.
-5. To give different parts different quality, select those parts first, then change the quality. If nothing is selected, the change applies to the whole model.
-6. Save the result as FBX and import it into Unity.
-
-### With the command line
-
-The command-line tool `mle` can simplify one file or a whole folder. Some examples (on Windows, use `mle.exe` instead of `./mle`):
-
-```
-./mle -t 3000 -i chair.fbx -o chair_3000.fbx      # at most 3,000 triangles
-./mle -t 25% -i chair.fbx -o chair_25.fbx         # keep 25% of the triangles
-./mle -b y -d y -s y -t 8000 -i scan.fbx -o scan_light.fbx
-```
-
-- `-b y` protects open edges (borders of the mesh)
-- `-d y` protects small details
-- `-s y` keeps the model symmetrical
-- `-t` sets the maximum number of triangles, or a percentage
-
-Run `./mle` with no options to see all the settings.
 
 ## Tips for architecture models
 
