@@ -6,27 +6,57 @@ In Unity 6, the process is fairly automatic, as it is now integrated into the im
 
 Unity’s new Mesh LOD system automatically creates and manages levels of detail for meshes on import, reducing polygon count and improving performance. Unlike traditional LOD tools, it doesn’t duplicate meshes; all LODs are stored in the original mesh’s index buffer. Best results on organic or high-density meshes like rocks, creatures, and sculptures.
 
-**Generating LODs**
+## Step 1: Generate the Mesh LODs
 
-Runs at model import time, collapsing edges while preserving shape and avoiding visual artifacts. In the model’s Mesh LODs section, tick Generate Mesh LODs, tweak settings, and click Apply. Import time will increase slightly. Use the LOD slider in the Mesh Inspector to preview results. 
+1. In the **Project** window, select your model file (FBX).
+2. In the **Inspector**, open the **Model** tab.
+3. Halfway down, find the **Mesh LOD** section and tick **Generate Mesh LODs**.
+4. Click **Apply**.
+
+To check the result, drag the model into the scene, select it and look at the **Mesh Filter** component in the Inspector. The preview at the top shows each level with its triangle count. For example, a car of about 13,000 triangles gives roughly 13,000, then 4,000, then 2,000...
+
+To remove the LODs, untick **Generate Mesh LODs** and click **Apply** again.
 
 <p align="left"><img src="images/mesLOD1.jpg" width=70%></p>
 
-**Project-wide control**
+### How it works
 
-In the Project Settings, go to Quality > Level of Detail > Mesh LOD Threshold
-higher values make Unity switch to lower-detail LODs sooner.
+- Unity removes edges while trying to keep the shape of the model.
+- Each level has roughly **half** the triangles of the one before.
+- The model needs **at least 256 triangles**. Unity stops simplifying when a level gets down to about **64 triangles**.
+- It works best on **organic or very detailed models**: rocks, trees, sculptures, creatures, scanned objects. Simple architectural shapes (a box, a wall) gain little.
 
-**Per-object control**
+You can see it working: switch the Scene view to **Wireframe** and move the camera away from the object. The triangles disappear as you get further away.
 
-In the Mesh Renderer’s Mesh LOD section, adjust LOD Override or LOD Selection Bias.
+## Step 2: Choose when the levels change (whole project)
+
+1. Go to **Edit > Project Settings > Quality**.
+2. Find the **Level of Detail** section.
+3. Change the **Mesh LOD Threshold**.
+
+A higher value makes the lighter levels appear sooner (closer to the camera). This is faster, but the models can start to look damaged. A lower value keeps the detailed version for longer. Find the value that looks right in your headset.
+
+## Step 3: Adjust one object only
+
+Sometimes one object needs different settings from the rest of the project, for example an important sculpture that should keep its details.
+
+1. Select the object in the **Hierarchy**.
+2. In the **Mesh Renderer** component, find the **Mesh LOD** settings.
+3. Change the **Selection Bias**:
+   - to keep the detailed version for longer on this object, or
+   - to switch to the lighter versions sooner.
+4. You can also **override** the level and force the object to always use one specific LOD.
 
 <p align="left"><img src="images/mesLOD3.jpg" width=70%></p>
 
-**Cross-Fading**
+## Step 4: Make the transitions smoother (cross-fade)
 
-Smooths LOD swaps by blending the current and next LOD with dithering or transparency.
-It works by enabling LOD Cross Fade in the URP Asset and turn on GPU Resident Drawer.
+By default, you may see the model "pop" when it changes level. To fade smoothly from one level to the next, turn on the **GPU Resident Drawer**:
+
+1. Go to **Edit > Project Settings > Graphics** and click your render pipeline asset (the URP asset).
+2. In the asset, set **GPU Resident Drawer** to **Instanced Drawing**.
+3. Unity will ask you to set **BatchRendererGroup Variants** to **Keep All**. Go back to **Project Settings > Graphics** and change it.
+4. In the URP asset, make sure **LOD Cross Fade** is ticked.
 
 <p align="left"><img src="images/mesLOD4.jpg" width=70%></p>
 <p align="left"><img src="images/mesLOD5.jpg" width=70%></p>
