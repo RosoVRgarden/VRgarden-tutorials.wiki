@@ -42,7 +42,7 @@ For Windows, see below for the complete install.
 
 3. Connect it to Claude. In Unity, open Window → MCP for Unity. Make sure the server shows as running (start session), then click Configure All Detected Clients. For transport, choose Stdio and install skills. If Claude Desktop is listed, configure that one. This writes the server entry into Claude Desktop’s config.
 
-![alt](images/mcpunity.jpg)
+<p align="left"><img src="images/mcpunity.jpg"/ width="450"></p>
 
 4. Restart the Claude desktop app completely (quit and reopen it). It only loads new MCP servers at launch.
 Keep Unity open with your project loaded whenever you want the AI to work in it. The server talks to the live Editor.
@@ -83,7 +83,7 @@ _Example: “Provide the full C# script for @CameraControl.cs with the new logic
 ### * Important: always reference assets
 Avoid generalized language. Use file pinning (like the @ symbol) to ensure Coplay is working on the correct scripts, prefabs, or scenes. Example: “Please update the PlayerAttack() function inside @MeleeCombatSystem.cs to…” rather than: “Fix the player’s attack script…”. If AI generates an incorrect or incomplete response, resist the urge to debug it conversationally within the same thread, create a new thread.
 
-### * [Best Practices](https://docs.coplay.dev/essentials/best-practices)
+More [Best Practices](https://docs.coplay.dev/essentials/best-practices)
 
 ## Average cost per prompt
 
