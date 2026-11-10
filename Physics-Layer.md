@@ -21,7 +21,4 @@ In many situations, you will want to interact with an object that has physical p
 5. In the Cube column, untick the IgnoreCube so any object on the IgnoreCube layer will be ignoring objects on the Cube layer
 
 <p align="left"><img src="images/physiclayer5.jpg" width=50%></p>
-
-For more information, watch this tutorial on Physics Layers. 
-
-[Spline Package] (https://www.youtube.com/watch?v=GWL8XIQn7Ws)
+ 
