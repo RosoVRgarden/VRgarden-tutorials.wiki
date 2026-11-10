@@ -92,13 +92,82 @@ Use this when you have a whole folder of models, for example all the props from 
 - **Check before you delete**: keep the original model until you are happy with the result. You can always generate the progressive mesh again.
 - **Big objects only**: there is little benefit in simplifying small, simple objects (a box, a plank). Focus on heavy models: trees, sculptures, scanned objects, detailed furniture and characters.
 
-## Quick summary
+## AutoLOD - Mesh Decimator
 
-| I want to... | Use |
-|---|---|
-| Make one object lighter when it is far away | Method 1: progressive mesh |
-| Convert a whole folder of models | Method 2: batch |
-| Simplify a huge scan or CAD model | Method 3: standalone app or command line |
+AutoLOD creates lighter versions of your 3D models and sets them up as a Unity **LOD Group** in one click. Lighter models make your scene run faster, which matters a lot in VR, where the headset has to draw everything twice (once for each eye).
 
+It works with normal models (furniture, rocks, buildings), with animated characters (Skinned Mesh Renderer and blend shapes), with models that use several materials, and with prefabs, without unpacking them. It works with Unity 6.3.
 
-## Impostors
+[Asset Store page](https://assetstore.unity.com/packages/tools/utilities/autolod-mesh-decimator-185662) · [Official documentation](https://leochaumartin.com/wiki/index.php/AutoLOD)
+
+## Method 1: The AutoLOD window (one or several objects)
+
+This is the method to use most of the time.
+
+### Step 1: Open the window and add your objects
+
+1. Go to **Window > AutoLOD > MeshDecimator**.
+2. Drag the object(s) from your **Hierarchy** into the **Targets** area. You can drag several objects at once.
+
+An object is only accepted if it has a **Mesh Renderer** or a **Skinned Mesh Renderer** (the component that draws the model). If an object is refused, select its child that holds the mesh instead.
+
+### Step 2: Choose the settings
+
+- **Common Settings** apply to every object in the list. Start here.
+- To give one object different settings, fold out that object in the Targets list. Its settings panel looks the same as Common Settings.
+
+The main settings are:
+
+- **LOD levels**: how many versions to make (up to 8). Two or three is usually enough. Setting it to 1 only hides the object when it is far away.
+- **Reduction rate**: how many triangles each version removes. If you tick **Auto** next to the slider, AutoLOD picks a sensible rate from the distance at which each LOD appears.
+- **LOD transition heights**: when each version appears, measured as the size of the object on screen.
+- **Backend**: choose **Fast** to test quickly, or **High Quality** for the final version. High Quality keeps textures better aligned and keeps the edges of the mesh in place (important for terrain pieces and modular walls that must fit together).
+- **Save path**: the folder where the lighter meshes are saved. AutoLOD creates the folder if it does not exist.
+
+### Step 3: Generate
+
+1. Click **Generate LOD**.
+2. AutoLOD adds a **LOD Group** to each object with all the versions.
+3. Select the object and look at the **LOD Group** in the Inspector. Drag the camera icon along the LOD bar to preview each version.
+
+If you don't like the result, use **Edit > Undo**, change the settings and generate again.
+
+## Method 2: One LOD Group for a cluster of objects
+
+Use this for a group of props that belong together, for example a pile of crates, a table with chairs, or a shelf with objects. The whole cluster switches at the same time.
+
+1. Select the parent object that contains all the pieces.
+2. Click **Add Component** and add a **LOD Group**.
+3. Drag all the pieces (their renderers) into **LOD 0**.
+4. Open the LOD Group's menu (the three dots on the component) and choose the AutoLOD option to generate the missing LOD levels.
+
+The reduction for each level follows the transition height you set on that level. To redo one level only, delete its renderers and generate again: levels that already have renderers are not changed.
+
+These meshes are saved in the default AutoLOD folder. You can change it in **Edit > Preferences > AutoLOD Settings**.
+
+## Tips
+
+- **Save before you start**: generating LODs for a very heavy model can freeze Unity for a while. A progress bar shows how far it has got.
+- **Prefabs**: you can apply the changes to the prefab, as long as the meshes were saved in your Assets folder.
+- **Focus on heavy models**: trees, sculptures, scanned objects, detailed furniture and characters. Simple objects such as a box or a plank do not need LODs.
+- **Scripts**: if an object has custom scripts that use its mesh or renderer, check that they still work after AutoLOD.
+- **Check in the headset**: look at the switch between levels in VR. If you can see the model "pop", move the transition further away or use a lower reduction rate.
+
+## Comparaison
+
+| | Mantis LOD Editor Pro | AutoLOD – Mesh Decimator |
+|---|---|---|
+| **Main method** | Progressive mesh: one asset that changes detail smoothly at runtime | Standard Unity LOD Group, with up to 8 lighter copies |
+| **How you use it** | Add the Mantis component, Save Progressive Mesh, then swap it for the runtime component (several steps) | Drag objects from the Hierarchy into the window, click **Generate LOD** (one click) |
+| **Groups of props** | One object at a time, or a whole folder in batch (Resources folder) | One LOD Group for a whole cluster (e.g. a table with chairs) |
+| **Prefabs** | Works on scene objects | Works directly on prefabs, without unpacking |
+| **Very heavy models** | Standalone app and command line, outside Unity (scans, CAD) | Inside Unity only; Unity can freeze on huge meshes |
+| **Quality control** | Protect hard edges, beautiful triangles, painted detail map | Fast or High Quality backend, reduction rate per LOD level |
+| **Memory** | Progressive mesh needs Read/Write enabled (uses more memory) | Normal Unity LODs, nothing extra |
+| **Characters** | Skinned meshes and blend shapes | Skinned meshes and blend shapes |
+| **Unity versions** | 2019.4 and newer (works with Unity 6) | 2020.3 up to Unity 6.3 |
+| **Learning curve** | Medium | Low |
+| **User rating** | 5/5 (58 ratings) | 5/5 (51 ratings) |
+| **Users praise** | Best quality on complex meshes, keeps blend shapes, standalone and command-line tools | One-click simplicity, works on prefabs, very responsive developer |
+| **Users warn** | Learning curve, confusing docs, keep a backup of the original model | Preview can be confusing; drag objects from the Hierarchy, not the Project window |
+| **Best for** | Very heavy models, sharp architectural edges, areas that must keep detail | Everyday LODs for students, asset-pack props, quick results |
