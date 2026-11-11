@@ -1,6 +1,6 @@
 ## AI assistants for Unity
 
-| | **Unity AI** (Unity) | **Coplay** (Paid) | **Coplay (Free)** &nbsp;&nbsp;&nbsp;|
+| | **Unity AI** (Unity) | **Coplay** (Paid) | **Coplay (Free)** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
 |---|---|---|---|
 | Made by | Unity | Coplay | Coplay |
 | Location | Inside the Unity Editor | Inside the Unity Editor | Outside Unity: Claude, or another |
