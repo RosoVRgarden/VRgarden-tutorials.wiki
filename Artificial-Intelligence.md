@@ -59,7 +59,7 @@ MCP for Unity by Coplay which works well with version Unity 6.3. uv is a free to
 
 1. install UV via the Terminal with <br>`brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`.
 
-2. [Install Git](https://git-scm.com/install/mac) and check this [video](https://www.youtube.com/watch?v=VWbX2B3Q-1g) for more information. 
+2.[Install Git](https://git-scm.com/install/mac) and check this [video](https://www.youtube.com/watch?v=VWbX2B3Q-1g) for more information. 
 
 ## Prompt Guide
 Master the art of [contextual prompting](https://docs.coplay.dev/getting-started#the-optimal-prompt-formula) to receive precise, actionable results. Effective communication is key to efficiency. By organising your requests using a clear framework, you eliminate guesswork and ensure the output—be it code, refactoring, or scene analysis—is always ready to use in your Unity project.
