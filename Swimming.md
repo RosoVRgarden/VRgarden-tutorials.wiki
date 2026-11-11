@@ -5,11 +5,11 @@ VRgarden can make the player **swim** (breaststroke with the controllers) in any
 ## How it works
 
 - Swimming starts when the player's body is **inside a trigger collider tagged `water`**.
-- In the water, **gravity and jumping switch off**. The player swims by holding **both grips** and pulling the controllers back (like breaststroke). Releasing the grips brings the hands forward without moving back.
+- In the water, **gravity and jumping are switched off**. The player swims by holding **both grips** and pulling the controllers back (like breaststroke). Releasing the grips brings the hands forward without moving back.
 - The player's chest stays just **below the water surface**, so the head floats above it.
-- When the body leaves the volume, gravity and jumping come back.
+- The user quits the water by pressing the 'A' button (jump) so gravity and jumping come back.
 
-The swimming script is already in the scene: **XR Origin › Locomotion › Swim** (*Swim Locomotion Provider*).
+The swimming script is in the scene: **XR Origin › Locomotion › Swim** as a Locomotion Provider. 
 
 ## Step 1 – Place the water surface
 
