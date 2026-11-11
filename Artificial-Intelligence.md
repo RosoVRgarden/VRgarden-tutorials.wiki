@@ -38,13 +38,13 @@ MCP for Unity by Coplay which works well with version Unity 6.3. uv is a free to
 - Open PowerShell (Start menu → type “PowerShell”) and run:<br>
 `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
 
-- Close PowerShell and open a new window so it picks up the new uv command. Check it worked:<br>
+- Close PowerShell and **open a new window** so it picks up the new uv command. Check it worked:<br>
 `powershell uv --version`
 
 - Install Python 3.10 or newer:<br>
 `powershell uv python install 3.12`
 
-2. (Install Git)[https://git-scm.com/install/windows], and check this (video)[https://www.youtube.com/watch?v=VWbX2B3Q-1g] for more information. 
+2. [Install Git](https://git-scm.com/install/windows), and check this [video](https://www.youtube.com/watch?v=VWbX2B3Q-1g) for more information. 
 
 3.Add the package to your project. In Unity, open Window → Package Manager → + → Add package from git URL… and paste:
 `https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main`
@@ -59,7 +59,7 @@ MCP for Unity by Coplay which works well with version Unity 6.3. uv is a free to
 
 1. install UV via the Terminal with <br>`brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`.
 
-2. (Install Git)[https://git-scm.com/install/mac] and check this (video)[https://www.youtube.com/watch?v=VWbX2B3Q-1g] for more information. 
+2. [Install Git](https://git-scm.com/install/mac) and check this [video](https://www.youtube.com/watch?v=VWbX2B3Q-1g) for more information. 
 
 ## Prompt Guide
 Master the art of [contextual prompting](https://docs.coplay.dev/getting-started#the-optimal-prompt-formula) to receive precise, actionable results. Effective communication is key to efficiency. By organising your requests using a clear framework, you eliminate guesswork and ensure the output—be it code, refactoring, or scene analysis—is always ready to use in your Unity project.
