@@ -46,7 +46,7 @@ MCP for Unity by Coplay which works well with version Unity 6.3. uv is a free to
 
 2. [Install Git](https://git-scm.com/install/windows), and check this [video](https://www.youtube.com/watch?v=VWbX2B3Q-1g) for more information. 
 
-3.Add the package to your project. In Unity, open Window → Package Manager → + → Add package from git URL… and paste:
+3. Add the package to your project. In Unity, open Window → Package Manager → + → Add package from git URL… and paste:
 `https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main`
 
 4. Connect it to Claude. In Unity, open Window → MCP for Unity. Make sure the server shows as running (start session), then click **Configure All Detected Clients**. For transport, choose **Stdio** and **install skills**. If Claude Desktop is listed, configure that one. This writes the server entry into Claude Desktop’s config.
@@ -57,9 +57,9 @@ MCP for Unity by Coplay which works well with version Unity 6.3. uv is a free to
 
 ## Install on Mac
 
-1. install UV via the Terminal with <br>`brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`.
+1. Install UV via the Terminal with <br>`brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`.
 
-2.[Install Git](https://git-scm.com/install/mac) and check this [video](https://www.youtube.com/watch?v=VWbX2B3Q-1g) for more information. 
+2. [Install Git](https://git-scm.com/install/mac) and check this [video](https://www.youtube.com/watch?v=VWbX2B3Q-1g) for more information. 
 
 ## Prompt Guide
 Master the art of [contextual prompting](https://docs.coplay.dev/getting-started#the-optimal-prompt-formula) to receive precise, actionable results. Effective communication is key to efficiency. By organising your requests using a clear framework, you eliminate guesswork and ensure the output—be it code, refactoring, or scene analysis—is always ready to use in your Unity project.
