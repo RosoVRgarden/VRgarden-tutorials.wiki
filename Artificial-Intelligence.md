@@ -1,8 +1,8 @@
 ## AI assistants for Unity
 
-| | **Unity AI** (Unity's own) | **Coplay** (paid plugin) | **Coplay using MCP** &nbsp;&nbsp;&nbsp;|
+| | **Unity AI** (Unity) | **Coplay** (Paid) | **Coplay (Free)** &nbsp;&nbsp;&nbsp;|
 |---|---|---|---|
-| Made by | Unity | Coplay (a startup) | Coplay, open source |
+| Made by | Unity | Coplay | Coplay |
 | Location | Inside the Unity Editor | Inside the Unity Editor | Outside Unity: Claude, or another |
 | AI models | Third-party models (Gemini) | Coplay's model | Whichever AI you connect |
 | Cost | $10/month for 1,000 credits | Coplay subscription | AI app subscription |
@@ -34,33 +34,32 @@ The MCP requires the installation of an extension inside Unity and in your AI. M
 
 MCP for Unity by Coplay which works well with version Unity 6.3. uv is a free tool made by the company Astral that installs and manages Python and Python packages. It’s written in Rust, which makes it much faster than Python’s usual tools. It does several jobs in one program: You don’t install Python separately: you install uv, and uv downloads and manages Python for you. 
 
-1. You need [uv](https://docs.astral.sh/uv/), which handles the Python 3.10+ server. On a Mac you can install it in Terminal with <br>`brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`
-For Windows, see below for the complete install.
+1. You need [uv](https://docs.astral.sh/uv/), which handles the Python 3.10+ server. 
+- Open PowerShell (Start menu → type “PowerShell”) and run:<br>
+`powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
 
-2.Add the package to your project. In Unity, open Window → Package Manager → + → Add package from git URL… and paste:
+- Close PowerShell and open a new window so it picks up the new uv command. Check it worked:<br>
+`powershell uv --version`
+
+- Install Python 3.10 or newer:<br>
+`powershell uv python install 3.12`
+
+2. (Install Git)[https://git-scm.com/install/windows], and check this (video)[https://www.youtube.com/watch?v=VWbX2B3Q-1g] for more information. 
+
+3.Add the package to your project. In Unity, open Window → Package Manager → + → Add package from git URL… and paste:
 `https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main`
 
-3. Connect it to Claude. In Unity, open Window → MCP for Unity. Make sure the server shows as running (start session), then click Configure All Detected Clients. For transport, choose Stdio and install skills. If Claude Desktop is listed, configure that one. This writes the server entry into Claude Desktop’s config.
+4. Connect it to Claude. In Unity, open Window → MCP for Unity. Make sure the server shows as running (start session), then click **Configure All Detected Clients**. For transport, choose **Stdio** and **install skills**. If Claude Desktop is listed, configure that one. This writes the server entry into Claude Desktop’s config.
 
 <p align="left"><img src="images/mcpunity.jpg"/ width="450"></p>
 
-4. Restart the Claude desktop app completely (quit and reopen it). It only loads new MCP servers at launch.
-Keep Unity open with your project loaded whenever you want the AI to work in it. The server talks to the live Editor.
+5. Restart the Claude desktop app completely (quit and reopen it). It only loads new MCP servers at launch. Keep Unity open with your project loaded whenever you want the AI to work in it. If the MCP window still says uv isn’t found, it usually means Unity was opened before uv was installed. Restarting Windows sorts out the PATH.
 
-## Install 'UV' on Windows
-1. Open PowerShell (Start menu → type “PowerShell”) and run:
-<br>powershell `-ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
+## Install on Mac
 
-2. Close PowerShell and open a new window so it picks up the new uv command. Check it worked:
-<br>poweshell `uv --version`
+1. install UV via the Terminal with <br>`brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`.
 
-3. Install Python 3.10 or newer:
-<br>powershell `uv python install 3.12`
-
-For MCP for Unity: step 3 is optional. The server runs through uv, which fetches a suitable Python version automatically the first time. After installing uv: restart Unity, open Window → MCP for Unity and click Configure for Claude Desktop (if you use Claude).
-Fully quit and reopen the Claude desktop app. If the MCP window still says uv isn’t found, it usually means Unity was opened before uv was installed. Restarting Windows sorts out the PATH.
-
-
+2. (Install Git)[https://git-scm.com/install/mac] and check this (video)[https://www.youtube.com/watch?v=VWbX2B3Q-1g] for more information. 
 
 ## Prompt Guide
 Master the art of [contextual prompting](https://docs.coplay.dev/getting-started#the-optimal-prompt-formula) to receive precise, actionable results. Effective communication is key to efficiency. By organising your requests using a clear framework, you eliminate guesswork and ensure the output—be it code, refactoring, or scene analysis—is always ready to use in your Unity project.
