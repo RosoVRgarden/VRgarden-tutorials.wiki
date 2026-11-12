@@ -6,8 +6,8 @@ VRgarden has a **rowing locomotion**: the player sits in a boat and moves by **r
 
 1. **Get in:** the player walks into the boat. They sit down low, facing the front (bow). Walking, turning, jumping, gravity and swimming switch off.
 2. **Take the oars:** the player holds **both grips**. The boat pushes away from the shore by itself, so the oars don't touch it.
-3. **Row:** keep the grips held and **pull the controllers towards you**, then bring them forward and pull again. Pull harder with **one hand to turn** (left hand → turns right, like real oars). Pushing instead of pulling rows backwards.
-4. **Get out:** press **A** (Quest) or the **trackpad** (Vive). The boat goes back to the nearest shore by itself, then the player steps out onto it.
+3. **Row:** **pull the controllers towards you** (power stroke), then bring them forward again (recovery). The boat waits for the **full movement** before it decides: only the power stroke moves it, so it never goes forward and then back. The power stroke is the half done with the **grip held**; if you hold the grips all the time, it is the **faster** half. The very first stroke moves the boat once you bring your hands back. A longer stroke with **one hand turns** the boat (left hand → turns right, like real oars). To row **backwards**, push fast and bring the hands back slowly (or hold the grips only while pushing).
+4. **Get out:** press **A or X** (Quest) or a **trackpad** (Vive), with either hand. The boat goes back to the nearest shore by itself, then the player steps out onto it.
 
 ## The three tags
 
@@ -73,9 +73,9 @@ The rowing script is already in VRgarden: **XR Origin › Locomotion › Row** (
 | **Seat / Boarding Zone / Left Oar / Right Oar** | The parts made above | – |
 | **Water Tag** | Tag of the water the boat floats on | `water` |
 | **Hull Half Size** | Half width (X) and half length (Y), in metres | 0.6 × 1.25 |
-| **Stroke Power** | How much pulling becomes speed | 0.7 |
-| **Turn Power** | How strongly one hand turns the boat | 40 |
-| **Min Hand Speed** | Slower movements are ignored (m/s) | 0.3 |
+| **Stroke Power** | Speed gained per metre of power stroke (m/s) | 1.5 |
+| **Turn Power** | How strongly a longer stroke with one hand turns the boat | 40 |
+| **Min Stroke Length** | Shorter hand movements and small wobbles are ignored (m) | 0.1 |
 | **Max Speed / Max Turn Speed** | Top speed (m/s) / turning (°/s) | 2.5 / 60 |
 | **Drag / Turn Drag** | Higher = the boat glides less | 0.6 / 2 |
 
@@ -84,7 +84,7 @@ The rowing script is already in VRgarden: **XR Origin › Locomotion › Row** (
 | Setting | What it does | Default |
 |---|---|---|
 | **Boat Tag / Surface Tag** | Tags of boats and shores | `boat` / `surface` |
-| **Exit Input** | Button to get out | A (Quest), trackpad (Vive) |
+| **Exit Input** | Button to get out | A or X (Quest), either trackpad (Vive) |
 | **Seated Eye Height** | Eye height above the seat | 0.85 m |
 | **Oar Clearance** | Open water kept from the shore after taking the oars | 1.5 m |
 | **Auto Speed** | Speed when pushing off and going back | 0.8 m/s |
@@ -100,7 +100,9 @@ The rowing script is already in VRgarden: **XR Origin › Locomotion › Row** (
 | I sit facing backwards | The Seat's blue arrow points to the stern | Rotate the Seat 180° |
 | The boat doesn't move | The hull overlaps the shore, or Hull Half Size is too big | Move the boat a little onto the water; check the cyan rectangle |
 | Rowing is too slow / too fast | Strength of the strokes | Change **Stroke Power** (and **Drag**) |
-| Pressing A does nothing | No shore tagged `surface` nearby, or the shore has no collider | Tag the shore and give it a (non-trigger) collider |
+| Short strokes don't move the boat | Movements under **Min Stroke Length** are ignored | Make longer strokes, or lower Min Stroke Length (e.g. 0.06) |
+| The boat goes backwards when I row | The return movement is faster than the pull | Pull faster than you bring the hands back, or release the grips on the way back |
+| Pressing A or X does nothing | No shore tagged `surface` nearby, or the shore has no collider | Tag the shore and give it a (non-trigger) collider |
 | I step out into the water | The shore's collider doesn't match its shape | Use a **Box Collider** on the shore |
 | The oars point the wrong way | The oar pivot's Z arrow doesn't point at the handle | Rotate the oar model inside its pivot |
 | The boat is very dark | It's not static, so it needs light probes | Add a Light Probe Group (**Tools › VRgarden › Lighting Check**) |
