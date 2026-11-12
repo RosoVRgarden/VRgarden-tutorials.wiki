@@ -13,7 +13,7 @@ VRgarden has a **rowing locomotion**: the player sits in a boat and moves by **r
 
 | Tag | Put it on | Why |
 |---|---|---|
-| **`water`** | The invisible water volume (Box Collider, *Is Trigger*) | Where the boat can float. See the [Swimming setup](Swimming-Setup) page. |
+| **`water`** | The invisible water volume (Box Collider, *Is Trigger*) | Where the boat can float. See the [Swimming](Swimming-Setup) page. |
 | **`boat`** | The boat's root object | So the player can get in |
 | **`surface`** | The ground where the player gets out (floor, jetty, shore) – with a collider | Where the boat docks and the player steps out |
 
