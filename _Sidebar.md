@@ -39,6 +39,7 @@
 
 **VR Tutorials**
 * [[Controllers]]
+* [[Doors]]
 * [[PolyDoor]]
 * [[VR Climbable]]
 * [[Swimming]]
