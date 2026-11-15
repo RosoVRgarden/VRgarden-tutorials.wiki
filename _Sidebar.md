@@ -67,3 +67,4 @@
 * [[Assets User Manuals]]
 * [[Install Meta Quest]]
 * [[ArtnGame Beta]]
+* [[AI tools]]
