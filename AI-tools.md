@@ -1,0 +1,1 @@
+[tripo bridge for unity](https://www.tripo3d.ai/blog/tripo-dcc-bridge-for-unity)
