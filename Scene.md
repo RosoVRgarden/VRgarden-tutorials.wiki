@@ -40,7 +40,7 @@ Create a **container** by clicking new. In Unity, a container is a data referenc
 
 <p align="left"><img src="images/prefab5.jpg" width=50%></p>
 
-| Feature | YAPP (Yet Another Prefab Painter) | Grabbit (v1 & Grabbit 2) |
+| Feature | YAPP (Yet Another Prefab Painter) | Grabbit 2 |
 |---|---|---|
 | **Core Workflow** | Brush & Spline Painting for rapid mass instantiation | Physics Transform Manipulation for realistic prop placement |
 | **Best Use Case** | Forests, grass, rock clusters, fences, and terrain detailing | Interior clutter, stacked crates, debris piles, and shelf dressing |
