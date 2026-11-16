@@ -40,7 +40,7 @@ Create a **container** by clicking new. In Unity, a container is a data referenc
 
 <p align="left"><img src="images/prefab5.jpg" width=50%></p>
 
-[Grabbit 2](https://www.youtube.com/watch?v=kFyTxSJU9nE&t=35s) is another similar tool that relies more on physics for more realistic effects, here is a comparison between the two. 
+[Grabbit 2](https://www.youtube.com/watch?v=kFyTxSJU9nE&t=35s) is another similar tool that relies more on physics for more realistic effects, here is a comparison between the two. Here is a [quick start](https://jungleteam.org/docs/grabbit/quickstart/).
 
 | Feature | YAPP (Yet Another Prefab Painter) | Grabbit 2 |
 |---|---|---|
