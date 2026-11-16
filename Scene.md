@@ -30,6 +30,8 @@ At the end of your building session, I recommend deleting the Prefab World Build
 
 <p align="left"><img src="images/prefab3.jpg"></p>
 
+# Asset placement
+
 YAPP is another good tool but it has a different use. It allows you to organise a space that requires a certain level of randomness (a pile of rubbish, for example, see [tutorial](https://www.youtube.com/watch?v=zcMkZx0v8eg)). To use YAPP, select it from the GameObject menu.
 
 <p align="left"><img src="images/prefab4.jpg" width=50%></p>
@@ -37,6 +39,15 @@ YAPP is another good tool but it has a different use. It allows you to organise 
 Create a **container** by clicking new. In Unity, a container is a data reference that holds data rather than objects. Then you can drop some prefabs from your assets then use the brush / spline to organise those objects in an interesting way. If you are building an hydroponic farm, for example, it will help you organise the plants vertically or horizontally. 
 
 <p align="left"><img src="images/prefab5.jpg" width=50%></p>
+
+| Feature | YAPP (Yet Another Prefab Painter) | Grabbit (v1 & Grabbit 2) |
+|---|---|---|
+| **Core Workflow** | Brush & Spline Painting for rapid mass instantiation | Physics Transform Manipulation for realistic prop placement |
+| **Best Use Case** | Forests, grass, rock clusters, fences, and terrain detailing | Interior clutter, stacked crates, debris piles, and shelf dressing |
+| **Physics Simulation** | Basic physics drop and anti-gravity brush tools | Live edit-mode physics loop with collision and gravity |
+| **Collider Requirements** | Relies on existing scene colliders or terrain surfaces | Generates temporary or baked convex colliders on the fly |
+
+
 
 ## Pivot Settings
 
