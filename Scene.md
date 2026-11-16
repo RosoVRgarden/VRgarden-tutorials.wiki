@@ -14,7 +14,7 @@ QuickNav
 
 ## Prefab Management
 
-**Prefab World Builder** is a good tool for collecting prefabs (objects) in one scene then place them in another scene. Once installed, you can find it in the **Tool menu**, under Plugin Master. Open the Palette and place it next to the hierarchy. 
+**Prefab World Builder** is a good tool for collecting prefabs (objects) in one scene then place them in another scene. Once installed, you can find it in the **Tool menu**, under Plugin Master. You only need the prop placement toolbar so remove all the others. it has many options such as creating shapes, using gravity or simply pin the object (the most useful one). It will place these object in its own hierarchy (in Prefab World Builder > Palette > Pin, for example) so make sure to open it the first time you pin objects. Also Open the Palette tab and place it next to the hierarchy to collect objects in Archviz for example. 
 
 <p align="left"><img src="images/prefab.jpg" width=50%></p>
 
@@ -22,9 +22,9 @@ When you work with assets from Archviz, this is particularly easy as you pick up
 
 <p align="left"><img src="images/prefab1.jpg" width=50%></p>
 
-It also allows you to make a copy of the objects that you use and eventually delete the original download so you can keep your project to a minimal size.
+If you have a prefab (blue), it's the easiest as you simply drag the prefab to palette. With meshes, materials and sounds, it's slightly more complicated. You need to select the GameObject in the Scene and look at its components in the Inspector. Click on the Mesh inside a MeshFilter or the Material inside a MeshRenderer. You can copy the mesh to the palette but not the material so once you have placed (pinned) the object, you will need to select the mesh again and the material should be visible in the project. Drag the material in the inspector. 
 
-<p align="left"><img src="images/prefab2.jpg" width=50%></p>
+<p align="left"><img src="images/prefab6.jpg" width=50%></p>
 
 At the end of your building session, I recommend deleting the Prefab World Builder from your project as it takes a big part of your scene screen.
 
