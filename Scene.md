@@ -40,6 +40,8 @@ Create a **container** by clicking new. In Unity, a container is a data referenc
 
 <p align="left"><img src="images/prefab5.jpg" width=50%></p>
 
+Grabbit 2 is another similar tool, here is a comparaison between the two. 
+
 | Feature | YAPP (Yet Another Prefab Painter) | Grabbit 2 |
 |---|---|---|
 | **Core Workflow** | Brush & Spline Painting for rapid mass instantiation | Physics Transform Manipulation for realistic prop placement |
