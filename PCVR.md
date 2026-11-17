@@ -4,7 +4,7 @@ Setting up PCVR for Quest for Unity works well most of the time but can be trick
 
 <p align="left"><img src="images/1_connect.jpg"/ width="450"></p>
 
-2. Launch the Meta Application and your project in Unity (don't start it yet)
+2. Launch the Meta Application and Unity (but don't start your project yet)
 
 <p align="left"><img src="images/2_meta.jpg"/ width="450"></p>
 
