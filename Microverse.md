@@ -36,7 +36,7 @@
 
 10. The Global setting gives you a series of option of light from sunrise to sunset. It helps a lot with the lighting of the scene.</p>
 
-11. I recommend watching the tutorials, there are a lot of details that are not covered here. For example, there are some advanced modules such as the [Genesis for MicroVerse](https://www.youtube.com/watch?v=oHfhpPqlc2o) which allows you to create worlds faster. There is also the [Biomes Factory] (https://www.youtube.com/watch?v=LYiZCZY4NzY&t=34s) that lets you make you own Biomes from an existing place that you have bought and/or made. It’s an impressive feature but can also be more complex to implement.</p>
+11. I recommend watching the tutorials, there are a lot of details that are not covered here. For example, there are some advanced modules such as the [Genesis for MicroVerse](https://www.youtube.com/watch?v=oHfhpPqlc2o) which allows you to create worlds faster. There is also the [Biomes Factory](https://www.youtube.com/watch?v=LYiZCZY4NzY&t=34s) that lets you make you own Biomes from an existing place that you have bought and/or made. It’s an impressive feature but can also be more complex to implement.</p>
 
 [Quick intro](https://www.youtube.com/shorts/5hKpJGFG1nE)<br>
 [Basic](https://www.youtube.com/watch?v=MoUk0R9XM_w&amp;t=371s)<br>
