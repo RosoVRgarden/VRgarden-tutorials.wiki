@@ -4,7 +4,7 @@
 
 1. The essence of the package is in the [**Microverse - Core**](https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html) Collection. Here is a list of options available Download and import what you need for your project.</br>
 - ready made landscape, called [**stamps**](https://rosovrgarden.github.io/vrgarden/VRgarden_Stamping.html), such as Desert and Dunes, Rugged Rocks, Canyons, Terraced Cliffs, Craters & Volcanos, Meadows, Alpine Mountains, Valleys,... </br>
-- you can add more textures and plants by installing other packages such as tropical forest pack, mountain trees - dynamic nature, and other [compatible assets](https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html)by installing the [biomes and presets 5](https://assetstore.unity.com/packages/tools/terrain/biomes-and-presets-5-for-microverse-342292). Don't forget to install the URP materials after installing the nature package.</br>
+- you can add more textures and plants by installing other packages such as tropical forest pack, mountain trees - dynamic nature, and other [compatible assets](https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html) by installing the [biomes and presets 5](https://assetstore.unity.com/packages/tools/terrain/biomes-and-presets-5-for-microverse-342292). Don't forget to install the URP materials after installing the nature package.</br>
 - It has also its own roads and rails: microverse - roads</p>
 
 <p align="left"><img src="images/mivroverse01.jpg"/></p>
@@ -36,7 +36,7 @@
 
 10. The Global setting gives you a series of option of light from sunrise to sunset. It helps a lot with the lighting of the scene.</p>
 
-11. I recommend watching the tutorials, there are a lot of details that are not covered here. For example, there are some advanced modules such as the Genesis for MicroVerse (<a href="https://www.youtube.com/watch?v=oHfhpPqlc2o"><span class="s1">https://www.youtube.com/watch?v=oHfhpPqlc2o</span></a>) which allows you to create worlds faster. There is also the [Biomes Factory] (https://www.youtube.com/watch?v=LYiZCZY4NzY&t=34s) that lets you make you own Biomes from an existing place that you have bought and/or made. It’s an impressive feature but can also be more complex to implement.</p>
+11. I recommend watching the tutorials, there are a lot of details that are not covered here. For example, there are some advanced modules such as the [Genesis for MicroVerse](https://www.youtube.com/watch?v=oHfhpPqlc2o) which allows you to create worlds faster. There is also the [Biomes Factory] (https://www.youtube.com/watch?v=LYiZCZY4NzY&t=34s) that lets you make you own Biomes from an existing place that you have bought and/or made. It’s an impressive feature but can also be more complex to implement.</p>
 
 [Quick intro](https://www.youtube.com/shorts/5hKpJGFG1nE)<br>
 [Basic](https://www.youtube.com/watch?v=MoUk0R9XM_w&amp;t=371s)<br>
