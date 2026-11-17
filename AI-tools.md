@@ -2,7 +2,7 @@ There are two types of AI tools. The first uses MCP to connect between an AI cli
 
 ## MCP 3D
 
-[beginner guide to MCP with Rhino](https://www.youtube.com/watch?v=i1uYUl9jkV4)<p>
+[Beginner guide to MCP with Rhino](https://www.youtube.com/watch?v=i1uYUl9jkV4)<p>
 [Rhino MCP Platform](https://mcneel.github.io/RhinoAI/)<p>
 [Latest release](https://github.com/mcneel/RhinoAI/releases/)<p>
 
