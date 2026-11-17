@@ -64,7 +64,7 @@
 
 **Ressources**
 * [VRgarden assets](https://rosovrgarden.github.io/vrgarden/)
-* [PCVR]
+* [[PCVR]]
 * [[Assets User Manuals]]
 * [[Install Meta Quest]]
 * [[ArtnGame Beta]]
