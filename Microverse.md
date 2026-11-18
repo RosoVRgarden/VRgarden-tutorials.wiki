@@ -3,30 +3,30 @@
 [Microverse](https://assetstore.unity.com/packages/tools/terrain/microverse-core-collection-232976) is a flexible tool that makes it easy to create good looking terrain with roads, textures and ready-to-use biomes (trees, plants, etc.). It does what Unity terrain do but faster and better as the result is non-destructible.
 
 1. The essence of the package is in the [**Microverse - Core**] collection (https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html)</br>
-- it takes ready made landscape, called [**stamps**](https://rosovrgarden.github.io/vrgarden/VRgarden_Stamping.html), such as Desert and Dunes, Rugged Rocks, Canyons, Terraced Cliffs, Craters & Volcanos, Meadows, Alpine Mountains, Valleys,... Search for **stampit** in the package manager</br>
-Add more textures, plants and trees by installing other packages, such as Tropical Forest Pack, Mountain Trees – Dynamic Nature and other [compatible assets](https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html). To do this, you first need to install [Biomes and Presets 5](https://assetstore.unity.com/packages/tools/terrain/biomes-and-presets-5-for-microverse-342292). Once you have installed a package, don’t forget to also install the URP materials included with it, so that the materials are compatible with Unity 6, including 6.3.<br>
-- Microverse also its own roads and rails: [Microverse - roads](https://assetstore.unity.com/packages/tools/terrain/microverse-roads-208590?srsltid=AYCX9vKSCam-R6n5Bn-IL3OdkevOP94D_Ho4MoBkpSPdqZoTUvtV0m0V)</p>
+- You start building your world with ready made landscape, called [**stamps**](https://rosovrgarden.github.io/vrgarden/VRgarden_Stamping.html). You will find Meadows, Desert and Dunes, Rugged Rocks, Canyons, Terraced Cliffs, Craters & Volcanos, Meadows, Alpine Mountains, Valleys,... Search for **StampIt** in the package manager</br>
+-Add more textures, plants and trees by installing other packages, such as Tropical Forest Pack, Mountain Trees – Dynamic Nature and other [compatible assets](https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html). To do this, you first need to install [Biomes and Presets 5](https://assetstore.unity.com/packages/tools/terrain/biomes-and-presets-5-for-microverse-342292). Once you have installed a package, don’t forget to also install the URP materials included with it, so that the materials are compatible with Unity 6, including 6.3.<br>
+- Microverse also has its own roads and rails system: [Microverse - roads](https://assetstore.unity.com/packages/tools/terrain/microverse-roads-208590?srsltid=AYCX9vKSCam-R6n5Bn-IL3OdkevOP94D_Ho4MoBkpSPdqZoTUvtV0m0V)</p>
 
 <p align="left"><img src="images/mivroverse01.jpg"/></p>
 
-2.The first step is to open the Content Browser in the Window&gt;Microverse. Attach the window to the bottom part of the UI (next to Project and Console). You can either follow in order of the tabs: 1. height for the stamps; 2. texture, 3. vegetation or select a biomes that organises nature randomly and contains details like rocks.
+2.The first step is to open the Content Browser in the Unity Window&gt;Microverse folder. Attach the window next to Project and Console. You can either follow in order of the tabs: 1. height for the stamps, 2. texture, 3. vegetation or select a stamp then a biomes that organises nature beautifully.
 
 <p align="left"><img src="images/mivroverse02.jpg"/>
 	<img src="images/mivroverse03.jpg"/></p>
 
-3. In order to use the Microverse Content, create a Microverse with Terrain (GameObject>Microverse).</p>
+3. To get started, create a **Microverse with Terrain** (GameObject>Microverse).</br>
 
 <p align="left"><img src="images/mivroverse04.jpg"/></p>
 
-4. Drag some content from the heights (the stamps) and place them with the transform tool. For example, use the Rugged Rocks, position 500 0 500 and scale 1000 - 120 - 1000. Then play with the other settings such as remap, power, inverse, erosion, ...</p>
+4. Drag some content from the heightmaps (the stamps) and place them with the transform tool and scale to your taste. For example, use the Rugged Rocks, position 500 0 500 and scale 1000 - 120 - 1000. Then play with the other settings such as remap, power, inverse, erosion, ...</p>
 
 <p align="left"><img src="images/mivroverse05.jpg"/></p>
 
-5. Then add some texture (2) which can be for the whole terrain or to specific areas.</p>
+5. Then add some texture (2) which can be for the whole terrain or to specific areas, choose a range.</p>
 
 6. Then add vegetation. You can start with grass which can use the scale tool for a quick selection but has many tools to arrange it smartly around trees or according to the slope. Also part of the vegetations are some trees and rocks.
 
-7. An important tool to notice is the Placement tool. The first is an easy drag and drop into the scene. The second is a spline (a curved line) that allows you place trees (for example) following that line. The third is an area line to concentrate your vegetation in a specific area that you will draw. The fourth is about creating a path using the spline tool.</p>
+7. An important tool to notice is the placement tool. The first is an easy drag and drop into the scene. The second is a spline (a curved line) that allows you place trees (for example) following that line. The third is an area line to concentrate your vegetation in a specific area that you will draw. The fourth is about creating a path using the spline tool.</p>
 
 <p align="left"><img src="images/mivroverse06.jpg"/></p>
 
