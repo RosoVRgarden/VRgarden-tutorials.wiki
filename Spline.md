@@ -2,6 +2,8 @@ Splines tools make it easy to work with curves to create patterns or animations.
 
 1. Locate the spline tool in the scene's toolbar.
 
+<p align="left"><img src="images/sspline04.jpg"/></p>
+
 2. Or go to GameObject > Spline > Draw Spline Tool... And start drawing, it's very similar to Adobe Illustrator.
 
 <p align="left"><img src="images/sspline02.jpg" width=50%></p>
@@ -10,15 +12,11 @@ Splines tools make it easy to work with curves to create patterns or animations.
 
 <p align="left"><img src="images/sspline03.jpg" width=50%></p>
 
-4. In the toolbar, select the spline tool (top) to either edit the points or move the spline. 
-
-<p align="left"><img src="images/sspline04.jpg"/></p>
-
-5. Move the albedo to Base Map and the Mask to Normal Map and click Fix Now. It’s also recommended to enable the Advanced Options using the Enable GPU Instancing.
+4. Move the albedo to Base Map and the Mask to Normal Map and click Fix Now. It’s also recommended to enable the Advanced Options using the Enable GPU Instancing.
 
 <p align="left"><img src="images/sspline05.jpg" width=50%></p>
 
-6. To use the spline as an animation path, create a cube (for example) and attach a script called Spline Animate. Drag your spline from hierarchy to the spline container. 
+5. To use the spline as an animation path, create a cube (for example) and attach a script called Spline Animate. Drag your spline from hierarchy to the spline container. 
 
 <p align="left"><img src="images/sspline06.jpg" width=50%></p>
 
