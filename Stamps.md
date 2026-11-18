@@ -1,5 +1,10 @@
 # Microverse Stamps
 
+Stamp is the core concept of Microverse. It can affect a specific area or everywhere. It can be procedural (calculation, such as a filter) or contextual (relation).
+- A stamp might represent placing a mountain, putting textures on slopes, spawning trees, or preventing trees from spawning in an area. 
+- Stamps can be filtered by the results of stamps before them. For instance, a texturing stamp can filter based on the height, slope, angle, curvature, or flow of the height stamps computed before it.
+- Stamps are applied in output order (heights> texturing> trees> details), and then by their order in the hierarchy
+
 ## Tree Stamp
 
 Tree stamps place vegetation across the terrain. You can add vegetation prefabs directly to the tree stamp, and they are added automatically to the terrains that use it. A single tree stamp can hold several vegetation prefabs. Think of each tree stamp as one "system", with variations within it.
