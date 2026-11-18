@@ -17,6 +17,7 @@
 * [[Terrain Adv]]
 * [[Microverse]]
 * [[Stamps]]
+* [[SplinePath]]
 * [[Gaia-Pro]]
 * [[Roads]]
 * [[Water]]
