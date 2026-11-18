@@ -24,7 +24,7 @@ The occlusion stamp prevents things from appearing in a given area. It writes in
 
 The clear stamp removes the data of earlier stamps. Where the occlusion stamp blocks later stamps, the clear stamp clears what earlier stamps have added.
 
-> [!NOTE] The clear stamp only works with trees and details.
+> [!NOTE] > The clear stamp only works with trees and details.
 
 <p align="left"><img src="images/clear.jpg" width=50%></p>
 
