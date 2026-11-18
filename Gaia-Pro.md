@@ -1,6 +1,6 @@
 # VRgarden tutorials: Gaia Pro
 
-[Gaia Pro](https://assetstore.unity.com/packages/tools/terrain/gaia-pro-2023-terrain-scene-generator-263149) is Unity asset that offers a professional alternative to Unity Terrain which is optimised for terrain with water, sounds, flowers and trees. The setup is much easier than Unity Terrains and can lead to better results very quickly. The setup and the moficiation
+[Gaia Pro](https://assetstore.unity.com/packages/tools/terrain/gaia-pro-2023-terrain-scene-generator-263149) is an alternative to Microverse and Unity Terrain. The setup is can lead to better results very quickly and works similarly with Microverse, although it's a little less flexible.
 
 <p>Vocabulary</p>
 - Stamper: a tools that helps you shape your terrain with mountains and valleys
