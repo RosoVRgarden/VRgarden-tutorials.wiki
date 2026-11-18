@@ -4,7 +4,7 @@
 
 Tree stamps place vegetation across the terrain. You can add vegetation prefabs directly to the tree stamp, and they are added automatically to the terrains that use it. A single tree stamp can hold several vegetation prefabs. Think of each tree stamp as one "system", with variations within it.
 
-<p align="left"><img src="images/tree" width=50%></p>
+<p align="left"><img src="images/tree.jpg" width=50%></p>
 
 ## Details Stamp
 
