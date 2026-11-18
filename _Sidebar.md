@@ -18,10 +18,10 @@
 * [[Microverse]]
 * [[Stamps]]
 * [[SplinePath]]
-* [[Gaia-Pro]]
 * [[Roads]]
 * [[Water]]
 * [[Nature]]
+* [[Gaia-Pro]]
 * [[Realword Terrain]]
 
 **Light**
