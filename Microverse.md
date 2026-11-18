@@ -1,11 +1,11 @@
 # VRgarden tutorials: Microverse Terrain Generator
 
-[Microverse](https://assetstore.unity.com/packages/tools/terrain/microverse-core-collection-232976?srsltid=AYCX9vJqoDTp40vtbmwHHyzWDG9kOcPj2Vp7dXW_y-hT4VatdJnITACN) is a flexible approach to making terrain that allows you to easily setup a nice looking terrain with roads, textures and biomes (trees, plants, ...) in a simple way. It does what Unity terrain do but faster and better as the result is non-destructible.
+[Microverse](https://assetstore.unity.com/packages/tools/terrain/microverse-core-collection-232976) is a flexible tool that makes it easy to create good looking terrain with roads, textures and ready-to-use biomes (trees, plants, etc.). It does what Unity terrain do but faster and better as the result is non-destructible.
 
-1. The essence of the package is in the [**Microverse - Core**](https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html) Collection. Here is a list of options available Download and import what you need for your project.</br>
-- ready made landscape, called [**stamps**](https://rosovrgarden.github.io/vrgarden/VRgarden_Stamping.html), such as Desert and Dunes, Rugged Rocks, Canyons, Terraced Cliffs, Craters & Volcanos, Meadows, Alpine Mountains, Valleys,... </br>
-- you can add more textures and plants by installing other packages such as tropical forest pack, mountain trees - dynamic nature, and other [compatible assets](https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html) by installing the [biomes and presets 5](https://assetstore.unity.com/packages/tools/terrain/biomes-and-presets-5-for-microverse-342292). Don't forget to install the URP materials after installing the nature package.</br>
-- It has also its own roads and rails: microverse - roads</p>
+1. The essence of the package is in the [**Microverse - Core**] collection (https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html)</br>
+- it takes ready made landscape, called [**stamps**](https://rosovrgarden.github.io/vrgarden/VRgarden_Stamping.html), such as Desert and Dunes, Rugged Rocks, Canyons, Terraced Cliffs, Craters & Volcanos, Meadows, Alpine Mountains, Valleys,... Search for **stampit** in the package manager</br>
+Add more textures, plants and trees by installing other packages, such as Tropical Forest Pack, Mountain Trees – Dynamic Nature and other [compatible assets](https://rosovrgarden.github.io/vrgarden/VRgarden_World_Building.html). To do this, you first need to install [Biomes and Presets 5](https://assetstore.unity.com/packages/tools/terrain/biomes-and-presets-5-for-microverse-342292). Once you have installed a package, don’t forget to also install the URP materials included with it, so that the materials are compatible with Unity 6, including 6.3.<br>
+- Microverse also its own roads and rails: [Microverse - roads](https://assetstore.unity.com/packages/tools/terrain/microverse-roads-208590?srsltid=AYCX9vKSCam-R6n5Bn-IL3OdkevOP94D_Ho4MoBkpSPdqZoTUvtV0m0V)</p>
 
 <p align="left"><img src="images/mivroverse01.jpg"/></p>
 
