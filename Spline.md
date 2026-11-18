@@ -1,10 +1,6 @@
-# VRgarden: splines
-
 Splines tools make it easy to work with curves to create patterns or animations. This tutorial demonstrates how to use the Splines package to solve common spline use cases, animating a GameObject's position and rotation along a spline.</p>
 
-1. Using the package manager, download Spline package (Unity Registry).
-
-<p align="left"><img src="images/sspline01.jpg"/></p>
+1. Locate the spline tool in the scene's toolbar.
 
 2. Go to GameObject > Spline > Draw Spline Tool... And start drawing, it's very similar to Adobe Illustrator.
 
