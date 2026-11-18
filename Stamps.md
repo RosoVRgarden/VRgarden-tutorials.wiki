@@ -4,15 +4,21 @@
 
 Tree stamps place vegetation across the terrain. You can add vegetation prefabs directly to the tree stamp, and they are added automatically to the terrains that use it. A single tree stamp can hold several vegetation prefabs. Think of each tree stamp as one "system", with variations within it.
 
+<p align="left"><img src="images/tree" width=50%></p>
+
 ## Details Stamp
 
 The details stamp is for Unity's detail system. It is designed for things that can freely overlap and still look fine, such as grasses and flowers.
 
 It does not "place grass" the way the tree system places trees. Instead, the Unity detail system stores a texture for each detail stamp, sized according to the terrain's detail resolution. For example, if your terrain is 1024 meters wide and its detail resolution is 1024, each pixel covers 1 meter of terrain.
 
+<p align="left"><img src="images/detail.jpg" width=50%></p>
+
 ## Occlusion Stamp
 
 The occlusion stamp prevents things from appearing in a given area. It writes into the occlusion mask and blocks later stamps from adding their effect to that area.
+
+<p align="left"><img src="images/occlusion.jpg" width=50%></p>
 
 ## Clear Stamp
 
@@ -20,6 +26,8 @@ The clear stamp removes the data of earlier stamps. Where the occlusion stamp bl
 
 > [!NOTE]
 > The clear stamp only works with trees and details.
+
+<p align="left"><img src="images/clear.jpg" width=50%></p>
 
 ## Hole Stamp
 
@@ -46,6 +54,8 @@ The mesh stamp uses a game object in your scene to shape the terrain:
 - **Subtract mode:** the terrain is pushed down to match the bottom of the mesh.
 
 Blur and offset settings let you smooth the result. This is very useful for blending the terrain into objects, for example raising the terrain to meet rocks or carving out space for an object.
+
+<p align="left"><img src="images/mesh.jpg" width=50%></p>
 
 ## Copy/Paste Stamp
 
