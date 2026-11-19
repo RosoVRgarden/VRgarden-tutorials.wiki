@@ -10,7 +10,7 @@ Noise can be in World or Stamp space. In World space, the noise is based on the 
 
 You can use Frequency to change the size of the noise pattern, Amplitude to control the contrast, Offset to reposition the noise, and Balance to shift the centre point of the noise towards white or black. Note that a negative amplitude inverts the noise, and that noise values can go above 1 or below 0. In Texture mode, you can supply your own texture and also set its rotation, scale and offset.
 
-## Filters
+## Using Filters
 
 <p align="left"><img src="images/noise2.jpg"></p>
 
