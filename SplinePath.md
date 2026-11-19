@@ -12,4 +12,6 @@ You can also specify width/smoothness for clearing trees and details from the pa
 
 <p align="left"><img src="images/spline.jpg" width=50%></p>
 
+Source: Microverse Documentation
+
 
