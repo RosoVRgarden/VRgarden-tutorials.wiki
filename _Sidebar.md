@@ -18,6 +18,7 @@
 * [[Microverse]]
 * [[Stamps]]
 * [[SplinePath]]
+* [[Filter]]
 * [[Roads]]
 * [[Water]]
 * [[Nature]]
