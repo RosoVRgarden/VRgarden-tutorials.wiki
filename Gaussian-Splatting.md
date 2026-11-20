@@ -30,7 +30,7 @@ For virtual reality, also check [Constantin Kleinbeck](https://github.com/ninjam
 
 The following project demonstrates the use of the Insta360 camera and how to transfer your project into Unreal. I haven't tested it yet but the workflow would be be very similar to Unity. [Capture and Import Any Real Environments](https://www.youtube.com/watch?v=qrKhMgOlrF8)
 
-To capture your splat and export them to SOG, many recommend [Supersplat] (https://superspl.at)
+To capture your splat and export them to SOG, many recommend [Supersplat](https://superspl.at)
 
 
 
