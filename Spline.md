@@ -12,7 +12,7 @@ Splines tools make it easy to work with curves to create patterns or animations.
 
 <p align="left"><img src="images/sspline03.jpg" width=50%></p>
 
-4. Move the albedo to Base Map and the Mask to Normal Map and click Fix Now. It’s also recommended to enable the Advanced Options using the Enable GPU Instancing.
+4.
 
 <p align="left"><img src="images/sspline05.jpg" width=50%></p>
 
