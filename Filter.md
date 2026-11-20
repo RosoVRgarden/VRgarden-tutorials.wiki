@@ -36,5 +36,9 @@ This example was created entirely with the flow filter. Low values place the roc
 
 Finally, each filter also has its own noise option, which modifies the filter’s input.
 
+## Genesis
+
+[Genesis Pro for MicroVerse](https://www.youtube.com/watch?v=Ts0wYdK97qM&t=238s) is making these task a lot easier. After installing the package, go to window > Genesis Pro > Quick Launch. It offers many options but three are particularly useful as they come with many presets. First. In the Stamp Creator, drag a couple of textures that you can mix depending on the slope and curvature of the terrain. Open the Asset Gallery, search for Terrain Layers and drag a couple of textures in the Texture tab of the Stamp Creator (use shift to add more than one). Then use the Filter preset to change the relation between the textures. Gentle slope with add a slope to the currently selected texture (such as sand) or strong hollow to make bigger dents in the sand. Watch the tutorial.   
+
 Source: Microverse Documentation<br>
 [MicroVerse's Falloff, Noise, and Filters systems](https://www.youtube.com/watch?v=J1a2JIKKhqI)
