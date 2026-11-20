@@ -47,5 +47,4 @@ I recommend watching the tutorials, there are a lot of details that are not cove
 [Filter system](https://www.youtube.com/watch?v=J1a2JIKKhqI): Falloff, Noise, and Filters systems<br>
 [Version 1.5](https://www.youtube.com/watch?v=dVE0DOGrmhg&amp;t=2s)<br>
 [Genesis for MicroVerse](https://www.youtube.com/watch?v=oHfhpPqlc2o)<br>
-
 [Genesis Pro](https://www.youtube.com/watch?v=Ts0wYdK97qM)
