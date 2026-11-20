@@ -16,9 +16,14 @@ Splines tools make it easy to work with curves to create patterns or animations.
 
 <p align="left"><img src="images/sspline05.jpg" width=50%></p>
 
-5. To use the spline as an animation path, create a cube (for example) and attach a script called Spline Animate. Drag your spline from hierarchy to the spline container. 
+5. To use the spline as an animation path, create a cube (for example) and attach a script called **Spline Animate**. Drag your spline from hierarchy to the spline container. 
 
 <p align="left"><img src="images/sspline06.jpg" width=50%></p>
+
+6. You can also use spline as an instantation (a blueprint that you duplicate), I have imported a plank and attached a script called **Spline Instantiate**. Drag the plank (Wooden Slab) the the item to instantiate decide how it aligns and how many instantiations (500 here). Once you have finished, you can bake so you select them individually. In the items to instantate, you can add more than one element and decide for a repartition (10%-90% or 50%-50% for example. 
+
+<p align="left"><img src="images/sspline07.jpg" width=50%></p>
+<p align="left"><img src="images/sspline08.jpg" width=50%></p>
 
 For more information, watch the excellent tutorial on Spline by the Unity team. 
 <br>[Spline Package Tutorial](https://www.youtube.com/watch?v=IJbH5OZa_is)
