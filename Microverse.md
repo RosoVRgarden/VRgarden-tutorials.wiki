@@ -36,12 +36,16 @@
 
 10. The Global setting gives you a series of option of light from sunrise to sunset. It helps a lot with the lighting of the scene.</p>
 
-11. I recommend watching the tutorials, there are a lot of details that are not covered here. For example, there are some advanced modules such as the [Genesis for MicroVerse](https://www.youtube.com/watch?v=oHfhpPqlc2o) which allows you to create worlds faster. There is also the [Biomes Factory](https://www.youtube.com/watch?v=LYiZCZY4NzY&t=34s) that lets you make you own Biomes from an existing place that you have bought and/or made. It’s an impressive feature but can also be more complex to implement.</p>
+11. [Genesis Pro Asset](https://assetstore.unity.com/packages/tools/terrain/genesis-pro-for-microverse-384942) is a set of scripts that brings many bridges between other plugins and MicroVerse. For example,  with RAM3, a [[Water]] extension to make rivers and lake, you can create a spline then use the Sync Ram Spline (Script) to modify the terrain directly. Check the [Genesis + RAM3](https://www.youtube.com/watch?v=INl6p1uANEY&themeRefresh=1). 
+
+11. There are some advanced modules which allows you to create worlds faster. For example, [Biomes Factory](https://www.youtube.com/watch?v=LYiZCZY4NzY&t=34s) is a recent release that lets you make you own Biomes from an existing place that you have bought and/or made.</p>
 
 ## More
+I recommend watching the tutorials, there are a lot of details that are not covered here.<br>
 [Quick intro](https://www.youtube.com/shorts/5hKpJGFG1nE)<br>
 [Basic](https://www.youtube.com/watch?v=MoUk0R9XM_w&amp;t=371s)<br>
 [Filter system](https://www.youtube.com/watch?v=J1a2JIKKhqI): Falloff, Noise, and Filters systems<br>
 [Version 1.5](https://www.youtube.com/watch?v=dVE0DOGrmhg&amp;t=2s)<br>
-[Genesis Pro Asset](https://assetstore.unity.com/packages/tools/terrain/genesis-pro-for-microverse-384942)<br>
-[Genesis Pro 6](https://www.youtube.com/watch?v=Ts0wYdK97qM)
+[Genesis for MicroVerse](https://www.youtube.com/watch?v=oHfhpPqlc2o)<br>
+
+[Genesis Pro](https://www.youtube.com/watch?v=Ts0wYdK97qM)
