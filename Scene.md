@@ -57,5 +57,22 @@ Pivots (or anchors) are one of the most annoying things in Unity. This tool will
 
 Alternatively, you can either change the [[pivot]] manually or by exporting your object in Rhino by centering it on [0,0,0] which is the easiest.
 
+## More
+
+[Brush Settings](https://youtu.be/PHrlTcsWLmw)
+[Multi-brush Settings](https://youtu.be/EZPA_trqCJ8)
+[Common Paint Tool Settings](https://youtu.be/bwJhR2Pkaog)
+[Basic Palette Features](https://youtu.be/_3Hat-knL8U)
+[Pin Tool](https://youtu.be/8l8n4KbuT98)
+[Brush Tool](https://youtu.be/lss7K562iSM)
+
+Advanced Tools:
+[Advanced Palette Features](https://youtu.be/2OqcYYxsP-0)
+[Terrain Flattening](https://youtu.be/BbjQsBBOQ2s)
+[Line Tool](https://youtu.be/2iN4eoq0nEM)
+[Persistent Line Data](https://youtu.be/_PW5Rke5Di0)
+[Selection Tool](https://youtu.be/ypmiijBAgr0)
+[Ground with strong angles](https://youtu.be/V3OtOM2WvmM)
+
 
 
