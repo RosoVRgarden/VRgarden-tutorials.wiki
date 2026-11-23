@@ -59,19 +59,19 @@ Alternatively, you can either change the [[pivot]] manually or by exporting your
 
 ## More
 
-[Brush Settings](https://youtu.be/PHrlTcsWLmw)
-[Multi-brush Settings](https://youtu.be/EZPA_trqCJ8)
-[Common Paint Tool Settings](https://youtu.be/bwJhR2Pkaog)
-[Basic Palette Features](https://youtu.be/_3Hat-knL8U)
-[Pin Tool](https://youtu.be/8l8n4KbuT98)
-[Brush Tool](https://youtu.be/lss7K562iSM)
+[Brush Settings](https://youtu.be/PHrlTcsWLmw)<br>
+[Multi-brush Settings](https://youtu.be/EZPA_trqCJ8)<br>
+[Common Paint Tool Settings](https://youtu.be/bwJhR2Pkaog)<br>
+[Basic Palette Features](https://youtu.be/_3Hat-knL8U)<br>
+[Pin Tool](https://youtu.be/8l8n4KbuT98)<br>
+[Brush Tool](https://youtu.be/lss7K562iSM)<br>
 
 Advanced Tools:
-[Advanced Palette Features](https://youtu.be/2OqcYYxsP-0)
-[Terrain Flattening](https://youtu.be/BbjQsBBOQ2s)
-[Line Tool](https://youtu.be/2iN4eoq0nEM)
-[Persistent Line Data](https://youtu.be/_PW5Rke5Di0)
-[Selection Tool](https://youtu.be/ypmiijBAgr0)
+[Advanced Palette Features](https://youtu.be/2OqcYYxsP-0)<br>
+[Terrain Flattening](https://youtu.be/BbjQsBBOQ2s)<br>
+[Line Tool](https://youtu.be/2iN4eoq0nEM)<br>
+[Persistent Line Data](https://youtu.be/_PW5Rke5Di0)<br>
+[Selection Tool](https://youtu.be/ypmiijBAgr0)<br>
 [Ground with strong angles](https://youtu.be/V3OtOM2WvmM)
 
 
