@@ -30,7 +30,7 @@ At the end of your building session, I recommend deleting the Prefab World Build
 
 <p align="left"><img src="images/prefab3.jpg"></p>
 
-# Asset placement
+## Asset placement
 
 YAPP is another good tool but it has a different use. It allows you to organise a space that requires a certain level of randomness (a pile of rubbish, for example, see [tutorial](https://www.youtube.com/watch?v=zcMkZx0v8eg)). To use YAPP, select it from the GameObject menu.
 
