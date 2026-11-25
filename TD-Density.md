@@ -2,7 +2,7 @@
 
 ## Key concepts
 
-In version VRGarden 6.3-1, there is a Unity portal of [Ivan Vostrikov](https://mrven.artstation.com/) [Texel Density Checker](https://github.com/mrven/Blender-Texel-Density-Checker). This page explains what is it and what it does.
+In VRGarden version 6.3-1, there is a Unity portal of [Ivan Vostrikov](https://mrven.artstation.com/) [Texel Density Checker](https://github.com/mrven/Blender-Texel-Density-Checker). This page explains what is it and what it does.
 
 ### UV (UV mapping)
 
