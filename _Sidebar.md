@@ -33,6 +33,7 @@
 * [[Light Settings]]
 * [[Light Rendering]]
 * [[Lens Flare]]
+* [[TD Density]]
 * [[Decal]]
 * [[Troubleshooting]]
 
