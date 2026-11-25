@@ -18,7 +18,7 @@
 * [[Microverse]]
 * [[MV Stamps]]
 * [[MV SplinePath]]
-* [[Filter]]
+* [[MV Filter]]
 * [[Roads]]
 * [[Water]]
 * [[Nature]]
