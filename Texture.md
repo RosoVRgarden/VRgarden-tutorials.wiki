@@ -8,7 +8,7 @@ This is a guide to turning a building facade into a texture for real-time 3D. Yo
 
 All tools below are suggestions; most steps can be done with several of them.
 
-| Task | Suggested software | Platform | Cost |
+| Task | Suggested software | Platform |
 |---|---|---|---|
 | Photo stitching | [Hugin](https://hugin.sourceforge.io/), [Adobe Photoshop](https://www.adobe.com/products/photoshop.html) (Photomerge) | Mac & PC |
 | Perspective correction & clean-up | [GIMP](https://www.gimp.org/), [Adobe Photoshop](https://www.adobe.com/products/photoshop.html) | Mac & PC | 
