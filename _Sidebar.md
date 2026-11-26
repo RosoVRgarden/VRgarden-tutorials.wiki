@@ -65,6 +65,7 @@
 
 **Experiments**
 * [[Gaussian Splatting]]
+* [[Texture]]
 
 **Ressources**
 * [VRgarden assets](https://rosovrgarden.github.io/vrgarden/)
