@@ -1,11 +1,6 @@
 # Turning a Facade into a Texture
 
-A practical guide to turning a building facade into a texture for real-time 3D and VR (Unity, Unreal, Blender). There are two starting points:
-
-- **A. From a photograph** of a real building
-- **B. From a 3D model** you already have (Rhino, Blender, etc.)
-
-Both end in the same place: a set of PBR texture maps (colour, normal, height, roughness, AO) applied to a simple surface in your scene.
+This is a guide to turning a building facade into a texture for real-time 3D. You will need to create set of PBR texture maps (base, normal, height, roughness, AO) applied to a simple surface in your scene.
 
 ---
 
@@ -15,18 +10,17 @@ All tools below are suggestions; most steps can be done with several of them.
 
 | Task | Suggested software | Platform | Cost |
 |---|---|---|---|
-| Photo stitching | [Hugin](https://hugin.sourceforge.io/), [Adobe Photoshop](https://www.adobe.com/products/photoshop.html) (Photomerge) | Mac & PC | Free / Paid |
-| Perspective correction & clean-up | [GIMP](https://www.gimp.org/), [Adobe Photoshop](https://www.adobe.com/products/photoshop.html) | Mac & PC | Free / Paid |
-| PBR maps from a photo (recommended) | [DeepBump](https://github.com/HugoTini/DeepBump) add-on for [Blender](https://www.blender.org/) | Mac & PC | Free |
-| PBR maps, node-based | [Material Maker](https://www.materialmaker.org/) | Mac & PC | Free |
-| PBR maps, in the browser | [NormalMap-Online](https://cpetry.github.io/NormalMap-Online/) | Browser | Free |
-| PBR maps, standalone | [Materialize](https://boundingboxsoftware.com/materialize/) | PC only | Free |
-| AI photo-to-material | [ArmorLab](https://armory3d.org/lab/) (being merged into [ArmorPaint](https://armorpaint.org/)) | Mac & PC | Paid |
-| AI photo-to-material | [Texturity PBR](https://www.belightsoft.com/products/texturity/) | Mac only | Paid |
-| Seamless tiling + PBR maps | [PixPlant](https://www.pixplant.com/) (latest version PC; older version on Mac) | Mac & PC | Paid |
-| All-in-one reference tool | [Adobe Substance 3D Sampler](https://www.adobe.com/products/substance3d/apps/sampler.html) | Mac & PC | Paid |
-| Baking from a 3D model | [Blender](https://www.blender.org/), [Rhino](https://www.rhino3d.com/) | Mac & PC | Free / Paid |
-| Real-time engine | [Unity](https://unity.com/) | Mac & PC | Free tier |
+| Photo stitching | [Hugin](https://hugin.sourceforge.io/), [Adobe Photoshop](https://www.adobe.com/products/photoshop.html) (Photomerge) | Mac & PC |
+| Perspective correction & clean-up | [GIMP](https://www.gimp.org/), [Adobe Photoshop](https://www.adobe.com/products/photoshop.html) | Mac & PC | 
+| PBR maps from a photo (recommended) | [DeepBump](https://github.com/HugoTini/DeepBump) add-on for [Blender](https://www.blender.org/) | Mac & PC |
+| PBR maps, node-based | [Material Maker](https://www.materialmaker.org/) | Mac & PC |
+| PBR maps, in the browser | [NormalMap-Online](https://cpetry.github.io/NormalMap-Online/) | Browser |
+| PBR maps, standalone | [Materialize](https://boundingboxsoftware.com/materialize/) | PC only |
+| AI photo-to-material | [ArmorLab](https://armory3d.org/lab/) (being merged into [ArmorPaint](https://armorpaint.org/)) | Mac & PC |
+| AI photo-to-material | [Texturity PBR](https://www.belightsoft.com/products/texturity/) | Mac only |
+| Seamless tiling + PBR maps | [PixPlant](https://www.pixplant.com/) (latest version PC; older version on Mac) | Mac & PC |
+| All-in-one reference tool | [Adobe Substance 3D Sampler](https://www.adobe.com/products/substance3d/apps/sampler.html) | Mac & PC |
+| Baking from a 3D model | [Blender](https://www.blender.org/) | Mac & PC |
 
 **Recommended free pipeline:** GIMP or Photoshop → Blender + DeepBump → Unity.
 
