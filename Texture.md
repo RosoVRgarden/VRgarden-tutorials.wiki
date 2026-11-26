@@ -18,7 +18,7 @@ All tools below are suggestions; most steps can be done with several of them.
 | PBR maps, standalone | [Materialize](https://boundingboxsoftware.com/materialize/) | PC only |
 | AI photo-to-material | [ArmorLab](https://armory3d.org/lab/) (being merged into [ArmorPaint](https://armorpaint.org/)) | Mac & PC |
 | AI photo-to-material | [Texturity PBR](https://www.belightsoft.com/products/texturity/) | Mac only |
-| Seamless tiling + PBR maps | [PixPlant](https://www.pixplant.com/) (latest version PC; older version on Mac) | Mac & PC |
+| Seamless tiling + PBR maps | [PixPlant](https://www.pixplant.com/) (latest version PC) | Mac & PC |
 | All-in-one reference tool | [Adobe Substance 3D Sampler](https://www.adobe.com/products/substance3d/apps/sampler.html) | Mac & PC |
 | Baking from a 3D model | [Blender](https://www.blender.org/) | Mac & PC |
 
