@@ -20,7 +20,7 @@ Currently in experimental phase (likely to crash or have issues), the Asset Libr
 
 [installation](https://docs.unity.com/en-us/asset-store/asset-library/plugin-introduction)
 
-<p align="left"><img src="images/assetlibrary.jpg" width=50%></p>
+<p align="left"><img src="images/assetlibrary.jpg"></p>
 
 **Prefab World Builder** is a good tool for collecting prefabs (objects) in one scene then place them in another scene. Once installed, you can find it in the **Tool menu**, under Plugin Master. You only need the prop placement toolbar so remove all the others. it has many options such as creating shapes, using gravity or simply pin the object (the most useful one). It will place these object in its own hierarchy (in Prefab World Builder > Palette > Pin, for example) so make sure to open it the first time you pin objects. Also Open the Palette tab and place it next to the hierarchy to collect objects in Archviz for example. 
 
