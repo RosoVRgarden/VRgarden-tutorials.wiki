@@ -63,7 +63,7 @@ Pivots (or anchors) are one of the most annoying things in Unity. This tool will
 
 Alternatively, you can either change the [[pivot]] manually or by exporting your object in Rhino by centering it on [0,0,0] which is the easiest.
 
-## More
+## Prefab World Filter Tutorials
 
 [Brush Settings](https://youtu.be/PHrlTcsWLmw)<br>
 [Multi-brush Settings](https://youtu.be/EZPA_trqCJ8)<br>
