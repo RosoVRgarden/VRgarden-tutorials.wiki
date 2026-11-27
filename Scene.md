@@ -12,7 +12,15 @@ SceneMark
 QuickNav
 <p align="left"><img src="images/quicknav.jpg" width=50%></p>
 
-## Prefab Management
+## Asset Management
+
+** Unity Asset Library
+
+Currently in experimental phase (likely to crash or have issues), the Asset Library is one of the most promising and easy to use tool at the moment. Click the settings button on the right, then select my assets and choose realistic style. 
+
+[installation](https://docs.unity.com/en-us/asset-store/asset-library/plugin-introduction)
+
+<p align="left"><img src="images/assetlibrary.jpg" width=50%></p>
 
 **Prefab World Builder** is a good tool for collecting prefabs (objects) in one scene then place them in another scene. Once installed, you can find it in the **Tool menu**, under Plugin Master. You only need the prop placement toolbar so remove all the others. it has many options such as creating shapes, using gravity or simply pin the object (the most useful one). It will place these object in its own hierarchy (in Prefab World Builder > Palette > Pin, for example) so make sure to open it the first time you pin objects. Also Open the Palette tab and place it next to the hierarchy to collect objects in Archviz for example. 
 
