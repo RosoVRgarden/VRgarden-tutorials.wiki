@@ -14,7 +14,7 @@ QuickNav
 
 ## Asset Management
 
-**Unity Asset Library
+**Unity Asset Library**
 Currently in an experimental phase (so it may crash or have other issues), the Asset Library is one of the most promising and easy-to-use tools available at the moment. You can search for an asset across all of your purchased assets, preview it and place it in your scene. To do this, click the **Settings button** on the right, select **My Assets** and choose the **Realistic style**.
 
 [installation](https://docs.unity.com/en-us/asset-store/asset-library/plugin-introduction)
