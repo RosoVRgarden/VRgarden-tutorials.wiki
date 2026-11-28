@@ -2,7 +2,6 @@
 
 **Elective Classes**
 * [[Unity 6]]
-* [[Unity 2022]]
 
 **Basic**
 * [[Basic Unity]]
