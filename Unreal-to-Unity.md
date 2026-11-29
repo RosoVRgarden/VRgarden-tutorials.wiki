@@ -9,7 +9,6 @@ This tutorial follows the developer's video, [Unreal to Unity Exporter Tutorial]
 | You need | Version |
 | --- | --- |
 | Unreal Engine | 4.27 or 5.0–5.8, on Windows or macOS |
-| Unity, Built-in pipeline | 2019.4 or newer |
 | Unity, URP or HDRP | 2021.2.7 or newer (URP/HDRP 11.0 or newer) |
 | The plugin | [Unity Asset Store](https://assetstore.unity.com/packages/tools/integration/exporter-for-unreal-to-unity-2025-295368) or Gumroad (about US$60 on the Asset Store) |
 
