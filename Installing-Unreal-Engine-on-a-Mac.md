@@ -27,7 +27,7 @@ To check your macOS version, open the Apple menu and choose **About This Mac**.
 
 Install Xcode even if you only plan to use Blueprints. The editor relies on it to compile Metal shaders, and C++ projects need it to build. Don't just take the App Store version: the App Store always gives you the newest Xcode, which is often newer than UE supports.
 
-- **On macOS 26 (Tahoe) or earlier:** download **Xcode 26.1.1** from Apple's archive at [xcodereleases.com](https://xcodereleases.com/?scope=release) (sign in with a free Apple ID). Unzip it, rename it `Xcode-26.1.1.app` and move it to Applications. Several Xcode versions can sit side by side.
+- **On macOS 26 (Tahoe) or earlier:** download **Xcode 26.1.1** from [xcodereleases.com](https://xcodereleases.com/?scope=release). Unzip it, rename it `Xcode-26.1.1.app` and move it to Applications. Several Xcode versions can sit side by side.
 - **On macOS 27:** the Xcode 26 app won't open there, but Unreal can still build with it. Install **Xcode 26.6** next to Xcode 27, select it in Step 3, and build from the UE editor, RunUAT or ushell. Users on the [Unreal forums](https://forums.unrealengine.com/t/ue5-8-unable-to-build-game-on-macos-27/2746676/10) report this also avoids a crash on iOS 27 devices. Because you can't open this Xcode, skip the Settings step in Step 3 and install the Metal toolchain with `xcodebuild -downloadComponent MetalToolchain`.
 
 ## Step 3: Point the build tools at that Xcode
