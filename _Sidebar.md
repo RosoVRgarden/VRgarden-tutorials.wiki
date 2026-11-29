@@ -68,12 +68,14 @@
 
 **Ressources**
 * [VRgarden assets](https://rosovrgarden.github.io/vrgarden/)
-* [[PCVR]]
-* [[Insta 360 X]]
 * [[Assets User Manuals]]
-* [[Install Meta Quest]]
 * [[ArtnGame Beta]]
 * [[AI tools]]
+
+**Equipment**
+* [[Install Meta Quest]]
+* [[PCVR]]
+* [[Insta 360 X]]
 
 **Unreal to Unity**
 * [[Installing Unreal Engine on a Mac]]
