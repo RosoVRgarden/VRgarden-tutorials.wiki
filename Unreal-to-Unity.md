@@ -24,8 +24,7 @@ Decide on your Unity render pipeline (Built-in, URP or HDRP) before you export, 
 
 The video copies the plugin into the project by hand. With UE 5, there are two ways to install it:
 
-- **From Fab:** open the Epic Games Launcher, go to **Fab Library**, find *Unreal To Unity Exporter* and click **Install to Engine**. Choose your engine version, for example 5.8.
-- **From a Gumroad zip:** close the editor. Create a `Plugins` folder next to your `.uproject` file if there isn't one, and unzip the plugin folder into it.
+**From Fab:** open the Epic Games Launcher, go to **Fab Library**, find *Unreal To Unity Exporter* and click **Install to Engine**. Choose your engine version, for example 5.8.
 
 Use the plugin build that matches your exact engine version. A build made for another version won't load.
 
