@@ -10,7 +10,7 @@ This tutorial follows the developer's video, [Unreal to Unity Exporter Tutorial]
 | --- | --- |
 | Unreal Engine | 4.27 or 5.0–5.8, on Windows or macOS |
 | Unity, URP or HDRP | 2021.2.7 or newer (URP/HDRP 11.0 or newer) |
-| The plugin | [Unity Asset Store](https://assetstore.unity.com/packages/tools/integration/exporter-for-unreal-to-unity-2025-295368) or Gumroad (about US$60 on the Asset Store) |
+| The plugin | [Unity Asset Store](https://assetstore.unity.com/packages/tools/integration/exporter-for-unreal-to-unity-2025-295368) |
 
 Decide on your Unity render pipeline (Built-in, URP or HDRP) before you export, because the export options depend on it. Large levels need a lot of GPU memory: the developer warns that GPUs with about 8 GB can crash.
 
