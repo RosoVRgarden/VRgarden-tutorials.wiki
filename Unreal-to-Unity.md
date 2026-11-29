@@ -14,7 +14,7 @@ This tutorial follows the developer's video, [Unreal to Unity Exporter Tutorial]
 
 Decide on your Unity render pipeline (Built-in, URP or HDRP) before you export, because the export options depend on it. Large levels need a lot of GPU memory: the developer warns that GPUs with about 8 GB can crash.
 
-## Step 1: Create or open the Unreal project (video 0:00)
+## Step 1: Create or open the Unreal project
 
 1. Open the Unreal project that holds the level you want to move, or create a new one from a template to practise on.
 2. Open the level you want to export. The plugin exports the level that is currently open.
