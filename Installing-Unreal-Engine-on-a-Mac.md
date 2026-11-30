@@ -1,6 +1,8 @@
 # Installing Unreal Engine on a Mac (Apple Silicon)
 
-Installing Unreal Engine (UE) on a Mac takes two installs: the engine through the Epic Games Launcher, and a version of Xcode that matches the engine. Most failures come from a mismatch between the two.
+Installing Unreal Engine (UE) on a Mac takes two installs: the engine through the Epic Games Launcher, and a version of Xcode that matches the engine. Most failures come from a mismatch between the two. Recommended hardware: Apple Silicon M3 or later, at least 16 GB of memory (32 GB recommended), and about 100 GB of free disk space for the engine, Xcode and a first project. [Source: Epic's macOS requirements](https://dev.epicgames.com/documentation/unreal-engine/macos-development-requirements-for-unreal-engine)
+
+To check your macOS version, open the Apple menu and choose **About This Mac**.
 
 ## Before you start
 
@@ -10,10 +12,6 @@ Use **UE 5.8**, the latest stable release.
 | --- | --- | --- | --- |
 | 5.8 | Sonoma 14.5 | 26.0 / 26.1.1 | Epic says Xcode 26.4 is not compatible |
 | 5.6–5.7 | Sonoma 14.0 | 15.2 / 15.4 or newer | Rejects Xcode SDKs above 26.x |
-
-Hardware: Apple Silicon M3 or later, at least 16 GB of memory (32 GB recommended), and about 100 GB of free disk space for the engine, Xcode and a first project. [Source: Epic's macOS requirements](https://dev.epicgames.com/documentation/unreal-engine/macos-development-requirements-for-unreal-engine)
-
-To check your macOS version, open the Apple menu and choose **About This Mac**.
 
 ## Step 1: Install the launcher and the engine
 
