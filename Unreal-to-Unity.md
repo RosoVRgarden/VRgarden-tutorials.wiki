@@ -24,7 +24,7 @@ Decide on your Unity render pipeline (Built-in, URP or HDRP) before you export, 
 
 Copy the plugin into the project by hand. The project is in User/Documents/Unreal Projects/
 
-<p align="left"><img src="images/ueplugins.jpg" width=50%></p>
+<p align="left"><img src="images/ueplugin.jpg" width=50%></p>
 
 Use the plugin build that matches your exact engine version as a build made for another version won't load. 5.8 version of the plugin works in Unreal 5.8.4.
 
@@ -32,7 +32,7 @@ Use the plugin build that matches your exact engine version as a build made for 
 
 1. Open the project. If you installed into the project's `Plugins` folder. The editor will ask to rebuild modules: Missing Towards Unity Modules. Click **Yes**. On a Mac, this needs a working Xcode (see [[Installing Unreal Engine on a Mac]]) or it will be failing. 
 
-<p align="left"><img src="images/compilation.jpg" width=50%></p>
+<p align="left"><img src="images/compilation.jpg" width=100%></p>
 
 2. Go to **Edit → Plugins**, search for *UnrealToUnity*, make sure it's enabled, and restart the editor if it asks.
 3. Find the plugin's controls in the level editor. In the video they're on the toolbar, but their location varies between versions.
