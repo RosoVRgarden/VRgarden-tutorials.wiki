@@ -1,9 +1,5 @@
 # Connecting Unreal Engine 5.8 to Claude (MCP) — Setup & Workflow Tutorial
 
-Nov 30, 2026 · @nicolas
-
-## Overview
-
 Unreal Engine 5.8 includes an official plugin, **Unreal MCP**, that lets Claude work directly inside the Unreal Editor. Once it is connected, you can ask Claude in plain language to place actors, change properties, edit Blueprints and materials, build PCG graphs, set up Sequencer shots, or install Fab assets.
 
 The connection has four parts. The Unreal Editor runs a small MCP server on your own computer at `http://127.0.0.1:8000/mcp`. The Claude desktop app cannot talk to that address directly, so a small adapter called `mcp-remote` (run with `npx`) connects the two.
