@@ -67,11 +67,10 @@ Unable to find valid SDK(s) for Mac:
 
 ## Sources
 
-- [macOS development requirements for Unreal Engine](https://dev.epicgames.com/documentation/unreal-engine/macos-development-requirements-for-unreal-engine) (Epic)
-- [UE 5.9 Preview announcement](https://forums.unrealengine.com/t/2852840) (Epic forums)
-- [UE 5.8.3: Mac game builds fail on macOS 27](https://forums.unrealengine.com/t/ue-5-8-3-build-macos-27-every-mac-game-target-build-fails-at-failed-to-finalize-the-app-with-xcode-because-uba-starts-xcodebuild-with-stdin-closed/2840411) (Epic forums)
-- [UE 5.8 on macOS 27](https://forums.unrealengine.com/t/ue5-8-unable-to-build-game-on-macos-27/2746676) (Epic forums)
-- [Xcode Not Found fix](https://forums.unrealengine.com/t/fixed-unreal-engine-5-4-4-install-failed-around-70-is-in-fc02-xcode-not-detected-then-crash-on-macbook-air-m1-macos-sequoia/2729988) (Epic forums)
+[macOS development requirements for Unreal Engine](https://dev.epicgames.com/documentation/unreal-engine/macos-development-requirements-for-unreal-engine) (Epic)
+[UE 5.9 Preview announcement](https://forums.unrealengine.com/t/2852840) (Epic forums)
+[UE 5.8.3: Mac game builds fail on macOS 27](https://forums.unrealengine.com/t/ue-5-8-3-build-macos-27-every-mac-game-target-build-fails-at-failed-to-finalize-the-app-with-xcode-because-uba-starts-xcodebuild-with-stdin-closed/2840411) (Epic forums)
+[UE 5.8 on macOS 27](https://forums.unrealengine.com/t/ue5-8-unable-to-build-game-on-macos-27/2746676) (Epic forums)
 
 ## Unreal MCP
 
