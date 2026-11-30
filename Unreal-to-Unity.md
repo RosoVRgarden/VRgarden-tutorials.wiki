@@ -24,7 +24,7 @@ Decide on your Unity render pipeline (Built-in, URP or HDRP) before you export, 
 
 Copy the plugin into the project by hand. The project is in User/Documents/Unreal Projects/
 
-<p align="left"><img src="images/ueplugins" width=50%></p>
+<p align="left"><img src="images/ueplugins.jpg" width=50%></p>
 
 Use the plugin build that matches your exact engine version as a build made for another version won't load. 5.8 version of the plugin works in Unreal 5.8.4.
 
@@ -42,7 +42,7 @@ Use the plugin build that matches your exact engine version as a build made for 
 1. Prepare the level. If it has a landscape, run **ConvertLandscapesToStaticMeshes**. For foliage, convert the instances to static mesh actors, or keep them as instances and use the terrain workflow in Step 5.
 2. Start the export from the plugin's controls and choose an output folder for the Unity project.
 
-<p align="left"><img src="images/unreal" width=50%></p>
+<p align="left"><img src="images/unreal.jpg" width=50%></p>
 
 3. **Set the export options:**
    - Render pipeline: Built-in, URP or HDRP, to match your Unity project.
