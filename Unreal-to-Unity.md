@@ -32,18 +32,16 @@ Use the plugin build that matches your exact engine version as a build made for 
 
 1. Open the project. If you installed into the project's `Plugins` folder. The editor will ask to rebuild modules: Missing Towards Unity Modules. Click **Yes**. On a Mac, this needs a working Xcode (see [[Installing Unreal Engine on a Mac]]) or it will be failing. 
 
-<p align="left"><img src="images/compilation.jpg" width=100%></p>
+<p align="left"><img src="images/compilation.jpg" width=50%></p>
 
-2. Go to **Edit → Plugins**, search for *UnrealToUnity*, make sure it's enabled, and restart the editor if it asks.
-3. Find the plugin's controls in the level editor. In the video they're on the toolbar, but their location varies between versions.
+2. Find the plugin's controls in the level editor. In the video they're on the toolbar, but their location varies between versions.
+
+<p align="left"><img src="images/unreal.jpg" width=1000%></p>
 
 ## Step 4: Export the level (video 5:35)
 
 1. Prepare the level. If it has a landscape, run **ConvertLandscapesToStaticMeshes**. For foliage, convert the instances to static mesh actors, or keep them as instances and use the terrain workflow in Step 5.
 2. Start the export from the plugin's controls and choose an output folder for the Unity project.
-
-<p align="left"><img src="images/unreal.jpg" width=50%></p>
-
 3. **Set the export options:**
    - Render pipeline: Built-in, URP or HDRP, to match your Unity project.
    - Materials: the default custom shaders come closest to the Unreal look. Use **BakeTextures** if you'd rather have Unity's standard shaders, at the cost of more textures and GPU memory.
