@@ -4,8 +4,6 @@ Unreal Engine 5.8 includes an official plugin, **Unreal MCP**, that lets Claude 
 
 The connection has four parts. The Unreal Editor runs a small MCP server on your own computer at `http://127.0.0.1:8000/mcp`. The Claude desktop app cannot talk to that address directly, so a small adapter called `mcp-remote` (run with `npx`) connects the two.
 
-&#91;embedded content: connection chain · 3 parts on one computer\]
-
 **What you need**
 
 - Unreal Engine **5.8** (the MCP plugin is experimental in this version)
