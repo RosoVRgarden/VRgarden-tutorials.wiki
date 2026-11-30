@@ -70,7 +70,3 @@ Unable to find valid SDK(s) for Mac:
 [UE 5.9 Preview announcement](https://forums.unrealengine.com/t/2852840) (Epic forums)<br>
 [UE 5.8.3: Mac game builds fail on macOS 27](https://forums.unrealengine.com/t/ue-5-8-3-build-macos-27-every-mac-game-target-build-fails-at-failed-to-finalize-the-app-with-xcode-because-uba-starts-xcodebuild-with-stdin-closed/2840411) (Epic forums)<br>
 [UE 5.8 on macOS 27](https://forums.unrealengine.com/t/ue5-8-unable-to-build-game-on-macos-27/2746676) (Epic forums)<br>
-
-## Unreal MCP
-
-[unreal MCP in Unreal editor](https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor)
