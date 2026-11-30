@@ -11,7 +11,7 @@ Use **UE 5.8**, the latest stable release.
 | UE version | Minimum macOS | Xcode (minimum / recommended) | Note |
 | --- | --- | --- | --- |
 | 5.8 | Sonoma 14.5 | 26.0 / 26.1.1 | Epic says Xcode 26.4 is not compatible |
-| 5.6–5.7 | Sonoma 14.0 | 15.2 / 15.4 or newer | Rejects Xcode SDKs above 26.x |
+| 5.6–5.7 | Sonoma 14.0 | 15.2 / 15.4 | Rejects Xcode SDKs above 26.x |
 
 ## Step 1: Install the launcher and the engine
 
