@@ -30,6 +30,8 @@ Copy the plugin into the Unreal project, the project is in **/User/Documents/Unr
 
 <p align="left"><img src="images/ueplugin.jpg" width=50%></p>
 
+Note: The Mac folder in the Binaries and Intermediate will be created in Step 3. 
+
 ## Step 3: Open the project with the plugin enabled (video 3:30)
 
 1. Open the project. If you installed into the project's `Plugins` folder. The editor will ask to rebuild modules: Missing Towards Unity Modules. Click **Yes**. On a Mac, this needs a working Xcode (see [[Installing Unreal Engine on a Mac]]) or it will be failing. 
