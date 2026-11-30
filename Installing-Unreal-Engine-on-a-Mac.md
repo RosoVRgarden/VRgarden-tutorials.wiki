@@ -44,9 +44,8 @@ The last command should print the version you selected. Then open that Xcode onc
 ## Step 4: Create and test a first project
 
 1. In the launcher, click **Launch** next to UE 5.8. The first start compiles shaders, which can take 10–20 minutes.
-2. In the Project Browser, choose a template (for example **Games → Blank**) and set it to **Blueprint**. Pick a folder and name, then click **Create**.
+2. In the Project Browser, choose a template (for example **Games → Blank**) and set it to **C++**. Pick a folder and name, then click **Create**.
 3. When the level opens, press **Play**. If it runs, the install works.
-4. To test C++, create a second project set to **C++**. It should compile and open. If it fails, go to Troubleshooting below.
 
 ## Troubleshooting
 
