@@ -22,11 +22,13 @@ Decide on your Unity render pipeline (Built-in, URP or HDRP) before you export, 
 
 ## Step 2: Install the plugin (video 2:25)
 
+Install the plugin through the Package Manager in Unity. Go to the Project tab, find the Assets folder and the UnrealToUnity folder. Right click on UnrealToUnity_With_Binaries and Reveal in Finder. Unzip and use the plugin build that matches your exact engine version. The 5.8.1 version of the plugin works in Unreal 5.8.4. 
+
+<p align="left"><img src="images/unityplugin.jpg" width=50%></p>
+
 Copy the plugin into the project by hand. The project is in User/Documents/Unreal Projects/
 
 <p align="left"><img src="images/ueplugin.jpg" width=50%></p>
-
-Use the plugin build that matches your exact engine version as a build made for another version won't load. 5.8 version of the plugin works in Unreal 5.8.4.
 
 ## Step 3: Open the project with the plugin enabled (video 3:30)
 
