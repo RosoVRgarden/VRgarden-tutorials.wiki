@@ -16,43 +16,49 @@ Decide on your Unity render pipeline (Built-in, URP or HDRP) before you export, 
 
 ## Step 1: Create or open the Unreal project
 
-1. Open the Unreal project that holds the level you want to move, or create a new one from a template to practise on.
-2. Open the level you want to export. The plugin exports the level that is currently open.
-3. Note whether the level has a landscape or foliage, because Step 4 needs extra preparation for them. Later you'll run the plugin's **ConvertLandscapesToStaticMeshes** option there. This keeps the terrain's materials and textures. If it has foliage, either convert the instances to static mesh actors or plan to use the Unity terrain workflow in Step 5.
+1. Open a new Unreal project, using blank and C++.
+2. Import the level you want to export to Unity.
+3. Note whether the level has a landscape or foliage, it needs extra preparation for them (see Step 4 and 5). Later you'll run the plugin's **ConvertLandscapesToStaticMeshes** option there. This keeps the terrain's materials and textures. If it has foliage, either convert the instances to static mesh actors.
 
 ## Step 2: Install the plugin (video 2:25)
 
-The video copies the plugin into the project by hand. With UE 5, there are two ways to install it:
+Copy the plugin into the project by hand. The project is in User/Documents/Unreal Projects/
 
-**From Fab:** open the Epic Games Launcher, go to **Fab Library**, find *Unreal To Unity Exporter* and click **Install to Engine**. Choose your engine version, for example 5.8.
+<p align="left"><img src="images/ueplugins" width=50%></p>
 
-Use the plugin build that matches your exact engine version. A build made for another version won't load.
+Use the plugin build that matches your exact engine version as a build made for another version won't load. 5.8 version of the plugin works in Unreal 5.8.4.
 
 ## Step 3: Open the project with the plugin enabled (video 3:30)
 
-1. Open the project. If you installed into the project's `Plugins` folder, the editor may ask to rebuild modules. Click **Yes**. On a Mac, this needs a working Xcode (see the Mac install tutorial).
+1. Open the project. If you installed into the project's `Plugins` folder. The editor will ask to rebuild modules: Missing Towards Unity Modules. Click **Yes**. On a Mac, this needs a working Xcode (see [[Installing Unreal Engine on a Mac]]) or it will be failing. 
+
+<p align="left"><img src="images/compilation.jpg" width=50%></p>
+
 2. Go to **Edit → Plugins**, search for *UnrealToUnity*, make sure it's enabled, and restart the editor if it asks.
 3. Find the plugin's controls in the level editor. In the video they're on the toolbar, but their location varies between versions.
 
 ## Step 4: Export the level (video 5:35)
 
-1. **Prepare the level.** If it has a landscape, run **ConvertLandscapesToStaticMeshes**. For foliage, convert the instances to static mesh actors, or keep them as instances and use the terrain workflow in Step 5.
-2. **Start the export** from the plugin's controls and choose an output folder for the Unity project.
+1. Prepare the level. If it has a landscape, run **ConvertLandscapesToStaticMeshes**. For foliage, convert the instances to static mesh actors, or keep them as instances and use the terrain workflow in Step 5.
+2. Start the export from the plugin's controls and choose an output folder for the Unity project.
+
+<p align="left"><img src="images/unreal" width=50%></p>
+
 3. **Set the export options:**
-   - **Render pipeline:** Built-in, URP or HDRP, to match your Unity project.
-   - **Materials:** the default custom shaders come closest to the Unreal look. Use **BakeTextures** if you'd rather have Unity's standard shaders, at the cost of more textures and GPU memory.
-   - **Nanite meshes:** export the full-detail mesh, not the coarse (simplified) one, unless you need a lighter scene.
-   - **Skinned meshes:** keep them skinned with their animations, or convert them to static meshes.
-   - **Prefabs:** none, one per mesh/material combination, or (experimental) one per original Blueprint.
+   - Render pipeline: Built-in, URP or HDRP, to match your Unity project.
+   - Materials: the default custom shaders come closest to the Unreal look. Use **BakeTextures** if you'd rather have Unity's standard shaders, at the cost of more textures and GPU memory.
+   - Nanite meshes: export the full-detail mesh, not the coarse (simplified) one, unless you need a lighter scene.
+   - Skinned meshes: keep them skinned with their animations, or convert them to static meshes.
+   - Prefabs: none, one per mesh/material combination, or (experimental) one per original Blueprint.
 4. Click export and wait. Large levels can take a long time.
 
 ## Step 5: Open the exported project in Unity (video 6:02)
 
-1. In Unity Hub, click **Add → Add project from disk** and choose the exported folder. Open it with a Unity version that supports your pipeline.
+1. In Unity Hub, click **Add → Add project from disk** and choose the Unity project called UnrealToUnity located in Users/Shared/ folder. All the exports will be there from now on. When you do a new install of Unreal, you may need to delete it though.
 2. Wait for the first import. It compiles shaders and imports every FBX, so it can take a while.
 3. Open the scene the exporter created and check it in Play mode.
 4. If you used the experimental terrain export, run **UnrealToUnity → ImportTerrainHeightmapAndGrass**. If you kept foliage as instances, run **UnrealToUnity → MoveTreeDataToTerrain**.
-5. Expect some clean-up. Light intensities and some materials won't match Unreal exactly, so adjust lighting and post-processing by eye.
+5. Expect some clean-up. Directional light might be missing, light intensities will be off, materials won't match Unreal exactly, so adjust post-processing as well.
 
 ## Workflows by asset type
 
