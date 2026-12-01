@@ -2,7 +2,7 @@
 
 All the tools are in the **Tools** menu of the VRgarden Unity project, grouped by the following categories: animation, material, performance and utils. 
 
-<p align="left"><img src="images/tools.jpg" width=100%></p>
+<p align="left"><img src="images/tools.jpg" width=70%></p>
 
 ## Animation
 
