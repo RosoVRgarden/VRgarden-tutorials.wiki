@@ -2,6 +2,8 @@
 
 All the tools are in the **Tools** menu of the VRgarden Unity project, grouped by the following categories: animation, material, performance and utils. 
 
+<p align="left"><img src="images/tools.jpg" width=100%></p>
+
 ## Animation
 
 - **Timeline Clip Offset Tool:** use it when a character's animation plays in the wrong place or facing the wrong way on the Timeline. Shift+click where they should stand, and new clips you drop on that character's track are placed there too.
