@@ -40,6 +40,17 @@
 
 11. There are some advanced modules which allows you to create worlds faster. For example, [Biomes Factory](https://www.youtube.com/watch?v=LYiZCZY4NzY&t=34s) is a recent release that lets you make you own Biomes from an existing place that you have bought and/or made.</p>
 
+## Smoother terrain
+
+If you want to smooth a terrain, the most efficient way is to use the mipmap bias of the MicroVerse height stamp.
+
+1. In the Hierarchy, select the height stamp and click the stamp's heightmap name (Meadows 30, for example). This highlights the heightmap texture in the Project window (it appears red).
+
+2. In the Inspector, tick Generate Mipmaps and click Apply.
+
+3. Select the height stamp again and move the Mip Bias slider to make the terrain smoother.
+
+
 ## More
 I recommend watching the tutorials, there are a lot of details that are not covered here.<br>
 [Quick intro](https://www.youtube.com/shorts/5hKpJGFG1nE)<br>
