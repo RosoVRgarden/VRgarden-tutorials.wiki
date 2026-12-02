@@ -46,19 +46,19 @@ If you want to smooth a terrain, the most efficient way is to use the mipmap bia
 
 1. In the Hierarchy, select the height stamp and click the stamp's heightmap name (Meadows 30, for example).
 
-<p align="left"><img src="images/mipmap1.jpg"/></p> 
+<p align="left"><img src="images/mipmap1.jpg" width=50% /></p> 
 
 2. This highlights the heightmap texture in the Project window (it appears red).
 
-<p align="left"><img src="images/mipmap2.jpg"/></p> 
+<p align="left"><img src="images/mipmap2.jpg" width=50% /></p> 
 
 3. In the Inspector, tick Generate Mipmaps and click Apply.
 
-<p align="left"><img src="images/mipmap3.jpg"/></p> 
+<p align="left"><img src="images/mipmap3.jpg" width=50% /></p> 
 
 4. Select the height stamp again and move the Mip Bias slider to make the terrain smoother.
 
-<p align="left"><img src="images/mipmap4.jpg"/><p align="left"><img src="images/mipmap5.jpg"/></p> 
+<p align="left"><img src="images/mipmap4.jpg" width=50% /><p align="left"><img src="images/mipmap5.jpg" width=50%/></p> 
 
 
 ## More
