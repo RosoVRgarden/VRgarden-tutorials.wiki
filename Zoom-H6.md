@@ -2,7 +2,7 @@
 
 The Zoom H6 is a portable multitrack audio recorder featuring four XLR/TRS inputs, interchangeable microphone capsules, and USB audio interface functionality. It records up to six discrete tracks at 24-bit/96kHz, includes four XLR/TRS combo jacks with dedicated gain controls and -20dB pads, supports interchangeable capsules (such as X/Y and M/S), runs over 20 hours on four AA batteries, and works as a 6-in/2-out USB audio interface.
 
-![Zoom H6](zoomh6.jpg)
+<p align="left"><img src="images/zoomh6.jpg" width=50%></p>
 
 ## Tutorial
 
