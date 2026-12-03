@@ -10,7 +10,7 @@ The Zoom H6 is a portable multitrack audio recorder featuring four XLR/TRS input
 
 **Power**: it runs on four AA batteries. To turn it on, slide the power/hold switch down and hold it.<br>
 **Storage**: there's no internal memory, so every recording goes to the SD card. Format the card before each project to clear old files and free up space. Never format in the middle of a project unless everything is backed up, or you'll lose it.<br>
-**Inputs**: there are four XLR/¼" combo inputs, two on each side. They take microphones or instruments.
+**Inputs**: there are four XLR/¼" combo inputs, two on each side. They take microphones or instruments.<br>
 **Other ports**:<br>
 a headphone jack with its own volume, which only affects what you hear, not the recording
 micro USB for transferring files, a port for an optional remote, a line out for monitors, a second set of headphones or a mixer
