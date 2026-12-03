@@ -74,6 +74,7 @@
 * [[Install Meta Quest]]
 * [[PCVR]]
 * [[Insta 360 X]]
+* [[Zoom H6]]
 
 **Unreal to Unity**
 * [[Installing Unreal Engine on a Mac]]
