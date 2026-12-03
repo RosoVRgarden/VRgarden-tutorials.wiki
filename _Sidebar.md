@@ -1,7 +1,9 @@
 [[Home]]
 
-**Elective Classes**
+**Important**
 * [[Unity 6]]
+* [VRgarden assets](https://rosovrgarden.github.io/vrgarden/)
+* [[Assets User Manuals]]
 
 **Basic**
 * [[Basic Unity]]
@@ -66,11 +68,6 @@
 **Experiments**
 * [[Gaussian Splatting]]
 * [[Texture]]
-
-**Ressources**
-* [VRgarden assets](https://rosovrgarden.github.io/vrgarden/)
-* [[Assets User Manuals]]
-* [[ArtnGame Beta]]
 * [[AI tools]]
 
 **Equipment**
@@ -82,3 +79,6 @@
 * [[Installing Unreal Engine on a Mac]]
 * [[Unreal to Unity]]
 * [[MCP in Unreal]]
+
+**Beta**
+* [[ArtnGame Beta]]
