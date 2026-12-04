@@ -15,7 +15,8 @@
 
 See what you are looking for such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ... 
 
-https://docs.google.com/spreadsheets/d/1x2y1gdYyp0o8gbY3wD-uo0aP3StBli9tVHWoTX45USY/edit?gid=1607146699#gid=1607146699
+[choose a character](https://rosovrgarden.github.io/vrgarden/VRgarden_Reallusion.html)
+[choose an animation](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html)
 
 5. Once you have installed one or another such as AA sleep. Control click on the Inspector and add a tab with a new project window. 
 
