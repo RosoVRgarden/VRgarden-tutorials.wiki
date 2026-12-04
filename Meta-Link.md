@@ -18,7 +18,7 @@ If it still doesn't work:
 - Check whether your GPU maker has reported known issues with its latest driver update.
 - If so, you may need to **roll back** to an earlier driver that works better with Meta Horizon Link. See the GPU maker's website for instructions.
 
-Note: There was an issue with Nvidia driver but it is now resolved. There might still be issues with the 50xx series though.
+Note: There was an issue with Nvidia driver but it is now resolved. There might still be issues with the 50xx series though. See [[Quest 3 bugs]]
 
 ## 3. Adjust Link graphics preferences
 
