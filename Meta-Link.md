@@ -5,7 +5,7 @@ Most Link problems come from one of 3 things: <br>
 
 ## 1. Basic troubleshooting
 
-Restart both the headset and computer.
+Restart both the headset and computer (it's frustrating but it seems to work best)
 
 If it still doesn't work: 
 
