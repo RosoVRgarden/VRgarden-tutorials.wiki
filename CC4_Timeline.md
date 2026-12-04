@@ -29,11 +29,11 @@ We use the Reallusion Character Creator to make characters, [choose a character]
 
 <p align="left"><img src="images/femalasian04.png" width="40%" height="40%"></p>
 
-Or or you can use a tool that I have made to help you place the clips wherever you need it. The tool is in the tool menu. You need to specify which character you are using, then where is the Timeline Asset (the name should be similar). Then choose if you want the offset to work on one clip or all the clips. 
+Or or you can use a tool that I have made to help you place the clips wherever you need it. The tool is in tool menu > animation. Select your character then select the **Timeline Asset tool**. Then choose if you want the offset to work on one clip or all the clips. 
 
 <p align="left"><img src="images/femalasian05.png" width="40%" height="40%"></p>
 
-In the scene, you then can use the orange circle to show you where you want the character, press **SHIFT** and click on the desired position to offset the position. 
+In the scene, use the orange circle to show you where you want the character then press **SHIFT** and click on the desired position to confirm the offset position. 
 
 <p align="left"><img src="images/femalasian06.png" width="40%" height="40%"></p>
 
