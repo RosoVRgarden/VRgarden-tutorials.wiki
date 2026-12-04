@@ -15,9 +15,7 @@ We use the Reallusion Character Creator to make characters, [choose a character]
 
 4. Import the VRgarden Animations folder from the common folder. 
 
-5. Choose Tool > Animation > **Animation Browser** to select the animation you want. I currently have the following animations packs: Kawai Animation, MC collection (MC Seated, MC Great and Talk and MC Idles) and cooking animations. See what you are looking for such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ... 
-
-[choose an animation](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html)
+5. Choose Tool > Animation > **Animation Browser** to select the animation you want. I currently have the following [animations packs]((https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html): Kawai Animation, MC collection (MC Seated, MC Great and Talk and MC Idles) and cooking animations. See what you are looking for such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ... 
 
 5. Drag the animation in the timeline.
 
