@@ -2,7 +2,7 @@ Starting at the beginning of 2025 year, newer NVIDIA drivers have caused Meta Qu
 
 Nvidia driver v621.14 finally solves the issue.
 
-However, if you have an NVIDIA RTX 50 Series GPU and see a display update error, you may need to keep or roll back to version v591.86.
+However, if you have an NVIDIA RTX 50xx Series GPU and see a display update error, you may need to keep or roll back to version v591.86.
 
 Alternative Connection & Tweaks: Some PCVR users bypass Quest Link freezes by using **Virtual Desktop** or **Steam Link**, disabling **Sliced Encoding** in Oculus Debug Tool. (see below), or testing the Quest Link beta branch. You can also check ongoing reports on the [NVIDIA GeForce Forums](https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/593330/driver-support-for-meta-quest-3/).
 
