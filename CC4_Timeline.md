@@ -24,15 +24,13 @@ See what you are looking for such as idle, walk, run, jump, turn, crawling, swim
 
 7. Drag the animation in the timeline.
 
-8. Choose Tool > Animation and use the **Timeline Clip Offset** tool to place the character and the animation where you need them
+8. Choose Tool > Animation and use the **Timeline Trigger Zone** to start the animation when you trigger a collider of your choice. One triggered, the animation will play one or many times one a loop then freeze. If you want your character to walk, you can also add a spline so the character will follow the spline during the animation. 
 
-9. Choose Tool > Animation and use the **Timeline Trigger Zone** to start the animation when you trigger a collider of your choice. One triggered, the animation will play one or many times one a loop then freeze. If you want your character to walk, you can also add a spline so the character will follow the spline during the animation. 
-
-10. Test the combination of animations by clicking the play button in the timeline. If two animations don't match, drag the last one on top of the first one and timeline will make it smoother.
+9. Test the combination of animations by clicking the play button in the timeline. If two animations don't match, drag the last one on top of the first one and timeline will make it smoother.
 
 <p align="left"><img src="images/femalasian07.png"></p>
 
-11. When you play the clips, the character might not be in the right place. You will need to offset the position. You can do it manually by selecting the clip and changing the offset. 
+10. When you play the clips, the character might not be in the right place. You will need to offset the position. You can do it manually by selecting the clip and changing the offset. 
 
 <p align="left"><img src="images/femalasian04.png" width="40%" height="40%"></p>
 
