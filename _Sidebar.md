@@ -52,13 +52,10 @@
 * [[Boating]]
 
 **Animation**
-* [[Old Animation]]
-* [[Mixamo]]
-* [[Mixamo2]]
+* [[VRGarden Animation]]
 * [[Character Controller 4]]
-* [[AI Navmesh]]
 * [[CC4_Timeline]]
-* [[MotionMatching]]
+* [[Old Animation]]
 
 **Optimisation**
 * [[Optimiser]]
