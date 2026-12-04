@@ -52,7 +52,6 @@
 * [[Boating]]
 
 **Animation**
-* [[VRGarden Animation]]
 * [[Character Controller 4]]
 * [[CC4_Timeline]]
 * [[Old Animation]]
