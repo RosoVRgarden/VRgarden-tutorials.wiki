@@ -2,17 +2,15 @@
 
 ## Part I - Getting started with Character Controller
 
-1. [Getting started Video](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
+1. [Getting started](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
 
-## Part II - Installing Unity Auto Setup
+## Part II - Installing Unity Tools 2.x.x
 
-1. [Getting started Video](https://www.youtube.com/watch?v=GcjTYAHNe2A)
+1. [Getting started](https://www.youtube.com/watch?v=GcjTYAHNe2A)
 
-2. Get the [CC Unity Pipeline Plug-ins](https://github.com/soupday/CCiC-Unity-Pipeline-Plugin/archive/refs/tags/2.2.7.zip). There should be a copy of the file in the common folder but if it’s not there or requires update you can install it yourself. Double click 'Install.bat' to link this folder to iClone or Character Creator.
+2. Download [CC/iC Unity Tools 2.x.x](https://github.com/soupday/CCiC-Unity-Tools/archive/refs/tags/2.2.7.zip) - for Unity 2022.3 - 6000.6. Unzip it on your computer and put it in the **Common folder** on your desktop or somewhere where it will not move.
 
-3. Download [CC/iC Unity Tools 2.x.x](https://github.com/soupday/CCiC-Unity-Tools/archive/refs/tags/2.2.7.zip) - for Unity 2022.3 - 6000.6. Unzip it on your computer and put it in the **Common folder** on your desktop or somewhere where it will not move.
-
-4. In Unity, go to Windows/Package manager and click on + and select add package from disk. Find the folder in Commun > CCiC-Unity-Tools and select the package.json file.
+3. In Unity, go to Windows/Package manager and click on + and select add package from disk. Find the folder in Commun > CCiC-Unity-Tools and select the package.json file.
 
 <p align="left"><img src="images/character01.jpg"/></p>
 
