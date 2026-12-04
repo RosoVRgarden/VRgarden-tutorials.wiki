@@ -13,26 +13,21 @@ We use the Reallusion Character Creator to make characters, [choose a character]
 
 <p align="left"><img src="images/femalasian01.jpg" width=80%></p>
 
-4. Import animations from the package manager. I currently have 8 packs: Kawai Animation, Omni Animation - Core Locomotion, Synthi Animation, Amplify Animation Pack and AA Sleep Animations Package. The MC collection is a good starter: MC Seated, MC Great and Talk and MC Idles.
+4. Import the VRgarden Animations folder from the common folder. 
 
-See what you are looking for such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ... 
+5. Choose Tool > Animation > **Animation Browser** to select the animation you want. I currently have the following animations packs: Kawai Animation, MC collection (MC Seated, MC Great and Talk and MC Idles) and cooking animations. See what you are looking for such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ... 
 
-[choose a character](https://rosovrgarden.github.io/vrgarden/VRgarden_Reallusion.html) <br>
 [choose an animation](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html)
 
-5. Import the VRgarden Animations folder from the common folder to be able to choose an animation.
+5. Drag the animation in the timeline.
 
-6. Choose Tool > Animation > **Animation Browser** to select the animation you want
+6. Choose Tool > Animation and use the **Timeline Trigger Zone** to start the animation when you trigger a collider of your choice. One triggered, the animation will play one or many times one a loop then freeze. If you want your character to walk, you can also add a spline so the character will follow the spline during the animation. 
 
-7. Drag the animation in the timeline.
-
-8. Choose Tool > Animation and use the **Timeline Trigger Zone** to start the animation when you trigger a collider of your choice. One triggered, the animation will play one or many times one a loop then freeze. If you want your character to walk, you can also add a spline so the character will follow the spline during the animation. 
-
-9. Test the combination of animations by clicking the play button in the timeline. If two animations don't match, drag the last one on top of the first one and timeline will make it smoother.
+7. Test the combination of animations by clicking the play button in the timeline. If two animations don't match, drag the last one on top of the first one and timeline will make it smoother.
 
 <p align="left"><img src="images/femalasian07.png"></p>
 
-10. When you play the clips, the character might not be in the right place. You will need to offset the position. You can do it manually by selecting the clip and changing the offset. 
+8. When you play the clips, the character might not be in the right place. You will need to offset the position. You can do it manually by selecting the clip and changing the offset. 
 
 <p align="left"><img src="images/femalasian04.png" width="40%" height="40%"></p>
 
