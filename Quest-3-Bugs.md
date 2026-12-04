@@ -6,10 +6,10 @@ However, if you have an NVIDIA RTX 50 Series GPU and see a display update error,
 
 Alternative Connection & Tweaks: Some PCVR users bypass Quest Link freezes by using **Virtual Desktop** or **Steam Link**, disabling **Sliced Encoding** in OculusDebugTool, or testing the Quest Link beta branch. You can also check ongoing reports on the [NVIDIA GeForce Forums](https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/593330/driver-support-for-meta-quest-3/)
 
-Debug
+## Debug
 [debug-tool] (https://developers.meta.com/vr/documentation/native/pc/dg-debug-tool/)
 [unity-performance] (https://developers.meta.com/vr/documentation/unity/unity-perf/)
 
-Links
+## Links
 [driver-rollback] (https://www.nvidia.com/en-gb/drivers/driver-rollback/)
 [Meta help] (https://www.meta.com/help/)
