@@ -3,7 +3,7 @@
 Most Link problems come from one of 3 things: <br>
 **the graphics settings** or **the cable** or the **the meta software**... (although meta rarely acknowledges this).
 
-## 1. Basic troubelshooting
+## 1. Basic troubleshooting
 
 Restart both the headset and computer.
 
