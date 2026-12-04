@@ -18,19 +18,21 @@ See what you are looking for such as idle, walk, run, jump, turn, crawling, swim
 [choose a character](https://rosovrgarden.github.io/vrgarden/VRgarden_Reallusion.html) <br>
 [choose an animation](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html)
 
-5. Once you have installed one or another such as AA sleep. Control click on the Inspector and add a tab with a new project window. 
+5. Import the VRgarden Animations folder from the common folder to be able to choose an animation.
 
-<p align="left"><img src="images/femalasian02.png" width="40%" height="60%"></p>
+6. Choose Tool > Animation > **Animation Browser** to select the animation you want
 
-6. In that tab, go to the Assets folder > AA_Sleep > Animation. Click on the triangle to access all the animations clips. Click and grab the animation clip and put it in the timeline. For example, add AA_sleep_on_back_to_left_idle then AA_sleep_on_left_loop for a while then AA_sleep_on_left_to_back to create an animation where the character sleeps from one side to the other side then back. 
+7. Drag the animation in the timeline.
 
-<p align="left"><img src="images/femalasian03.png" width="40%" height="40%"></p>
+8. Choose Tool > Animation and use the **Timeline Clip Offset** tool to place the character and the animation where you need them
 
-7. Test the combination of animations by clicking the play button in the timeline. If two animations don't match, drag the last one on top of the first one and timeline will make it smoother.
+9. Choose Tool > Animation and use the **Timeline Trigger Zone** to start the animation when you trigger a collider of your choice. One triggered, the animation will play one or many times one a loop then freeze. If you want your character to walk, you can also add a spline so the character will follow the spline during the animation. 
+
+10. Test the combination of animations by clicking the play button in the timeline. If two animations don't match, drag the last one on top of the first one and timeline will make it smoother.
 
 <p align="left"><img src="images/femalasian07.png"></p>
 
-8. When you play the clips, the character might not be in the right place. You will need to offset the position. You can do it manually by selecting the clip and changing the offset. 
+11. When you play the clips, the character might not be in the right place. You will need to offset the position. You can do it manually by selecting the clip and changing the offset. 
 
 <p align="left"><img src="images/femalasian04.png" width="40%" height="40%"></p>
 
@@ -41,8 +43,4 @@ Or or you can use a tool that I have made to help you place the clips wherever y
 In the scene, you then can use the orange circle to show you where you want the character, press **SHIFT** and click on the desired position to offset the position. 
 
 <p align="left"><img src="images/femalasian06.png" width="40%" height="40%"></p>
-
-Here is a link to the offset tool. Import in the asset and it will directly be installed in the Tool menu of Unity. 
-
-https://github.com/RosoVRgarden/VRgarden_OpenXR22/blob/main/Assets/Scripts/TimelineOffsetEditor.cs
 
