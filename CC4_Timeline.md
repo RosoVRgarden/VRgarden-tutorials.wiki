@@ -15,11 +15,13 @@ We use the Reallusion Character Creator to make characters, [choose a character]
 
 4. Import the VRgarden Animations folder from the common folder. 
 
-5. Choose Tool > Animation > **Animation Browser** to select the animation you want. I currently have the following [animations packs](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html): Kawai Animation, MC collection (MC Seated, MC Great and Talk and MC Idles) and cooking animations. See what you are looking for such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ... 
+5. Choose Tool > Animation > **Animation Browser** to select the animation you want. I currently have the following [animations packs](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html): Kawai Animation, MC collection (MC Seated, MC Great and Talk and MC Idles) and cooking animations. See what you are looking for such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ...
+
+<p align="left"><img src="images/animation1.jpg"></p> 
 
 5. Drag the animation in the timeline.
 
-6. Choose Tool > Animation and use the **Timeline Trigger Zone** to start the animation when you trigger a collider of your choice. One triggered, the animation will play one or many times one a loop then freeze. If you want your character to walk, you can also add a spline so the character will follow the spline during the animation. 
+6. Choose Tool > Animation and use the **Timeline Trigger Zone** to start the animation when you trigger a collider of your choice. One triggered, the animation will play one or many times one a loop then freeze.
 
 7. Test the combination of animations by clicking the play button in the timeline. If two animations don't match, drag the last one on top of the first one and timeline will make it smoother.
 
@@ -36,4 +38,10 @@ Or or you can use a tool that I have made to help you place the clips wherever y
 In the scene, use the orange circle to show you where you want the character then press **SHIFT** and click on the desired position to confirm the offset position. 
 
 <p align="left"><img src="images/femalasian06.png" width="40%" height="40%"></p>
+
+## Other tools
+
+<p align="left"><img src="images/femalasian06.png" width="40%" height="40%"></p>
+
+If you want your character to walk, you can also add a spline so the character will follow the spline during the animation. 
 
