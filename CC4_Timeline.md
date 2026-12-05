@@ -17,31 +17,37 @@ We use the Reallusion Character Creator to make characters, [choose a character]
 
 5. Choose Tool > Animation > **Animation Browser** to select the animation you want. I currently have the following [animations packs](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html): Kawai Animation, MC collection (MC Seated, MC Great and Talk and MC Idles) and cooking animations. See what you are looking for such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ...
 
-<p align="left"><img src="images/animation1.jpg"></p> 
+<p align="left"><img src="images/animation1.jpg" width="40%"></p> 
 
 5. Drag the animation in the timeline.
 
-6. Choose Tool > Animation and use the **Timeline Trigger Zone** to start the animation when you trigger a collider of your choice. One triggered, the animation will play one or many times one a loop then freeze.
-
-7. Test the combination of animations by clicking the play button in the timeline. If two animations don't match, drag the last one on top of the first one and timeline will make it smoother.
+6. Test the combination of animations by clicking the play button in the timeline. If two animations don't match, drag the last one on top of the first one and timeline will make it smoother.
 
 <p align="left"><img src="images/femalasian07.png"></p>
 
-8. When you play the clips, the character might not be in the right place. You will need to offset the position. You can do it manually by selecting the clip and changing the offset. 
+7. When you play the clips, the character might not be in the right place. You will need to offset the position. You can do it manually by selecting the clip and changing the offset. 
 
-<p align="left"><img src="images/femalasian04.png" width="40%" height="40%"></p>
+<p align="left"><img src="images/femalasian04.png" width="40%"></p>
 
 Or or you can use a tool that I have made to help you place the clips wherever you need it. The tool is in tool menu > animation. Select your character then select the **Timeline Asset tool**. Then choose if you want the offset to work on one clip or all the clips. 
 
-<p align="left"><img src="images/femalasian05.png" width="40%" height="40%"></p>
+<p align="left"><img src="images/femalasian05.png" width="40%"></p>
 
 In the scene, use the orange circle to show you where you want the character then press **SHIFT** and click on the desired position to confirm the offset position. 
 
-<p align="left"><img src="images/femalasian06.png" width="40%" height="40%"></p>
+<p align="left"><img src="images/animation02.jpg" width="40%"></p>
 
 ## Other tools
 
-<p align="left"><img src="images/femalasian06.png" width="40%" height="40%"></p>
+Animations can be costly, it is wise to start and stop them only when you need them. Choose Tool > Animation and use the **Timeline Trigger Zone** to start the animation by having the VR triggering a collider. Once triggered, the timeline animation will play one or many times then freeze, it can also be used to start any type of animations or stop a timeline animation. 
 
-If you want your character to walk, you can also add a spline so the character will follow the spline during the animation. 
+<p align="left"><img src="images/animation03.jpg" width="40%"></p>
+
+You can see the triggers in the scene by clicking on the Gizmo.
+
+<p align="left"><img src="images/animation04.jpg" width="40%"></p>
+
+If you want your character to walk, you can also add a spline so the character will follow the path during the animation. It has to be a walking type of animation. If you click create a path, it will create a straight path for testing. You can then change the path. Optionally, you can stop the walking when it bumps into something that has a collider (it does log bumps in the Console if necessary).
+
+<p align="left"><img src="images/animation05.jpg" width="40%"></p>
 
