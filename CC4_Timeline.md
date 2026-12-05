@@ -17,7 +17,7 @@ We use the Reallusion Character Creator to make characters, [choose a character]
 
 5. Choose Tool > Animation > **Animation Browser** to select the animation you want. I currently have the following [animations packs](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html): Kawai Animation, MC collection (MC Seated, MC Great and Talk and MC Idles) and cooking animations. See what you are looking for such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ...
 
-<p align="left"><img src="images/animation1.jpg" width="40%"></p> 
+<p align="left"><img src="images/animation01.jpg" width="60%"></p> 
 
 5. Drag the animation in the timeline.
 
@@ -35,19 +35,19 @@ Or or you can use a tool that I have made to help you place the clips wherever y
 
 In the scene, use the orange circle to show you where you want the character then press **SHIFT** and click on the desired position to confirm the offset position. 
 
-<p align="left"><img src="images/animation02.jpg" width="40%"></p>
+<p align="left"><img src="images/animation02.jpg" width="60%"></p>
 
 ## Other tools
 
 Animations can be costly, it is wise to start and stop them only when you need them. Choose Tool > Animation and use the **Timeline Trigger Zone** to start the animation by having the VR triggering a collider. Once triggered, the timeline animation will play one or many times then freeze, it can also be used to start any type of animations or stop a timeline animation. 
 
-<p align="left"><img src="images/animation03.jpg" width="40%"></p>
+<p align="left"><img src="images/animation03.jpg" width="60%"></p>
 
 You can see the triggers in the scene by clicking on the Gizmo.
 
-<p align="left"><img src="images/animation04.jpg" width="40%"></p>
+<p align="left"><img src="images/animation04.jpg" width="60%"></p>
 
 If you want your character to walk, you can also add a spline so the character will follow the path during the animation. It has to be a walking type of animation. If you click create a path, it will create a straight path for testing. You can then change the path. Optionally, you can stop the walking when it bumps into something that has a collider (it does log bumps in the Console if necessary).
 
-<p align="left"><img src="images/animation05.jpg" width="40%"></p>
+<p align="left"><img src="images/animation05.jpg" width="60%"></p>
 
