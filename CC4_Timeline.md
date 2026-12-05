@@ -27,11 +27,11 @@ We use the Reallusion Character Creator to make characters, [choose a character]
 
 7. When you play the clips, the character might not be in the right place. You will need to offset the position. You can do it manually by selecting the clip and changing the offset. 
 
-<p align="left"><img src="images/femalasian04.png" width="40%"></p>
+<p align="left"><img src="images/femalasian04.png" width="60%"></p>
 
 Or or you can use a tool that I have made to help you place the clips wherever you need it. The tool is in tool menu > animation. Select your character then select the **Timeline Asset tool**. Then choose if you want the offset to work on one clip or all the clips. 
 
-<p align="left"><img src="images/femalasian05.png" width="40%"></p>
+<p align="left"><img src="images/femalasian05.png" width="60%"></p>
 
 In the scene, use the orange circle to show you where you want the character then press **SHIFT** and click on the desired position to confirm the offset position. 
 
