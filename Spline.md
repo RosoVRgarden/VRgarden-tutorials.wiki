@@ -2,7 +2,7 @@ Splines tools make it easy to work with curves to create patterns or animations.
 
 1. Locate the spline tool in the scene's toolbar (top and bottom for options).
 
-<p align="left"><img src="images/sspline04.jpg" width=10%></p>
+<p align="left"><img src="images/sspline04.jpg" width=5%></p>
 
 2. Or go to GameObject > Spline > Draw Spline Tool... And start drawing, it's very similar to Adobe Illustrator.
 
@@ -12,7 +12,7 @@ Splines tools make it easy to work with curves to create patterns or animations.
 
 <p align="left"><img src="images/sspline05.jpg" width=50%></p>
 
-4. To select the knots, switch from Object mode to the Spline Tool Context
+4. To select the knots, switch from Object mode to the Spline Tool Context in the scene's toolbar
 
 <p align="left"><img src="images/sspline03.jpg" width=50%></p>
 
