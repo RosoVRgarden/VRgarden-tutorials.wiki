@@ -65,13 +65,13 @@ If the trees are all pink, then you need to open the package with URP trees. For
 
 15. Use the brush to add and remove (shift) the trees or the mass place tree option if you want trees all over your terrain (Tip: select the same type of tree to be able to remove them).</p>
 
-15. <b>To add Grass or Plants</b>, go to the next section under the Terrain, the paint details section. Click the Edit Details… button. You can either add Grass texture and Detail Mesh. Choose the Grass texture and choose Grass 2 for example. Put some grass with the brush then change the colour by going back to the Edit Grass Texture. Finally change the settings to min 0.5, max 1, min 0.2 and max 0.5 to make it more subtle.
+16. **To add Grass or Plants**, go to the next section under the Terrain, the paint details section. Click the Edit Details… button. You can either add Grass texture and Detail Mesh. Choose the Grass texture and choose Grass 2 for example. Put some grass with the brush then change the colour by going back to the Edit Grass Texture. Finally change the settings to min 0.5, max 1, min 0.2 and max 0.5 to make it more subtle.
 
 <p align="left"><img src="images/terrain10.jpg"/></p>
 
-16. Choose other types of grass and some flowers.
+17. Choose other types of grass and some flowers.
 	
-17.Finally, the Grass Mesh id not as optimised as the Grass Texture but will give excellent results. Use Grass Medium and Small, for example.
+18. Finally, the Grass Mesh id not as optimised as the Grass Texture but will give excellent results. Use Grass Medium and Small, for example.
 
-18. Explore other tools in the RosoVRgarden such as Gaia Pro (templates) or Microverse (more flexible). The Vegetation Engine is also great to create smaller green areas.
+19. Explore other tools in the RosoVRgarden such as Gaia Pro (templates) or Microverse (more flexible). The Vegetation Engine is also great to create smaller green areas.
 
