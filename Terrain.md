@@ -21,11 +21,11 @@ In the Unity Registry, download the <b>terrain tools</b>. If they don’t appear
 
 4. The Terrain interface allows you to create neighbours terrains, paint your terrain, paint trees and paint details (grass and plants).</p>
 
-<p align="left"><img src="images/terrain03.jpg"/></p>
+<p align="left"><img src="images/terrain03.jpg" width=50%></p>
 
 5. Click the last one, <b>Terrain Settings</b>. In the Mesh Resolution, you can change the Width and Length of the Terrain (1000 x 1000 by default).</p>
 
-<p align="left"><img src="images/terrain04.jpg"/></p>
+<p align="left"><img src="images/terrain04.jpg" width=50%></p>
 
 6. Select the Terrain in the interface, then select Raise or Lower Terrain. Choose a brush (irregular one), a brush size (remember your terrain is 1000) and the opacity.Shortcut: click to raise and shift-click to lower.
 
