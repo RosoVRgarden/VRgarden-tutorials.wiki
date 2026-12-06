@@ -1,4 +1,4 @@
-Unity Terrain and assistive assets such as [[Gaia-Pro]] or [[Microverse]] (preferred) are great ways to get you started with beautiful nature. Here, I'm examining other possibilities from ready made nature to improving existing natural elements such as trees and grass. 
+Unity [[Terrain]] and assistive assets such as [[Gaia-Pro]] or [[Microverse]] (preferred) are great ways to get you started with beautiful nature. Here, I'm examining other possibilities from ready made nature to improving existing natural elements such as trees and grass. 
 
 <p align="left"><img src="images/tve01.jpg" width=80%></p>
 
