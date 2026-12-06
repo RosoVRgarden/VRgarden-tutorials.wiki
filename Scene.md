@@ -70,7 +70,7 @@ Alternatively, you can either change the [[pivot]] manually or by exporting your
 [Pin Tool](https://youtu.be/8l8n4KbuT98)<br>
 [Brush Tool](https://youtu.be/lss7K562iSM)<br>
 
-Advanced Tools:
+Advanced Tools:<br>
 [Advanced Palette Features](https://youtu.be/2OqcYYxsP-0)<br>
 [Terrain Flattening](https://youtu.be/BbjQsBBOQ2s)<br>
 [Line Tool](https://youtu.be/2iN4eoq0nEM)<br>
