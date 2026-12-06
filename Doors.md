@@ -1,6 +1,8 @@
 # Automatic door: set up a door that opens by itself
 
-In VRgarden, the door **opens when the player comes near**, either swinging on its hinges or **sliding sideways** (Option C), and **closes once they have walked through**. If the player turns back while the door is moving, it reverses smoothly. You need no code: only a **door leaf that can move** (on its hinge or sideways), an **animation**, and an invisible **trigger zone** with the *Auto Door* component.
+In VRgarden, the door **opens when the player comes near**, and **closes once they have walked through**. If the player turns back while the door is moving, it reverses smoothly. You need no code: only a **door leaf that can move** (on its hinge or sideways), an **animation**, and an invisible **trigger zone** with the *Auto Door* component.
+
+See [[PolyDoor]].
 
 ## How it works
 

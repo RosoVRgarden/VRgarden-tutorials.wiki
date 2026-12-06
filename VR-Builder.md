@@ -1,6 +1,6 @@
 # VRgarden tutorials: VR Builder
 
-In the VRgarden, we have version 4 of the VR Builder for Unity 2022. To use it with Unity 6, you can either buy your own version [VR Builder](https://assetstore.unity.com/packages/tools/game-toolkits/vr-builder-pro-toolkit-for-vr-creation-301706) or get the [free version](https://github.com/MindPort-GmbH/VR-Builder/releases). It is a Unity asset that allows you to easily prototype VR interaction for training or other industrial purposes. It can also be used creatively in order to reduce the amount of code necessary in your application. An example is picking up a key (a grabbable object), putting it in a keyhole and opening the door automatically. In this tutorial, you will learn the basics so you can use this tool and also decide whether it can do what you need.
+In the VRgarden, we have version 5 of the [VR Builder](https://assetstore.unity.com/packages/tools/game-toolkits/vr-builder-pro-toolkit-for-vr-creation-301706). You can also get the [free version](https://github.com/MindPort-GmbH/VR-Builder/releases). It is a Unity asset that allows you to easily prototype VR interaction for training or other industrial purposes. It can also be used creatively in order to reduce the amount of code necessary in your application. An example is picking up a key (a grabbable object), putting it in a keyhole and opening the door automatically. In this tutorial, you will learn the basics so you can use this tool and also decide whether it can do what you need.
 
 1. First, install VR Builder from the package manager:
 

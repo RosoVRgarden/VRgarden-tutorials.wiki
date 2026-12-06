@@ -44,10 +44,10 @@
 **VR Tutorials**
 * [[Controllers]]
 * [[Doors]]
-* [[PolyDoor]]
 * [[VR Climbable]]
 * [[Swimming]]
 * [[Boating]]
+* [[VR Builder]]
 
 **Animation**
 * [[Character Creator 4]]
