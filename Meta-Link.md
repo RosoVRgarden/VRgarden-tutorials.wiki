@@ -1,7 +1,6 @@
 # Troubleshooting Meta Horizon Link (Quest Link) on your computer
 
-Most Link problems come from one of 3 things: <br>
-***the graphics settings**, **the cable** or **the Meta software**... (although Meta rarely acknowledges this).
+Most Link problems come from one of 3 things: ***the graphics settings**, **the cable** or **the Meta Horizon Link software**... (although Meta rarely acknowledges this).
 
 ## 1. Basic troubleshooting
 
@@ -41,4 +40,4 @@ Note: There was an issue with an Nvidia driver, but it is now resolved. There mi
 | Unstable Air Link | Use the headset's Link troubleshooter and read the metrics; try a cable instead |
 | Stuttering | Check for GPU driver issues, lower refresh rate or resolution, then reset graphics preferences to default |
 
-For more help, see the Meta Quest Help Center (linked in the video's description).
+For more help, see the [Meta Quest Help Center](https://www.meta.com/help/quest/?srsltid=AY6E960dLWh8gSeUtb2iGOEv8R7JgBCUPHxL5l3Hyhkz2cPSGHJ6xuUp).
