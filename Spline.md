@@ -8,13 +8,13 @@ Splines tools make it easy to work with curves to create patterns or animations.
 
 <p align="left"><img src="images/sspline02.jpg" width=50%></p>
 
-3. You can close the path such as the example below.
-
-<p align="left"><img src="images/sspline03.jpg" width=50%></p>
-
-4.
+3. In the object mode, you can select the entire spline
 
 <p align="left"><img src="images/sspline05.jpg" width=50%></p>
+
+4. To select the knots, switch from Object mode to the Spline Tool Context
+
+<p align="left"><img src="images/sspline03.jpg" width=50%></p>
 
 5. To use the spline as an animation path, create a cube (for example) and attach a script called **Spline Animate**. Drag your spline from hierarchy to the spline container. 
 
