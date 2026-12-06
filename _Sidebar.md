@@ -1,7 +1,6 @@
 [[Home]]
 
 **Important**
-* [[Unity 6]]
 * [VRgarden assets](https://rosovrgarden.github.io/vrgarden/)
 * [[VRgarden tools]]
 * [[Assets User Manuals]]
@@ -81,3 +80,4 @@
 * [[Meta Link]]
 * [[Quest 3 Bugs]]
 * [[ArtnGame Beta]]
+* [[Unity 6]]
