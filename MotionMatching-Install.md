@@ -1,15 +1,15 @@
 # VRgarden tutorials: Motion Matching
 
-1. Make sure Burst, Mathematics are installed (Package Manager: Unity Registry)
+1. Make sure Burst and Mathematics are installed (Package Manager: Unity Registry)
 
-2. Install com.unity.playablegraph-visualizer, com.unity.jobs from the Package Manager. 
-Click on Unity registry, click +, add package by name).
+2. Install com.unity.playablegraph-visualizer and com.unity.jobs from the Package Manager 
+(click on Unity Registry, click + and choose Add package by name).
 
 3. Install Collections to use with Jobs and Burst compiler (Unity Registry)
 
-4. Install <b>Motion Matching for Unity (MxM)</b> from the Package Manager. MMU is the original package, it's now free on the assets store. Video tutorials are available here: https://www.youtube.com/@animationuprising7107
+4. Install <b>Motion Matching for Unity (MxM)</b> from the Package Manager. MxM is the original package; it's now free on the Asset Store. Video tutorials are available here: https://www.youtube.com/@animationuprising7107
 
-5. Install <b>Strider</b> (BUT skip the dependencies popup). This tool adds realism to the characters movement.
+5. Install <b>Strider</b> (BUT skip the dependencies popup). This tool adds realism to the characters’ movement.
 
 6. Go to Assets\Plugins\AnimationUprising\Strider\Integrations\StriderMxMIntegration then import StriderBipedMxM integration
 
@@ -17,7 +17,7 @@ Click on Unity registry, click +, add package by name).
 
 8. Go to <b>Assets\Plugins\Threepeat\MMCLocomotion\Integrations\Strider_Integration</b> and import.
 
-9. Choose any object in the hierarchy. In the Inspector>Layer, click add layer then setup Layer 10 to be GrounderOnly and 11 to be GrounderIgnore (see below).
+9. Choose any object in the hierarchy. In the Inspector>Layer, click Add Layer, then set up Layer 10 to be GrounderOnly and 11 to be GrounderIgnore (see below).
 
 <p align="left"><img src="images/grounder01.png"/></p>
 
@@ -33,7 +33,7 @@ Click on Unity registry, click +, add package by name).
 
 13. Open the relevant demo scene for your configuration to confirm all advertised functions work as expected before moving on to setting up custom characters and behaviours.
 
-14. Install <b>Dreamteck Splines</b>. This tool allows to move characters along splines.
+14. Install <b>Dreamteck Splines</b>. This tool allows you to move characters along splines.
 
 15. Go to Assets\Plugins\Threepeat\MMCLocomotion\Integrations\DreamteckSplines_Integration and import.
 

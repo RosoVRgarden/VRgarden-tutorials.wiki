@@ -2,11 +2,11 @@
 
 1. Create a new project using the <b>3D URP template</b>.<span class="Apple-converted-space"> </span></p>
 
-2. Import **Monkey.blend + Room.blend**, check that the Generate Lightmap UV is on when you import the monkey and assemble them in the following way;
+2. Import **Monkey.blend + Room.blend**, check that Generate Lightmap UVs is on when you import the monkey, and assemble them in the following way:
 
 <p align="left"><img src="images/monkey01.jpg"/></p>
 
-3. This scene is completely indoor so you can remove **Directional Light** and in the lighting tab (Window>Rendering>Lighting), also remove the Skybox Material and the Sun Source (if any). In the Environmental Lighting, change Ambient Color to black. When there is no more light in the scene, you can turn ON **the scene lighting** (light bulb in the scene window, next to 2D).
+3. This scene is completely indoors, so you can remove the **Directional Light** and in the lighting tab (Window>Rendering>Lighting), also remove the Skybox Material and the Sun Source (if any). In the Environmental Lighting, change Ambient Color to black. When there is no more light in the scene, you can turn ON **the scene lighting** (light bulb in the scene window, next to 2D).
 
 <p align="left"><img src="images/monkey02.jpg"/></p>
 
@@ -23,12 +23,12 @@
 
 7. Create another **plane** (scale 0.2) and place it on the left wall behind the monkey, then create another **Material** (assets>create>material) that you call Blue. Turn on the Emission and choose a colour close to Blue.
 
-8. Play with in the **Lighting Settings**.
+8. Play with the **Lighting Settings**.
 - Increase the Lightmap size to 512
 - Remove the compression
 - Increase the padding (12) and the resolution (100) if you have any bleeding
 
-9. Add some **Ambient Occlusion** (shadow between two areas
+9. Add some **Ambient Occlusion** (shadows between two areas)
 - Max distance 0.7
 - Indirect Contribution 0.1
 

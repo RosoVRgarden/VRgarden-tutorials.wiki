@@ -1,6 +1,6 @@
 # VRgarden: Unity basics
 
-1. The Scene Gizmo let you know in which direction you are. You can also select your view by clicking Y/X/Z as it might make it easier to place an object. The camera can also switched between **Persp** (perspective) and **Iso** (orthographic) when you click on the words in the gizmo.
+1. The Scene Gizmo shows you which direction you are facing. You can also select your view by clicking Y/X/Z as it might make it easier to place an object. The camera can also be switched between **Persp** (perspective) and **Iso** (orthographic) when you click on the words in the gizmo.
 
 <p align="left"><img src="images/basic02.png"/></p>
 
@@ -8,12 +8,12 @@
 
 <p align="left"><img src="images/basic04.jpg" width=50%></p>
 
-3. Orbit. Hold Alt (Windows) or Option (macOS), and left-click and drag to orbit the Camera around the current pivot point. For a fast orbit, left-click on the mouse and and press WASD in order to move forward / left / right / back. It’s also a good idea to put cubes in your scene as placeholders so you can easily move from one place to another. If you make those cube 1 x 2m, they also can be use.
+3. Orbit. Hold Alt (Windows) or Option (macOS), and left-click and drag to orbit the Camera around the current pivot point. For a fast orbit, left-click on the mouse and press WASD in order to move forward / left / right / back. It’s also a good idea to put cubes in your scene as placeholders so you can easily move from one place to another. If you make those cubes 1 x 2 m, they can also be used.
 
 <p align="left"><img src="images/basic01.png"/></p>
 
-4. Game objects. Grid Snapping / Move by increment. Hold down the CMD (Mac) or Control (PC) keys. 
-	Shift to constrain the movement to the x/y/z direction.
+4. Game objects. Grid Snapping / Move by increment. Hold down the CMD (Mac) or Control (PC) key. 
+	Hold Shift to constrain the movement to the x/y/z direction.
 	Add a plane and a cube to the scene. Hold Control and SHIFT to snap the cube to the plane. Add more cubes so you can easily stack items on top of each other.
 	
 <p align="left"><img src="images/basic05.jpg"/></p>

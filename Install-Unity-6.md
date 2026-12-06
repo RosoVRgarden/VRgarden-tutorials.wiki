@@ -1,9 +1,9 @@
 # VR recipe - Install Unity 6000.3+
 
-1. Download the Unity hub here: https://unity.com/download
+1. Download Unity Hub here: https://unity.com/download
 
 The hub allows you to create a user, manage your projects and install Unity. <br>
-On the course, we will be using version 6000.3.13 this semester. 
+In the course, we will be using version 6000.3.13 this semester. 
 
 <p align="left"><img src="images/unity06_01.png"/></p>
 
@@ -14,7 +14,7 @@ Note: the screenshot is from a Mac where you can choose the Intel or ARM version
 
 <p align="left"><img src="images/unity22_02.jpg"/></p>
 
-3. Once you are signed-in, then you can add a free license (only valid one week).</p>
+3. Once you are signed in, you can add a free license (valid for one week only).</p>
 
 <p align="left"><img src="images/unity22_03.jpg"/></p>
 
@@ -22,7 +22,7 @@ Note: the screenshot is from a Mac where you can choose the Intel or ARM version
 
 <p align="left"><img src="images/unity22_04.jpg"/></p>
 
-5. Get a free personal license (it can be slow, be patient)</p>
+5. Get a free personal license (it can be slow, so be patient).</p>
 
 <p align="left"><img src="images/unity22_05.jpg"/></p>
 

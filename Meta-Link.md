@@ -1,11 +1,11 @@
 # Troubleshooting Meta Horizon Link (Quest Link) on your computer
 
 Most Link problems come from one of 3 things: <br>
-**the graphics settings** or **the cable** or the **the meta software**... (although meta rarely acknowledges this).
+***the graphics settings**, **the cable** or **the Meta software**... (although Meta rarely acknowledges this).
 
 ## 1. Basic troubleshooting
 
-Restart both the headset and computer (it's frustrating but it seems to work best)
+Restart both the headset and the computer (it's frustrating, but it seems to work best).
 
 If it still doesn't work: 
 
@@ -18,7 +18,7 @@ If it still doesn't work:
 - Check whether your GPU maker has reported known issues with its latest driver update.
 - If so, you may need to **roll back** to an earlier driver that works better with Meta Horizon Link. See the GPU maker's website for instructions.
 
-Note: There was an issue with Nvidia driver but it is now resolved. There might still be issues with the 50xx series though. See [[Quest 3 bugs]]
+Note: There was an issue with an Nvidia driver, but it is now resolved. There might still be issues with the 50xx series though. See [[Quest 3 bugs]]
 
 ## 3. Adjust Link graphics preferences
 

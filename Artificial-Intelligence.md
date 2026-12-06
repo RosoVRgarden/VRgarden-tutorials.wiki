@@ -12,7 +12,7 @@
 ## Free Coplay using MCP
 With Unity AI or CoPlay AI, you can use AI from the editor. 
 
-Unity also allows an **MCP (Model Context Protocol)** connexion from outside the editor which are free to use. It’s like a USB port for AI: Claude, ChatGPT, Cursor and others can all plug into the same server. MCP is an open standard that lets an AI assistant use outside software through a common “plug”. Using the free MCP Coplay tools, you can access and control Unity. The software tells the AI “here are the tools you can use”, and then carries out the AI’s requests. In this case, MCP for Unity sits inside Unity and when the AI ask it to read a script, add a component or save the scene, it does that in your Editor.
+Unity also allows an ***MCP (Model Context Protocol)** connection from outside the editor, which is free to use. It’s like a USB port for AI: Claude, ChatGPT, Cursor and others can all plug into the same server. MCP is an open standard that lets an AI assistant use outside software through a common “plug”. Using the free MCP Coplay tools, you can access and control Unity. The software tells the AI “here are the tools you can use”, and then carries out the AI’s requests. In this case, MCP for Unity sits inside Unity and when the AI asks it to read a script, add a component or save the scene, it does that in your Editor.
 
 ## What can the free Coplay using MCP do for you?
 
@@ -27,12 +27,12 @@ Read the Console for errors and fix them. Run editor code directly, for example 
 **Assets and packages**: Import models such as FBX, OBJ and Blender files, and organise assets.
 Install or remove packages (XR Interaction Toolkit, ProBuilder and so on). Generate images, audio or 3D models as placeholders, if that’s enabled in your setup.
 
-**Testing and output**: Enter and leave Play mode, and take screenshots from the scene or game cameras so I can check results visually. Run tests, run the profiler, and start builds.
+**Testing and output**: Enter and leave Play mode, and take screenshots from the scene or game cameras so the AI can check results visually. Run tests, run the profiler, and start builds.
 
 ## Installation
 The MCP requires the installation of an extension inside Unity and in your AI. MCP for Unity runs inside the Unity Editor and carries out the AI's requests (read scripts, add components, save scenes…). It is launched with `uvx`, so [uv](https://docs.astral.sh/uv/) must be installed.
 
-MCP for Unity by Coplay which works well with version Unity 6.3. uv is a free tool made by the company Astral that installs and manages Python and Python packages. It’s written in Rust, which makes it much faster than Python’s usual tools. It does several jobs in one program: You don’t install Python separately: you install uv, and uv downloads and manages Python for you. 
+MCP for Unity by Coplay works well with Unity 6.3. uv is a free tool made by the company Astral that installs and manages Python and Python packages. It’s written in Rust, which makes it much faster than Python’s usual tools. It does several jobs in one program: you don’t install Python separately; you install uv, and uv downloads and manages Python for you. 
 
 1. You need [uv](https://docs.astral.sh/uv/), which handles the Python 3.10+ server. 
 - Open PowerShell (Start menu → type “PowerShell”) and run:<br>
@@ -57,7 +57,7 @@ MCP for Unity by Coplay which works well with version Unity 6.3. uv is a free to
 
 ## Install on Mac
 
-1. Install UV via the Terminal with <br>`brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`.
+1. Install uv via the Terminal with <br>`brew install uv` or `curl -LsSf https://astral.sh/uv/install.sh | sh`.
 
 2. Check if Git is installed via the Terminal:  `git -v`
 
@@ -82,7 +82,7 @@ Tell the AI where the change should happen and how the output should be structur
 _Example: “Provide the full C# script for @CameraControl.cs with the new logic, ensuring all public fields are serialized.”_
 
 ### * Important: always reference assets
-Avoid generalized language. Use file pinning (like the @ symbol) to ensure Coplay is working on the correct scripts, prefabs, or scenes. Example: “Please update the PlayerAttack() function inside @MeleeCombatSystem.cs to…” rather than: “Fix the player’s attack script…”. If AI generates an incorrect or incomplete response, resist the urge to debug it conversationally within the same thread, create a new thread.
+Avoid generalized language. Use file pinning (like the @ symbol) to ensure Coplay is working on the correct scripts, prefabs, or scenes. Example: “Please update the PlayerAttack() function inside @MeleeCombatSystem.cs to…” rather than: “Fix the player’s attack script…”. If AI generates an incorrect or incomplete response, resist the urge to debug it conversationally within the same thread; start a new thread instead.
 
 More [Best Practices](https://docs.coplay.dev/essentials/best-practices)
 

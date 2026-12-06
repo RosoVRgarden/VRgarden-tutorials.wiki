@@ -75,14 +75,14 @@ The images used by your materials. If it is full, the computer has to swap textu
 ## Step 3 – Find the heavy objects
 
 - **Heaviest**: the objects with **5,000 triangles or more**.
-- **Without LOD**: heavy objects that have **no levels of detail**. It's an issue when the object is from 5k triangles and becomes critical from 20k. **Select** them to see where they are.
+- **Without LOD**: heavy objects that have **no levels of detail**. They become an issue from 5k triangles and critical from 20k. **Select** them to see where they are.
 
 Select one of them in the Hierarchy: the Optimiser now shows **the specific model**.
 
 ## Step 4 – Read the model (Level of detail)
 
 - **This model**: how many copies are in the scene and their share of all triangles. *2 copies · 4.7 k triangles (21 % of the scene)* means this model is about a fifth of the scene's work.
-- **Mesh LOD / LOD Group**: the model already has LOD, e.g. 1,296 → 704 → 383 (that's 3 LOD). The further away from the model, the less Unity draws.
+- **Mesh LOD / LOD Group**: the model already has LOD, e.g. 1,296 → 704 → 383 (that's 3 LOD levels). The further away you are from the model, the less Unity draws.
 - **LOD: None**: no levels. Check the [[LOD]] tutorial.
 
 ## Step 5 – Decide with the checklist
@@ -92,7 +92,7 @@ Line **3. LOD need** tells you if the model needs LODs:
 | Triangles per copy | Need |
 |---|---|
 | under 1,000 | not worth it |
-| 1,000 – 5,000 | only if there are many copies such as 10 or more) |
+| 1,000 – 5,000 | only if there are many copies (such as 10 or more) |
 | 5,000 – 20,000 | recommended |
 | over 20,000 | critical |
 

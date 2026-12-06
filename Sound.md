@@ -14,7 +14,7 @@ Go to **Assets>Create>Audio Mixer**</p>
 
 <p align="left"><img src="images/audio01.png"/></p>
 
-4. Import and choose your AudioClip, decide to **Play on Awake** (off if you trigger the sound through programming) and **Loop** the sound. Move **Spatial Blend** to 1 if you want the sound to be 3D. Then, define the **distance** at which the volume is set to the maximum, the min distance. The max distance is how the sound will be heard from the player. The ration of 1/500 suggest by Unity doesn't make much sense. In reality, it will look like 5/10 for a sound that bleeds to the outside or even 10/11 if you want the sound to transition quickly. The **volume rolloff** allows you to see how the volume changes according to the listener (press play to see). Choose a linear change at the beginning (easy) but once you know what you want, you may want to change it to a logarithmic setting which is closer to reality.
+4. Import and choose your AudioClip, decide whether to **Play on Awake** (off if you trigger the sound through programming) and **Loop** the sound. Move **Spatial Blend** to 1 if you want the sound to be 3D. Then define the **distance** within which the volume is at its maximum: the min distance. The max distance is how far from the player the sound can be heard. The ratio of 1/500 suggested by Unity doesn't make much sense. In practice, it will look more like 5/10 for a sound that bleeds to the outside or even 10/11 if you want the sound to transition quickly. The **volume rolloff** allows you to see how the volume changes according to the listener (press play to see). Choose a linear change at the beginning (easy) but once you know what you want, you may want to change it to a logarithmic setting which is closer to reality.
 
 <p align="left"><img src="images/audio04.png"/></p>
 
@@ -26,4 +26,4 @@ Go to **Assets>Create>Audio Mixer**</p>
 
 7. Further tutorials on [Audiosource](https://www.youtube.com/watch?v=QHfLHLemnk0) and [Audio Spatialization](https://www.youtube.com/watch?v=qzHpkGtcUM0)
 
-8. Audio source is a relatively easy way to setup some sounds in your scene to improve immersion. There are other assets available that will allow you to work more precisely with space such as [Audiobounce](https://assetstore.unity.com/packages/tools/audio/audiobounce-265785). See a [tutorial](https://www.youtube.com/watch?v=Avqa49j_FKQ).
+8. Audio source is a relatively easy way to set up some sounds in your scene to improve immersion. There are other assets available that will allow you to work more precisely with space, such as [Audiobounce](https://assetstore.unity.com/packages/tools/audio/audiobounce-265785). See a [tutorial](https://www.youtube.com/watch?v=Avqa49j_FKQ).

@@ -1,13 +1,13 @@
 # VRgarden tutorials: CC4 Unity Animation
 # Applying animations 
 
-We use the Reallusion Character Creator to make characters, [choose a character](https://rosovrgarden.github.io/vrgarden/VRgarden_Reallusion.html), dress them up and [export them to Unity](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/Character-Controller-4). In Unity, install the CC/iCloud Unity Tools 2.x.x and once your character is setup, import the VRgarden Animation folder (in the common folder) and choose an [animation](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html).
+We use the Reallusion Character Creator to make characters, [choose a character](https://rosovrgarden.github.io/vrgarden/VRgarden_Reallusion.html), dress them up and [export them to Unity](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/Character-Controller-4). In Unity, install the CC/iC Unity Tools 2.x.x and, once your character is set up, import the VRgarden Animation folder (in the common folder) and choose an [animation](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html).
 
 <b>Part I - Create a Timeline</b></p>
 
-1. Open the timeline tab (assets > create > timeline))
+1. Open the timeline tab (assets > create > timeline)
 
-2. Select the CC4 character in the hierarchy then click **CREATE**, to automatically add a Director component and a Timeline Asset in your character. You will need to name it, usually name+Timeline is fine. 
+2. Select the CC4 character in the hierarchy then click **CREATE**, to automatically add a Director component and a Timeline Asset to your character. You will need to name it, usually name+Timeline is fine. 
 
 3. In the timeline, click the + button and select animation track. Then drag the character from the hierarchy to the animation track. 
 
@@ -15,31 +15,31 @@ We use the Reallusion Character Creator to make characters, [choose a character]
 
 4. Import the VRgarden Animations folder from the common folder. 
 
-5. Choose Tool > Animation > **Animation Browser** to select the animation you want. I currently have the following [animations packs](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html): Kawai Animation, MC collection (MC Seated, MC Great and Talk and MC Idles) and cooking animations. See what you are looking for such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ...
+5. Choose Tool > Animation > **Animation Browser** to select the animation you want. I currently have the following [animation packs](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html): Kawai Animation, MC collection (MC Seated, MC Great and Talk and MC Idles) and cooking animations. Look for what you need, such as idle, walk, run, jump, turn, crawling, swimming, sit or sleep, ...
 
 <p align="left"><img src="images/animation01.jpg" width="60%"></p> 
 
-5. Drag the animation in the timeline.
+6. Drag the animation into the timeline.
 
-6. Test the combination of animations by clicking the play button in the timeline. If two animations don't match, drag the last one on top of the first one and timeline will make it smoother.
+7. Test the combination of animations by clicking the play button in the timeline. If two animations don't match, drag the second one so that it overlaps the first one, and the timeline will make the transition smoother.
 
 <p align="left"><img src="images/femalasian07.png"></p>
 
-7. When you play the clips, the character might not be in the right place. You will need to offset the position. You can do it manually by selecting the clip and changing the offset. 
+8. When you play the clips, the character might not be in the right place. You will need to offset the position. You can do it manually by selecting the clip and changing the offset. 
 
 <p align="left"><img src="images/femalasian04.png" width="60%"></p>
 
-Or or you can use a tool that I have made to help you place the clips wherever you need it. The tool is in tool menu > animation. Select your character then select the **Timeline Asset tool**. Then choose if you want the offset to work on one clip or all the clips. 
+Or you can use a tool that I have made to help you place the clips wherever you need them. The tool is in the Tool menu > Animation. Select your character then select the **Timeline Asset tool**. Then choose if you want the offset to work on one clip or all the clips. 
 
 <p align="left"><img src="images/femalasian05.png" width="60%"></p>
 
-In the scene, use the orange circle to show you where you want the character then press **SHIFT** and click on the desired position to confirm the offset position. 
+In the scene, use the orange circle to show where you want the character, then press **SHIFT** and click on the desired position to confirm the offset position. 
 
 <p align="left"><img src="images/animation02.jpg" width="60%"></p>
 
 ## Other tools
 
-Animations can be costly, it is wise to start and stop them only when you need them. Choose Tool > Animation and use the **Timeline Trigger Zone** to start the animation by having the VR triggering a collider. Once triggered, the timeline animation will play one or many times then freeze, it can also be used to start any type of animations or stop a timeline animation. 
+Animations can be costly, so it is wise to start and stop them only when you need them. Choose Tool > Animation and use the **Timeline Trigger Zone** to start the animation by having the VR player trigger a collider. Once triggered, the timeline animation will play once or several times and then freeze. It can also be used to start any type of animation or stop a timeline animation. 
 
 <p align="left"><img src="images/animation03.jpg" width="60%"></p>
 

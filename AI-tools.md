@@ -1,4 +1,4 @@
-There are two types of AI tools. The first uses MCP to connect between an AI client (such as Claude, ChatGPT, ...) and a 3D software (such as Blender and Rhino) and the other kind are online AI 3D model generator. There are useful to create 3D models based on images (average quality) or your own plans (possibly better). 
+There are two types of AI tools. The first uses MCP to connect an AI client (such as Claude, ChatGPT, ...) to 3D software (such as Blender or Rhino), and the second are online AI 3D model generators. These are useful for creating 3D models based on images (average quality) or your own plans (possibly better). 
 
 ## MCP 3D
 
@@ -7,4 +7,4 @@ There are two types of AI tools. The first uses MCP to connect between an AI cli
 [Latest release](https://github.com/mcneel/RhinoAI/releases/)<p>
 
 ## AI 3D model generator
-[Tripo](https://www.tripo3d.ai) can work from an image and can create models, texture and animation. It offers a convenient bridge between the web and your 3D software such as blender but also game engines: see [tripo bridge for unity](https://www.tripo3d.ai/blog/tripo-dcc-bridge-for-unity)
+[Tripo](https://www.tripo3d.ai) can work from an image and can create models, textures and animations. It offers a convenient bridge between the web and your 3D software, such as Blender, and also game engines: see [Tripo bridge for Unity](https://www.tripo3d.ai/blog/tripo-dcc-bridge-for-unity)

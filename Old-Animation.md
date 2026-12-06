@@ -1,4 +1,4 @@
-Here are some old animations tutorials
+Here are some old animation tutorials:
 
 * [[Mixamo]]
 * [[Mixamo2]]

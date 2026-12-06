@@ -17,7 +17,7 @@ micro USB for transferring files, a port for an optional remote, a line out for 
 
 ### Monitoring and levels
 
-Always listen on headphones. Buzzing or hum from cables or batteries won't show up on the meters, and you usually find it only when it's too late. Peaks should land between −12 and −6 dB on the screen. Each input has its own gain knob, and the X/Y mic has one too. Watch the indicator on the screen so the recorder doesn't die mid-take.
+Always listen on headphones. Buzzing or hum from cables or batteries won't show up on the meters, and you usually find it only when it's too late. Peaks should land between −12 and −6 dB on the screen. Each input has its own gain knob, and the X/Y mic has one too. Watch the battery indicator on the screen so the recorder doesn't die mid-take.
 
 ### Microphone and tracks
 
@@ -32,7 +32,7 @@ Phantom power (the lightning-bolt icon): condenser mics need it. If a mic is plu
 
 **Recording**: press Record and the timecode starts running. Play/Pause pauses and resumes. Stop saves the take to Folder 1, and each take becomes a separate file.
 **Playback**: use Play and the track forward/back buttons. Other files are under Menu → Folder.
-**Transferring files:** power the recorder off, eject the SD card and put it in your computer, this is faster than using USB to transfer.
+**Transferring files:** power the recorder off, eject the SD card and put it in your computer; this is faster than using USB to transfer.
 
 <https://www.youtube.com/watch?v=_sFfOgsStzE>
 

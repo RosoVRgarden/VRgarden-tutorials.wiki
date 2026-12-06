@@ -33,7 +33,7 @@ If a tag is not in the list: **Tag › Add Tag… › +**, type it in lower case
 1. Drag your boat model (FBX) into the scene. Name the root object, e.g. `My Boat`.
 2. Put it on the water: the bottom of the hull slightly **below** the water surface.
 3. Turn it so the **bow points along the blue Z arrow** of the root (the direction it will move).
-4. Leave it **not Static**: the boat moves. It gets its light from the **Light Probes**.
+4. Do **not** make it **Static**: the boat moves. It gets its light from the **Light Probes**.
 
 ### 2. Add the component and the tag
 1. On the root: **Add Component › Rowing Boat**.

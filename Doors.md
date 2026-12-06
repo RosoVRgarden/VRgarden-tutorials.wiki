@@ -33,7 +33,7 @@ The door leaf must be a **separate object** (not one mesh with the frame), with 
 1. Drag your door model into the scene. Name the root object, e.g. `My Door`.
 2. Select the door leaf. Press **W** and check the move tool: it must sit on the hinge edge.
 4. Give the leaf a **Box Collider** (not a trigger), so the player can't walk through the closed door.
-5. Leave the leaf **not Static**: it moves. Tick **Static** on the frame and the wall.
+5. Do **not** make the leaf **Static**: it moves. Tick **Static** on the frame and the wall.
 
 ### 2. Animate the opening
 

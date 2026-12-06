@@ -1,6 +1,6 @@
 # VR recipe 1: OpenXR Setup in Unity 6.0.
 
-1. Launch the Unity hub and install the latest Unity 6000.2.10+ (LTS).</p>
+1. Launch Unity Hub and install the latest Unity 6000.2.10+ (LTS).</p>
 
 <p align="left"><img src="images/recipe1601.png"/></p>
 
@@ -8,15 +8,15 @@
 
 <p align="left"><img src="images/recipe1602.png"/></p>
 
-3. Go to the window menu &gt; choose package manager, make sure that you are in the Unity Registry (Unity’s extensions) and type XR in the search window. You will need to install 3 things: the XR Plugin Management / OpenXR and XR Interaction Toolkit (XRI Toolkit). You will get some warnings, about the input system, click YES and Unity will restart.
+3. Go to the Window menu &gt; Package Manager, make sure that you are in the Unity Registry (Unity’s extensions) and type XR in the search window. You will need to install 3 things: XR Plugin Management, OpenXR and the XR Interaction Toolkit (XRI Toolkit). You will get some warnings about the input system; click YES and Unity will restart.
 
 <p align="left"><img src="images/recipe1603.png"/></p>
 
-4. In the Interaction Toolkit, make sure to import the the **Starter Assets**. Once you install them, locate them in your project (Assets &gt; XR Interaction Toolkit &gt; 3.X.X &gt; Starter Assets). The image below uses version 3.0.7.
+4. In the Interaction Toolkit, make sure to import the **Starter Assets**. Once you install them, locate them in your project (Assets &gt; XR Interaction Toolkit &gt; 3.X.X &gt; Starter Assets). The image below uses version 3.0.7.
 
 <p align="left"><img src="images/recipe1604.png"/></p>
 
-5. Setup OpenXR, go to the Edit menu &gt; Project Settings. OpenXR is Unity system that handles VR and AR. In the XR Plug-in Management, select OpenXR, use Single Pass (more efficient) and add controller profiles. Click + and select <b>HTC Vive Controller</b> and + again to add the <b>Oculus Touch Controller</b> for dual compatibility across the systems.
+5. To set up OpenXR, go to the Edit menu &gt; Project Settings. OpenXR is the system that handles VR and AR in Unity. In the XR Plug-in Management, select OpenXR, use Single Pass (more efficient) and add controller profiles. Click + and select <b>HTC Vive Controller</b> and + again to add the <b>Oculus Touch Controller</b> for dual compatibility across the systems.
 
 <p align="left"><img src="images/recipe1605.png"/></p>
 
@@ -24,15 +24,15 @@
 
 <p align="left"><img src="images/recipe1606.png" width=400></p>
 
-7. You can create this on your own by going to the GameObject > XR and select XR Origin (VR). 
+7. You can create this on your own by going to GameObject > XR and selecting XR Origin (VR). 
 
 <p align="left"><img src="images/recipe1607.png" width=400></p>
 
-8. The **XR Origin** has information about the height of the user (Tracking Origin Mode but can also be changed in the Camera Y Offset). It's also where you add a **Character Controller** so you can interact with the ground and walls (change the Radius to make yourself thinner, for example).
+8. The **XR Origin** has information about the height of the user (Tracking Origin Mode, though it can also be changed in the Camera Y Offset). It's also where you add a **Character Controller** so you can interact with the ground and walls (change the Radius to make yourself thinner, for example).
 	
 <p align="left"><img src="images/recipe1610.png" width=400></p>
 
-9. **XR Origin** also holds the **Input Action Manager**, click + then add the **XRI Default Input Action**. You can then click on the play action on top of the Unity window and test if everything works.
+9. The **XR Origin** also holds the **Input Action Manager**: click + then add the **XRI Default Input Action**. You can then click the Play button at the top of the Unity window and test if everything works.
 
 <p align="left"><img src="images/recipe1609.png" width=400></p>
 

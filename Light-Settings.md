@@ -22,7 +22,7 @@ Controls how baked lighting works with dynamic objects.
 
 ## Lightmapping Settings
 
-The important settings are a direct samples, indirect samples, environmental samples, bounces (min-max).
+The important settings are direct samples, indirect samples, environment samples and bounces (min–max).
 
 **1. Direct Samples**
 
@@ -42,7 +42,7 @@ Number of rays used to compute bounced light (Low = noisy / High = smooth)
 **3. Environment Samples**
 
 Used for sampling the skybox/environment lighting. Higher values reduce noise.
-Typical values 32–128.
+Typical values: 32–128.
 
 **4. Bounces**
 
@@ -76,7 +76,7 @@ Common values:
 Adds per-vertex or per-texel AO to the lightmap. AO in the lightmap adds depth but can be overdone easily.
 
 	•	Factor = AO intensity
-	•	ax distance = range of AO shadowing
+	•	Max distance = range of AO shadowing
 
 **4. Compression**
 
@@ -94,7 +94,7 @@ Baked (lightmap):
 - Soft shadows
 - Occlusion
 - Emissive light
--Static light contributions
+- Static light contributions
 
 Real time:
 - Moving lights
@@ -103,7 +103,7 @@ Real time:
 
 ## Rendering Paths
 
-In URP, there are different **rendering paths** that you can change in ****Assets>Settings>URP-HighFidelity-Renderer****. The MSAA (anti-aliasing) is quite important in VR, so don't forget to turn it on in ****Assets>Settings>URP-HighFidelity****. The main difference between Forward and Forward+ is the number of lights, try to bake them.
+In URP, there are different **rendering paths** that you can change in **Assets>Settings>URP-HighFidelity-Renderer**. The MSAA (anti-aliasing) is quite important in VR, so don't forget to turn it on in **Assets>Settings>URP-HighFidelity**. The main difference between Forward and Forward+ is the number of lights; try to bake them.
 
 | Rendering path | Best for | Lights | MSAA | Transparency | VR friendly | Cost |
 |----------------|----------|--------|------|--------------|-------------|------|

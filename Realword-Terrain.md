@@ -1,6 +1,6 @@
 # VRgarden tutorials: Real World Terrain + Gaia Stampers + Digger
 
-This tutorial teaches you a series of Unity assets and how to combine them so you can use satellite image to get a snapshot of your site, then transfert the result into a terrain assets so you can edit the site and finally learn how to dig into that site. You can use the tutorial partially or in its totality. 
+This tutorial teaches you a series of Unity assets and how to combine them so you can use satellite images to get a snapshot of your site, then transfer the result into a terrain asset so you can edit the site and finally learn how to dig into that site. You can use the tutorial partially or in its totality. 
 
 1. Install the [Real World Terrain Helper](https://assetstore.unity.com/packages/tools/terrain/real-world-terrain-8752) + [Gaia Pro](https://assetstore.unity.com/packages/tools/terrain/gaia-pro-2023-terrain-scene-generator-263149) from the Package Manager
 
@@ -22,9 +22,9 @@ This tutorial teaches you a series of Unity assets and how to combine them so yo
 
 <p align="left"><img src="images/realworld04.jpg"/></p>
 
-7. Back to Unity, click ‘Insert the coordinates form the clipboard’</p>
+7. Back in Unity, click ‘Insert the coordinates from the clipboard’</p>
 
-8. In Terrain, you can choose **Terrain** as a result if you want to use directly. You can generate buildings, rivers, trees and grass but they are not great. Click **Textures** to get images of the area. Add the options you require at the bottom. Choose your elevation provider.
+8. In Terrain, you can choose **Terrain** as a result if you want to use it directly. You can generate buildings, rivers, trees and grass but they are not great. Click **Textures** to get images of the area. Add the options you require at the bottom. Choose your elevation provider.
 
 
 |Elevation Provider|Resolution|Price|
@@ -53,14 +53,14 @@ In the Gaia Tools, select the <b>Stamper.</b> If the area is too flat, you can c
 
 11. Click on the Manager (button above the scene). You will need to
 - click Upgrade Gaia to Universal Pipeline (URP). Say yes to all the questions asked.
-- click to Install Shaders (accelerate realtime operation).
+- click Install Shaders (to accelerate real-time operations).
 - no need to install XR, as we use our own XR solution.
 
-12. In order to apply some textures, click Advanced, then Gaia Tools and click on Add Biome. If you have a mountain, click Add Biome, next to Alpine Meadow for example. You terrain will now have some textures. Close Gaia manager.
+12. In order to apply some textures, click Advanced, then Gaia Tools and click on Add Biome. If you have a mountain, click Add Biome, next to Alpine Meadow for example. Your terrain will now have some textures. Close the Gaia Manager.
 
 <p align="left"><img src="images/realworld09.jpg"/></p>
 
-13. In the hierarchy, under Gaia Tools, you will see the Alpine Meadow biome. Select the Spawners that you need (village, stone, mushrooms, trees, bushes, flowers, grass, …). All but the village is good, you can deselect the Village.
+13. In the hierarchy, under Gaia Tools, you will see the Alpine Meadow biome. Select the Spawners that you need (village, stone, mushrooms, trees, bushes, flowers, grass, …). All but the village are useful; you can deselect the Village.
 
 <p align="left"><img src="images/realworld10.jpg"/></p>
 
@@ -68,24 +68,24 @@ In the Gaia Tools, select the <b>Stamper.</b> If the area is too flat, you can c
 
 15. Then click <b>Create Runtime</b> in order to have moving water, clouds, wind, …. You can change the runtime for a different time of the day in the manager. See [Stamper Introduction](https://canopy.procedural-worlds.com/library/tools/gaia-pro-2021/written-articles/creating_your_world/2-stamper-introduction-r46/).
 
-16. The scene can be particularly big to move around, you may want to add some navigation cubes or install an extension such as Scene Navigator from the package manager to record key positions.
+16. The scene can be particularly big to move around in, so you may want to add some navigation cubes or install an extension such as Scene Navigator from the package manager to record key positions.
 
-17. To create some digging in the mountain, use the [Digger Pro asset](https://assetstore.unity.com/packages/tools/terrain/digger-pro-voxel-enhanced-terrains-149753). Install Digger Pro from the Assets in the package manager and make sure that Mathematica and Burst are to the latest version in Unity Registry.
+17. To create some digging in the mountain, use the [Digger Pro asset](https://assetstore.unity.com/packages/tools/terrain/digger-pro-voxel-enhanced-terrains-149753). Install Digger Pro from the Assets in the package manager and make sure that Mathematics and Burst are updated to the latest version in Unity Registry.
 
-18. To use the Digger Pro, go to the new Tools menu, select Digger &gt; Setup Terrains.
+18. To use Digger Pro, go to the new Tools menu, select Digger &gt; Setup Terrains.
 
 <p align="left"><img src="images/realworld11.jpg"/></p>
 
-19. Then go to Digger Master (Hierarchy), pick up one of the material and and you can start digging. After digging, you can change the appearance by selecting Paint.
+19. Then go to Digger Master (Hierarchy), pick one of the materials and you can start digging. After digging, you can change the appearance by selecting Paint.
 
 <p align="left"><img src="images/realworld12.jpg"/></p>
 
-20. The plugin will require that you turn off the Contribute Global Illumination. It’s in the Terrain setting:
+20. The plugin will require that you turn off Contribute Global Illumination. It’s in the Terrain settings:
 
 <p align="left"><img src="images/realworld13.jpg"/></p>
 
 21. Start digging.
-22. More information on the [Digger Pro manual](https://ofux.github.io/Digger-Documentation/)
+22. More information in the [Digger Pro manual](https://ofux.github.io/Digger-Documentation/)
 
 <p align="left"><img src="images/realworld14.jpg"/></p>
 

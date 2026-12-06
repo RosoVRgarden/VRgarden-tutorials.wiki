@@ -36,7 +36,7 @@ Here are the manuals of some of the Unity assets available on the VRgarden compu
 
 ## Nature
 
-- [BEAST - advanced tesselation](https://amazing-assets.gitbook.io/beast-advanced-tessellation-shader)
+- [BEAST - advanced tessellation](https://amazing-assets.gitbook.io/beast-advanced-tessellation-shader)
 - [Brute Force Grass Shader](https://www.bruteforcegame.com/grass-gettingstarted)
 - [Crest Ocean System URP](https://crest.readthedocs.io/en/stable/)
 - [Digger - terrain caves & overhangs](https://github.com/ofux/Digger-Documentation)
@@ -99,7 +99,7 @@ Here are the manuals of some of the Unity assets available on the VRgarden compu
 - [OpenXR VR Motion Capture Animation Tool - R1Tools](https://docs.google.com/document/d/e/2PACX-1vQgq-jeMNXkLHZokAw1qOza8tetwmRDiebnfHgDgWF_wv1Gv6i1VBgMnNXYdR_0WSYCOB7Bjq6P7wnq/pub)
 - [PDollar Point-Cloud Gesture Recognizer](https://github.com/DaVikingCode/PDollar-Unity)
 - [Voxel Play 4](https://kronnect.com/docs/voxel-play-4/)
-- [VR builder](https://mindport-gmbh.github.io/VR-Builder-Documentation/index.html)
+- [VR Builder](https://mindport-gmbh.github.io/VR-Builder-Documentation/index.html)
 - [VR Physics Player Controller (Hexabody VR)](https://cloudwalker2020.github.io/HurricaneVR-Docs/manual/hexabody/hexabody.html)
 
 ## Finishing

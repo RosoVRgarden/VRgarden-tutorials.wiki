@@ -2,10 +2,10 @@
 
 1. You can either install through the procedure explained in the [[MotionMatching Install]] or use the installer in the common folder. 
 
-2. One of the easiest way to use MotionMatching is to create a spline so the character follows your direction but also adapt the animation on the type of terrain. Open the scene: MMLCCore_ExampleScene_Splines and test the available splines (SplinePurple, SplineGreen or SplineYellow for example)
+2. One of the easiest ways to use MotionMatching is to create a spline so the character follows your direction and also adapts the animation to the type of terrain. Open the scene: MMLCCore_ExampleScene_Splines and test the available splines (SplinePurple, SplineGreen or SplineYellow for example)
 
 3. Click on PlayerCharacter > NG Character. 
-Double click on NGInputScheme_SplineCinematic1 and choose a spline that you drag into **Wanted Spline**. See [tutorial](https://www.youtube.com/results?search_query=MMLC+Dreamteck+Splines) for complete information. 
+Double-click on NGInputScheme_SplineCinematic1 and choose a spline that you drag into **Wanted Spline**. See [tutorial](https://www.youtube.com/results?search_query=MMLC+Dreamteck+Splines) for complete information. 
 
 <p align="left"><img src="images/spline01.jpg" width="50%"></p>
 
@@ -13,7 +13,7 @@ If you can't find it, NGInputScheme_SplineCinematic1 is in Assets › Plugins > 
 
 <p align="left"><img src="images/spline02.jpg" width="50%"></p>
 
-4. Create your own spline, go to **GameObject>3D Object>Spline Computer** 
+4. To create your own spline, go to **GameObject>3D Object>Spline Computer** 
 
 <p align="left"><img src="images/spline03.jpg" width="50%"></p>
 
@@ -21,10 +21,10 @@ If you can't find it, NGInputScheme_SplineCinematic1 is in Assets › Plugins > 
 
 <p align="left"><img src="images/spline04.jpg" width=50%></p>
 
-6. Once you have drawn your spline, drag it into the **Wanted Spline** to test. You may get a bug such as Type Unmatched which means that the spline is not recognised by the NGInputScheme. It's not correct and it's not quite clear yet where the issue orignates. I suggest restarting or re-installing the Dreamteck Spline for the moment. 
+6. Once you have drawn your spline, drag it into the **Wanted Spline** to test. You may get an error such as Type Unmatched, which means that the spline is not recognised by the NGInputScheme. It's not correct, and it's not yet clear where the issue originates. I suggest restarting or reinstalling Dreamteck Splines for the moment. 
 
 7. Test your animation to see if it works as expected. 
 
-8. If you need your animation to loop, there are no options in the PlayerCharacter, it has to be done in the spline. Select your spline and look for the **Triggers option**. Add a trigger then click on +. Drag the PlayerCharacer in the target box then select Runtime Only and choose the **MMCSplineHelperUtility.RestartSpline** script. At the end of the spline, the script will restart the spline for you.
+8. If you need your animation to loop, there is no option in the PlayerCharacter; it has to be done in the spline. Select your spline and look for the **Triggers option**. Add a trigger then click on +. Drag the PlayerCharacter into the target box then select Runtime Only and choose the **MMCSplineHelperUtility.RestartSpline** script. At the end of the spline, the script will restart the spline for you.
 
 <p align="left"><img src="images/spline05.jpg" width=80%></p>

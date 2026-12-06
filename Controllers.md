@@ -1,6 +1,6 @@
 # VRgarden tutorials: VR Interaction with Controllers
 
-There are many ways of doing interaction with objects and the easiest is through the Direct Interactor (hand) and the Interactable (object) through the event system (select, hover, …). Sometimes, you want to use the VR controller to do a specific interaction. It’s not recommended as it is confusing for the user who doesn't see the controller. The immersive interaction (diegetic) and the controller interaction (non diegetic - the controllers are not in the scene, they are outside) are not the same. However, for expert users using professional applications, it can be useful. Here are some information about the names of the controllers parts and how they can be used in Unity with minimal programming.
+There are many ways of interacting with objects, and the easiest is through the Direct Interactor (hand) and the Interactable (object), using the event system (select, hover, …). Sometimes, you want to use the VR controller to do a specific interaction. It’s not recommended as it is confusing for the user who doesn't see the controller. The immersive interaction (diegetic) and the controller interaction (non-diegetic - the controllers are not in the scene, they are outside) are not the same. However, for expert users using professional applications, it can be useful. Here is some information about the names of the controller parts and how they can be used in Unity with minimal programming.
 
 ## Features
 
@@ -15,7 +15,7 @@ There are many ways of doing interaction with objects and the easiest is through
 | primary2DAxisClick | Button | Trackpad-Press | Joystick-Press | Scale Toggle |
 | primary2DAxisTouch | Axis | Trackpad-Touch | Joystick-Touch | Move |
 
-<p class="p6"><i>Note: I stands for XRI Interaction and L is stands for XRI Locomotion</i></p>
+<p class="p6"><i>Note: I stands for XRI Interaction and L stands for XRI Locomotion</i></p>
 
 <p align="left"><img src="images/interaction01.jpg"/>
 <img src="images/interaction02.png"/></p>
@@ -107,7 +107,7 @@ There are many ways of doing interaction with objects and the easiest is through
 
 By default <b>Activate is the trigger</b> (bottom) and <b>Select is the grip button </b>(side) but it can be changed.
 
-Activate value and Select value gives more than true/false states, they give values. Here is a list of the all choices you have under Interaction. Scale Toggle, for example, is the primary2DAxis click.
+Activate value and Select value give more than true/false states: they give values. Here is a list of all the choices you have under Interaction. Scale Toggle, for example, is the primary2DAxis click.
 
 <p align="left"><img src="images/interaction05.jpg"/></p>
 
@@ -127,7 +127,7 @@ Activate value and Select value gives more than true/false states, they give val
         <p class="p4">Controller</p>
       </td>
       <td valign="top" class="td2">
-        <p class="p4">A component that turns XR controller input such as a button press into interaction events like hover, or select. Also provides a way to show controller models and send haptic feedback to the controller.</p>
+        <p class="p4">A component that turns XR controller input such as a button press into interaction events like hover or select. Also provides a way to show controller models and send haptic feedback to the controller.</p>
       </td>
     </tr>
     <tr>
@@ -183,7 +183,7 @@ Activate value and Select value gives more than true/false states, they give val
         <p class="p4">Haptic</p>
       </td>
       <td valign="middle" class="td2">
-        <p class="p4">Sensory or visual stimuli that is sent to the user to give feedback for interaction.</p>
+        <p class="p4">Sensory or visual stimuli that are sent to the user to give feedback for interaction.</p>
       </td>
     </tr>
   </tbody>

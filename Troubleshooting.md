@@ -2,7 +2,7 @@
 
 Kristijonas_unity, a former Unity employee, wrote a [troubleshooting guide](https://discussions.unity.com/t/lightmapping-troubleshooting-guide/895352) to help developers get the most out of Baked Global Illumination (GI) in the Unity Editor. He explains some of the most common lightmapping problems and their solutions, with images and links to the relevant pages of the [Unity Manual](https://docs.unity3d.com/Manual/index.html).
 
-Based on this guide, I have built two tools, the first check your Lighting setting, open **Tools › VRgarden › Lighting Check** to find most of these problems automatically and the second checks an imported FBX, select it and open **Tools › VRgarden › Model Lightmap Check** or right-click the FBX › VRgarden › Check Model for Lightmapping.
+Based on this guide, I have built two tools. The first checks your lighting settings: open **Tools › VRgarden › Lighting Check** to find most of these problems automatically. The second checks an imported FBX: select it and open **Tools › VRgarden › Model Lightmap Check** or right-click the FBX › VRgarden › Check Model for Lightmapping.
 
 ## Where to find things
 

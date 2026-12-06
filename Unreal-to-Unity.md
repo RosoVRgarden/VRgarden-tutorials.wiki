@@ -18,15 +18,15 @@ Decide on your Unity render pipeline (Built-in, URP or HDRP) before you export, 
 
 1. Open a new Unreal project, using blank and C++.
 2. Import the level you want to export to Unity.
-3. Note whether the level has a landscape or foliage, it needs extra preparation for them (see Step 4 and 5). Later you'll run the plugin's **ConvertLandscapesToStaticMeshes** option there. This keeps the terrain's materials and textures. If it has foliage, either convert the instances to static mesh actors.
+3. Note whether the level has a landscape or foliage; these need extra preparation (see Steps 4 and 5). If it has a landscape, you'll later run the plugin's **ConvertLandscapesToStaticMeshes** option, which keeps the terrain's materials and textures. If it has foliage, either convert the instances to static mesh actors or keep them as instances.
 
 ## Step 2: Install the plugin (video 2:25)
 
-Install the plugin through the Package Manager in Unity. Go to the Project tab, find the Assets folder and the UnrealToUnity folder. Right click on **UnrealToUnity_With_Binaries** and Reveal in Finder. Unzip and use the plugin build that matches your exact engine version. The 5.8.1 version of the plugin works in Unreal 5.8.4. 
+Install the plugin through the Package Manager in Unity. Go to the Project tab, find the Assets folder and the UnrealToUnity folder. Right-click on **UnrealToUnity_With_Binaries** and choose Reveal in Finder. Unzip and use the plugin build that matches your exact engine version. The 5.8.1 version of the plugin works in Unreal 5.8.4. 
 
 <p align="left"><img src="images/unityplugin.jpg" width=50%></p>
 
-Copy the plugin into the Unreal project, the project is in **/User/Documents/Unreal Projects/**
+Copy the plugin into the Unreal project; the project is in **/User/Documents/Unreal Projects/**
 
 <p align="left"><img src="images/ueplugin.jpg" width=50%></p>
 
@@ -34,7 +34,7 @@ Note: The Mac folder in the Binaries and Intermediate will be created in Step 3.
 
 ## Step 3: Open the project with the plugin enabled (video 3:30)
 
-1. Open the project. If you installed into the project's `Plugins` folder. The editor will ask to rebuild modules: Missing Towards Unity Modules. Click **Yes**. On a Mac, this needs a working Xcode (see [[Installing Unreal Engine on a Mac]]) or it will be failing. 
+1. Open the project. If you installed it into the project's `Plugins` folder, the editor will ask to rebuild modules: Missing Towards Unity Modules. Click **Yes**. On a Mac, this needs a working Xcode (see [[Installing Unreal Engine on a Mac]]) or it will fail. 
 
 <p align="left"><img src="images/compilation.jpg" width=50%></p>
 
@@ -56,11 +56,11 @@ Note: The Mac folder in the Binaries and Intermediate will be created in Step 3.
 
 ## Step 5: Open the exported project in Unity (video 6:02)
 
-1. In Unity Hub, click **Add → Add project from disk** and choose the Unity project called UnrealToUnity located in Users/Shared/ folder. All the exports will be there from now on. When you do a new install of Unreal, you may need to delete it though.
+1. In Unity Hub, click **Add → Add project from disk** and choose the Unity project called UnrealToUnity located in the Users/Shared/ folder. All the exports will be there from now on. When you do a new install of Unreal, you may need to delete it though.
 2. Wait for the first import. It compiles shaders and imports every FBX, so it can take a while.
 3. Open the scene the exporter created and check it in Play mode.
 4. If you used the experimental terrain export, run **UnrealToUnity → ImportTerrainHeightmapAndGrass**. If you kept foliage as instances, run **UnrealToUnity → MoveTreeDataToTerrain**.
-5. Expect some clean-up. Directional light might be missing, light intensities will be off, materials won't match Unreal exactly, so adjust post-processing as well.
+5. Expect some clean-up. The directional light might be missing, light intensities will be off and materials won't match Unreal exactly; adjust post-processing as well.
 
 ## Workflows by asset type
 

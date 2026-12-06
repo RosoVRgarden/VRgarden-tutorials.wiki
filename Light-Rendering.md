@@ -1,6 +1,6 @@
 # Unity Rendering Paths: Forward, Forward+, and Deferred
 
-Forward, Forward+, and Deferred are different rendering paths. You find them in **Assets > Settings > PC_Renderer**. They mainly decide how lights are calculated and how much lighting complexity your scene can handle. For VR, it is usually better to start with Forward or Forward+ so I recommend using Forward+ and use Deferred only for complex, mostly opaque, light-heavy desktop scenes. The VRGarden template is already set to Forward+. Deferred should usually be avoided unless you are targeting powerful PC VR and have a strong reason, such as many dynamic lights in an indoor architectural scene.
+Forward, Forward+, and Deferred are different rendering paths. You find them in **Assets > Settings > PC_Renderer**. They mainly decide how lights are calculated and how much lighting complexity your scene can handle. For VR, it is usually better to start with Forward or Forward+ so I recommend using Forward+ and using Deferred only for complex, mostly opaque, light-heavy desktop scenes. The VRGarden template is already set to Forward+. Deferred should usually be avoided unless you are targeting powerful PC VR and have a strong reason, such as many dynamic lights in an indoor architectural scene.
 
 | Situation | |
 |---|---|
@@ -29,8 +29,6 @@ Object → material/shader → lights → final pixels
 | Many lights become expensive | Each object may need to calculate several lights. |
 | Light limits | In URP, standard Forward has limits on how many additional lights affect each object. |
 | Less efficient for complex indoor lighting | Many point lights or spotlights can become costly. |
-
-### 
 
 ## Forward+ Rendering
 

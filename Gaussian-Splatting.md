@@ -2,15 +2,15 @@ Gaussian Splatting is a new approach for creating photorealistic 3D scenes. Rath
 
 If you want to learn the basics, I recommend watching the following video: [How Gaussian Splatting is Changing 3D](https://www.youtube.com/watch?v=2Vx0pn9s1R4).
 
-In order to use Gaussian Splatting in Unity, either use an asset to manage Gaussian Splats or install a free version. [Splatbridge-3d-gaussian-splatting]( https://assetstore.unity.com/packages/tools/utilities/splatbridge-3d-gaussian-splatting-import-stream-play-real-world--392164?srsltid=AYCX9vKOvXmJgtw9PPF1hIS-LQnXv3IM0Hqe6wdYKqpYv1xNXP-D_Hwr) is a payware with many options. Check the [videos](https://www.youtube.com/@straycats1797)
+In order to use Gaussian Splatting in Unity, either use an asset to manage Gaussian Splats or install a free version. [Splatbridge-3d-gaussian-splatting]( https://assetstore.unity.com/packages/tools/utilities/splatbridge-3d-gaussian-splatting-import-stream-play-real-world--392164?srsltid=AYCX9vKOvXmJgtw9PPF1hIS-LQnXv3IM0Hqe6wdYKqpYv1xNXP-D_Hwr) is a paid asset with many options. Check the [videos](https://www.youtube.com/@straycats1797).
 
-[UnityGaussianSplatting](https://github.com/aras-p/UnityGaussianSplatting) is a freeware that you can download from Github. It's easy, click on code then select Download Zip. Once on your computer, open Unity and open the project GaussianExample-URP in UnityGaussianSplatting >> GaussianExample-URP.
+[UnityGaussianSplatting](https://github.com/aras-p/UnityGaussianSplatting) is a free asset that you can download from GitHub. It's easy: click on Code, then select Download ZIP. Once on your computer, open Unity and open the project GaussianExample-URP in UnityGaussianSplatting >> GaussianExample-URP.
 
 You can open the project in Unity 6.3 (tested).
 
 1. Scan an object or a place using Scaniverse [Scaniverse - iPhone](https://apps.apple.com/us/app/scaniverse-3d-scanner/id1541433223) or [Scaniverse - Android](https://play.google.com/store/apps/details?id=com.nianticlabs.scaniverse)
 
-2. Export using PLY or SPZ format. They both work in Unity but SPZ is much smaller (10 times). 
+2. Export using PLY or SPZ format. Both work in Unity, but SPZ is much smaller (10 times). 
 
 3. In Unity, open the GSTestScene scene.
 
@@ -20,17 +20,17 @@ You can open the project in Unity 6.3 (tested).
 
 5. In the assets, find the GaussianAsset folder and locate your scan (xxxxx scan). 
 
-6. Go to the hierarchy, select GaussianSplats in the GSTestScene scene.
+6. Go to the hierarchy and select GaussianSplats in the GSTestScene scene.
 
 7. Drag your scan to the Asset in the Gaussian Splat Renderer.
 
 Thanks to Aras Pranckevičius for the asset and [Cam Ayres](https://www.youtube.com/watch?v=BtHNZLrPuhs) for the excellent video explaining the procedure.
 
-For virtual reality, also check [Constantin Kleinbeck](https://github.com/ninjamode/Unity-VR-Gaussian-Splatting) experiments based on the UnityGaussianSplatting. I haven't tried it yet but it adds Virtual Reality support and rendering multi-layer to allow more interaction with the splat. Here is a [video](https://www.youtube.com/watch?v=a6B9Ljci6iw) demonstrating his research. 
+For virtual reality, also check [Constantin Kleinbeck](https://github.com/ninjamode/Unity-VR-Gaussian-Splatting)’s experiments based on UnityGaussianSplatting. I haven't tried it yet, but it adds virtual reality support and multi-layer rendering to allow more interaction with the splat. Here is a [video](https://www.youtube.com/watch?v=a6B9Ljci6iw) demonstrating his research. 
 
-The following project demonstrates the use of the Insta360 camera and how to transfer your project into Unreal. I haven't tested it yet but the workflow would be be very similar to Unity. [Capture and Import Any Real Environments](https://www.youtube.com/watch?v=qrKhMgOlrF8)
+The following project demonstrates the use of the Insta360 camera and how to transfer your project into Unreal. I haven't tested it yet, but the workflow would be very similar to Unity. [Capture and Import Any Real Environments](https://www.youtube.com/watch?v=qrKhMgOlrF8)
 
-To capture your splat and export them to SOG, many recommend [Supersplat](https://superspl.at)
+To capture your splats and export them to SOG, many recommend [Supersplat](https://superspl.at)
 
 
 

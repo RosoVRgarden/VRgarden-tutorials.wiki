@@ -1,9 +1,9 @@
 # Microverse Stamps
 
-Stamp is the core concept of Microverse. It can affect a specific area or everywhere. It can be procedural (calculation, such as a filter) or contextual (relation, such as occlusion).
+The stamp is the core concept of Microverse. It can affect a specific area or everywhere. It can be procedural (calculation, such as a filter) or contextual (relation, such as occlusion).
 - A stamp might represent placing a mountain, putting textures on slopes, spawning trees, or preventing trees from spawning in an area. 
 - Stamps can be filtered by the results of stamps before them. For instance, a texturing stamp can filter based on the height, slope, angle, curvature, or flow of the height stamps computed before it.
-- Stamps are applied in output order (heights> texturing> trees> details), and then by their order in the hierarchy
+- Stamps are applied in output order (heights> texturing> trees> details), and then by their order in the hierarchy.
 
 ## Tree Stamp
 
