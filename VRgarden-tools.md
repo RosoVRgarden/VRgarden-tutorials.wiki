@@ -1,15 +1,17 @@
 # VRgarden Tools
 
-All the tools are in the **Tools** menu of the VRgarden Unity project, grouped by the following categories: animation, material, performance and utils. 
+Throughout the years, I have been developing a series of **Tools** to help students with their work. Handmade first, they are now all made using Claude. They are located in the tools menu and grouped by the following categories: animation, material, performance and utils. 
 
 <p align="left"><img src="images/tools.jpg" width=70%></p>
 
 ## Animation
 
+- **Animation Browser:** use it when you're building a Timeline and need to find an animation to try. It lists all the clips in a folder do you can easily drag a clip straight onto a Timeline animation track.
 - **Timeline Clip Offset Tool:** use it when a character's animation plays in the wrong place or facing the wrong way on the Timeline. Shift+click where they should stand, and new clips you drop on that character's track are placed there too.
-- **Animation Browser:** use it when you're building a Timeline and need to find an animation to try. It lists all the controllers and clips in a folder; drag a clip straight onto an Animation track.
 - **Attach Prop to Hand:** use it when a character's animation shows them holding something, like a knife for cooking or a bottle for pouring. The prop follows the hand and only appears while that clip plays.
-- **Fix Unreal Animation:** use it when an animation plays badly or not at all on your character, typically clips made for an Unreal skeleton. It re-imports them as Humanoid so they play on any Humanoid character; you can fix one file or a whole folder.
+- **Fix Animation:** use it when an animation doesn't play at all on your character, typically clips made for an Unreal / Maximo skeleton. It re-imports them as Humanoid so they play on any Humanoid character; you can fix one file or a whole folder.
+- **Timeline Trigger Zone:** simplifies the creation of a trigger zone where the VR user enters and triggers timeline animation or any types of animations.
+- **Walk Path:**: simplifies the process of making a character walking by following a spline. It also detects objects in the way and stops when it bumps into something.
 
 ## Material
 
@@ -22,7 +24,7 @@ All the tools are in the **Tools** menu of the VRgarden Unity project, grouped b
 
 - **Optimiser:** use it when the VR scene stutters, or before adding many models. It measures triangles, draw calls, shadows and texture memory, and shows which models need LODs.
 
-## Utils
+## Utils (maintenance tools)
 
-- **Export New Version as Package:** packs everything changed since your last export, without the scenes, so the teacher can easily update your projects without deleting anything. 
+- **Export New Version as Package:** packs every updates since a specific day, without the scenes, so I can easily update your projects without deleting anything. 
 - **URP White Light Fixer:** use it when white blobs or glows appear in the scene only from certain camera angles. It checks the URP settings known to cause this, with one-click fixes that you can undo. 
