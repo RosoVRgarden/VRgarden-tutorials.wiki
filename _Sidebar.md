@@ -17,14 +17,13 @@
 **Terrain**
 * [[Terrain]]
 * [[Terrain Adv]]
+* [[Nature]]
 * [[Microverse]]
 * [[MV Stamps]]
 * [[MV SplinePath]]
 * [[MV Filter]]
 * [[Roads]]
 * [[Water]]
-* [[Nature]]
-* [[Gaia-Pro]]
 * [[Realword Terrain]]
 
 **Light**
