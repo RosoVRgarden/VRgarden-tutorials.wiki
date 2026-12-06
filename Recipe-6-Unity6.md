@@ -36,7 +36,7 @@ The presence sphere is an example that shows how to make an animation that respo
 
 <p align="left"><img src="images/recipe610.png"/></p>
 
-8. Now we need to give a name to this so we can access it from our program. Click Parameters, then on the + sign, then select Bool (booleans are true or false). In the Name, call it ‘Jump’.</p>
+8. Now we need to give a name to this so we can access it from our program. Click Parameters, then on the + sign, then select Bool (booleans are true or false). In the Name, call it ‘jump’.</p>
 
 <p align="left"><img src="images/recipe611.png"/></p>
 
