@@ -1,10 +1,10 @@
 # VRgarden: Changing Pivot
  
-1. As an example, create a Cube (GameObject &gt; 3D Object). Its pivot is at the centre.
+1. As an example, create a Cube (GameObject > 3D Object > Cube). Its pivot is at the centre.
 
 <p align="left"><img src="images/pivot01.jpg"/></p>
 
-2. Then create an empty object, and call it ‘Pivot’ (GameObject &gt; 3D Object)
+2. Then create an empty object, and call it ‘Pivot’ (GameObject > Empty Object)
 
 3. Make sure they are both at [0, 0, 0] or reset their position (three-dot menu)</p>
 
