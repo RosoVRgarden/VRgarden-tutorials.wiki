@@ -2,13 +2,15 @@
 
 There are many parameters to consider with terrains and best practice when you work with them in a VR project. You will find those parameters in the Terrain Settings.
 
-<p align="left"><img src="images/teradv01.jpg"/></p>
+<p align="left"><img src="images/teradv01.jpg" width=50%></p>
+
+
 
 ## The mesh resolution
 
 The first settings relate to the mesh resolution: width, length and height of the terrain but also the **detail resolution per patch** and the **detail resolution**.
 
-<p align="left"><img src="images/teradv02.jpg"/></p>
+<p align="left"><img src="images/teradv02.jpg" width=50%></p>
 
 In terrains, Unity does not render every pixel individually. Instead, it groups detail pixels into patches, each drawn as one batch.
 
