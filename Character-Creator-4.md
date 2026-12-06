@@ -26,6 +26,8 @@ The installation will start and you will get a new menu in Unity called Reallusi
 
 3. In the export dialogue, select **Unity 3D**, **Mesh and Motion**, **Current Animation (ALL)**, **Delete Hidden faces** and **enable Subdivision Meshes**.
 
+see: [Character Creator 4 Export](https://manual.reallusion.com/CC_and_IC_Auto_Setup_Plugin/ENU/CC_and_iC_Auto_Setup/1.0/03_for_Unity/UI-Intro-in-CC-iC-Unity-Export-FBX.htm?Highlight=unity)
+
 4. Next, find the files on your computer. You should have 4 folders/files: an fbx, an fbm and a json file, and a folder called textures. The fbm file is an FBX Material file. Import all the files to your assets in Unity. 
 
 5. Go to the Reallusion menu and select import character. You will have a series of options for importing your character: Reflexive SSR eyes, Two Pass hair and Everything (under features) give the best quality. Then click build material.
