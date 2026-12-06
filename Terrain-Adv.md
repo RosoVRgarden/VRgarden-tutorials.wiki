@@ -31,7 +31,7 @@ Decrease the resolution and increase patch size → very few patches → higher 
 
 Here are a the main parameters: heightmap resolution (resolution of the terrain), control texture resolution (texture painting detail) and base texture (far away terrain).
 
-<p align="left"><img src="images/teradv03.jpg"/></p>
+<p align="left"><img src="images/teradv03.jpg" width=50%></p>
 
 ### Heightmap resolution
 
