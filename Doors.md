@@ -32,8 +32,8 @@ The door leaf must be a **separate object** (not one mesh with the frame), with 
 
 1. Drag your door model into the scene. Name the root object, e.g. `My Door`.
 2. Select the door leaf. Press **W** and check the move tool: it must sit on the hinge edge.
-4. Give the leaf a **Box Collider** (not a trigger), so the player can't walk through the closed door.
-5. Do **not** make the leaf **Static**: it moves. Tick **Static** on the frame and the wall.
+3. Give the leaf a **Box Collider** (not a trigger), so the player can't walk through the closed door.
+4. Do **not** make the leaf **Static**: it moves. Tick **Static** on the frame and the wall.
 
 ### 2. Animate the opening
 
@@ -136,7 +136,7 @@ For two leaves that open in opposite directions, use **one** animation for both:
 | The door doesn't open | XR Origin not tagged `Player`; *Is Trigger* off; *Door Animator* empty | Check steps 4–6 |
 | The door opens or swings as soon as Play starts | The Animator uses the controller made by *Create*, not Door_Auto | Step 3 |
 | The door opens and closes again and again | *Loop Time* is ticked on the clip | Untick it (step 2.7) |
-| The door turns around its middle | The pivot is not on the hinge | Use a `Hinge` object (step 1.3) |
+| The door turns around its middle | The pivot is not on the hinge | Use a `Hinge` object |
 | The door opens towards the player | The rotation goes the wrong way | Change −90 to 90 in the clip (or the opposite) |
 | A swinging door jumps to another place | The clip has Position keys | Delete the Position keys; keep only the rotation |
 | A sliding door jumps to another place | The Animator is on the root, not on the leaf | Put the Animator (and the clip) on the leaf, a child of the root |
