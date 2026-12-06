@@ -1,4 +1,4 @@
-# VRgarden tutorials: Animating with AI (Unity Navmesh)
+# Animating with AI (Unity Navmesh)
 
 1. The Navmesh component allows us to define walkable surfaces for our agents, and we’ll use a script that allows them to walk freely in the space. It’s the only way to create autonomous characters for free. First, create a series of cubes and arrange them so as to create obstacles for your agents. Put them all in one folder (an empty GameObject) called Environment.
 
@@ -34,7 +34,7 @@
 <p align="left"><img src="images/navmesh07.jpg"/></p>
 <p align="left"><img src="images/navmesh08.jpg"/></p>
 
-10. There are a few paid solutions, ranging from the NPC Populator ($15) to a complete Urban Traffic simulator with cars, buses, bicycles and people ($349). Also check Citizens Pro 2024 ($169) and Population System PRO ($97).</p>
+10. There are a few paid solutions, ranging from the NPC Populator ($15) to a complete Urban Traffic simulator with cars, buses, bicycles and people ($349). Also check Citizens Pro 2024 ($169) and Population System PRO ($97).
 
 <p align="left"><img src="images/navmesh09.jpg"/></p>
 
