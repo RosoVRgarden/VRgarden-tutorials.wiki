@@ -8,7 +8,7 @@
 
 1. [Getting started](https://www.youtube.com/watch?v=GcjTYAHNe2A)
 
-2. Download [CC/iC Unity Tools 2.x.x](https://github.com/soupday/CCiC-Unity-Tools/archive/refs/tags/2.2.7.zip) - for Unity 2022.3 - 6000.6. Unzip it on your computer and put it in the **Common folder** on your desktop or somewhere where it will not move.
+2. Download [CC/iC Unity Tools 2.x.x](https://github.com/soupday/CCiC-Unity-Tools/archive/refs/tags/2.2.7.zip) - for Unity 2022.3 - 6000.6. Unzip it on your computer and put it in the **Common folder** on your desktop.
 
 3. In Unity, go to Window > Package Manager, click on + and select Add package from disk. Find the folder in Common > CCiC-Unity-Tools and select the package.json file.
 
