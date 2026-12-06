@@ -40,7 +40,7 @@ Note: The Mac folder in the Binaries and Intermediate will be created in Step 3.
 
 2. Find the plugin's controls in the level editor. In the video they're on the toolbar, but their location varies between versions.
 
-<p align="left"><img src="images/unreal.jpg" width=1000%></p>
+<p align="left"><img src="images/unreal.jpg" width=100%></p>
 
 ## Step 4: Export the level (video 5:35)
 

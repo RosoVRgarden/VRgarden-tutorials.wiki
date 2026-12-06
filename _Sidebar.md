@@ -50,7 +50,7 @@
 * [[Boating]]
 
 **Animation**
-* [[Character Controller 4]]
+* [[Character Creator 4]]
 * [[CC4_Timeline]]
 * [[Old Animation]]
 

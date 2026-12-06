@@ -8,7 +8,7 @@
 
 <p align="left"><img src="images/basic04.jpg" width=50%></p>
 
-3. Orbit. Hold Alt (Windows) or Option (macOS), and left-click and drag to orbit the Camera around the current pivot point. For a fast orbit, left-click on the mouse and press WASD in order to move forward / left / right / back. It’s also a good idea to put cubes in your scene as placeholders so you can easily move from one place to another. If you make those cubes 1 x 2 m, they can also be used.
+3. Orbit. Hold Alt (Windows) or Option (macOS), and right-click and drag to orbit the Camera around the current pivot point. For a fast orbit, left-click on the mouse and press WASD in order to move forward / left / right / back. It’s also a good idea to put cubes in your scene as placeholders so you can easily move from one place to another. If you make those cubes 1 x 2 m, they can also be used as human references.
 
 <p align="left"><img src="images/basic01.png"/></p>
 
