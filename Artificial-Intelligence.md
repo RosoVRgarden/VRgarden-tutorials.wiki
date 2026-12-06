@@ -51,7 +51,7 @@ MCP for Unity by Coplay works well with Unity 6.3. uv is a free tool made by the
 
 4. Connect it to Claude. In Unity, open Window → MCP for Unity. Make sure the server shows as running (start session), then click **Configure All Detected Clients**. For transport, choose **Stdio** and **install skills**. If Claude Desktop is listed, configure that one. This writes the server entry into Claude Desktop’s config.
 
-<p align="left"><img src="images/mcpunity.jpg"/ width="450"></p>
+<p align="left"><img src="images/mcpunity.jpg" width="450"></p>
 
 5. Restart the Claude desktop app completely (quit and reopen it). It only loads new MCP servers at launch. Keep Unity open with your project loaded whenever you want the AI to work in it. If the MCP window still says uv isn’t found, it usually means Unity was opened before uv was installed. Restarting Windows sorts out the PATH.
 
