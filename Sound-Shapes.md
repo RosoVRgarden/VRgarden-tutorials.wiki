@@ -1,6 +1,6 @@
 # Sound Shapes : Dynamic Audio Areas
 
-Sound Shapes makes a sound follow the player inside an **area** (a lake, a road, a forest edge…) instead of playing from one fixed point. Here is the (manual)[https://telepresentgames.dk/Unity%20Asset/SoundShapes/1.5%20Documentation/index.html#docs%2Fzones%2FAreaModes.html]
+Sound Shapes makes a sound follow the player inside an **area** (a lake, a road, a forest edge…) instead of playing from one fixed point. Here is the (manual[https://telepresentgames.dk/Unity%20Asset/SoundShapes/1.5%20Documentation/index.html#docs%2Fzones%2FAreaModes.html]
 
 ## 1. Access it
 
