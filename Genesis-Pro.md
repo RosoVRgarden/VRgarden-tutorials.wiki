@@ -4,7 +4,7 @@ Genesis Pro is an editor toolkit that builds MicroVerse terrains **from your own
 
 > Genesis (the older tool) worked *top-down*: you described terrain features and it built the world. Genesis Pro works *bottom-up*: you start from the textures, plants and objects you want.
 
-**Needs:** MicroVerse (Core Collection) and some content: terrain layers, grass, tree and rock prefabs (e.g. a NatureManufacture environment).
+**Requires:** MicroVerse (Core Collection) and content: terrain layers, grass, tree and rock prefabs (e.g. a NatureManufacture environment).
 [Asset Store](https://assetstore.unity.com/packages/tools/terrain/genesis-pro-for-microverse-384942)
 
 ---
@@ -86,6 +86,6 @@ The stamps get a texture filter, so they only grow on the chosen layers.
 - **World Wizard:** one click creates a randomly populated terrain. It's a quick starting point you can then refine with the tools above.
 - **Ctrl+Z / Ctrl+Y** undo and redo.
 
----
+## Tutorials
 
-**Sources:** Roland C (Rowlan) on YouTube: [World Wizard](https://www.youtube.com/watch?v=ti_ute5vCTI) · [Genesis Pro – A New Release Introduction](https://www.youtube.com/watch?v=y4o_3-4Ylw4) · [Update September 2026](https://www.youtube.com/watch?v=Ts0wYdK97qM)
+[World Wizard](https://www.youtube.com/watch?v=ti_ute5vCTI) · [Genesis Pro – A New Release Introduction](https://www.youtube.com/watch?v=y4o_3-4Ylw4) · [Update September 2026](https://www.youtube.com/watch?v=Ts0wYdK97qM)
