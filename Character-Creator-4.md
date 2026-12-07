@@ -41,7 +41,7 @@ Once the character is set up, you can use animations from CC4 or Unity's Asset S
 
 1. You can import multiple animations. Find the animation tab, right-click on one of the animations and select find file to locate them on your hard drive. Copy the entire file structure and go to the FBX export menu (see 1).</p>
 2. Select Unity 3D and only Motion this time. Then go to Custom, click on the folder icon with an arrow and paste the file structure you have just copied. Select the animation(s) that you need and deselect First Frame in Bind Pose option.
-3. As you import the [FBX in Unity](https://www.youtube.com/watch?v=tgirPjknAv4&amp;t=57s), you need to go to the Rig panel and select Humanoid, then choose Copy From Other Avatar (select Kevin). You can then select Kevin and see the motions.
+3. Import the [FBX in Unity](https://www.youtube.com/watch?v=tgirPjknAv4&amp;t=57s).
 
 ## More tutorials
 
