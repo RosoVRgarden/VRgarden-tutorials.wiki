@@ -45,6 +45,6 @@ Once the character is set up, you can use animations from CC4 or Unity's Asset S
 
 ## More tutorials
 
-[Character Creator UI](https://www.youtube.com/watch?v=mhhRAfEPmvU&list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE&index=5)
-[Character model head and body](https://www.youtube.com/watch?v=nxXIC_OXUtQ&list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE&index=6)
-[Headshot 2.0](https://www.youtube.com/watch?v=CVLGXsJoosc&list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE&index=12)
+[Character Creator UI](https://www.youtube.com/watch?v=mhhRAfEPmvU&list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE&index=5)<br>
+[Character model head and body](https://www.youtube.com/watch?v=nxXIC_OXUtQ&list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE&index=6)<br>
+[Headshot 2.0](https://www.youtube.com/watch?v=CVLGXsJoosc&list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE&index=12)<br>
