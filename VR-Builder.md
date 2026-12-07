@@ -61,11 +61,9 @@ Making a mistake can trigger an audio message and highlight the correct object (
 
 9. User manual: [VR Builder documentation](https://mindport-gmbh.github.io/VR-Builder-Documentation/articles/pro/animations/animate-transform-behavior.html)
 
-# VR Builder — video tutorials (MindPort)
+## VR Builder — video tutorials
 
-Videos from the [MindPort YouTube channel](https://www.youtube.com/@MindPort), the makers of [VR Builder](https://assetstore.unity.com/packages/tools/visual-scripting/vr-builder-pro-toolkit-for-vr-creation-301706). Ages are as of December 2026; older tutorials show earlier versions of VR Builder, so some menus may look different.
-
-## Tutorials
+Videos from the [MindPort YouTube channel](https://www.youtube.com/@MindPort), the makers of [VR Builder](https://assetstore.unity.com/packages/tools/visual-scripting/vr-builder-pro-toolkit-for-vr-creation-301706).
 
 ### Getting started
 
