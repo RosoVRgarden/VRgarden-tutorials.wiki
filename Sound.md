@@ -22,13 +22,13 @@ Go to **Assets>Create>Audio Mixer**</p>
 
 <p align="left"><img src="images/audio02.png" width=50%></p>
 
-** More
+## More
 
 I have recently discovered one asset that solves the issues of audio sources: [[Sound Shapes]]. Create areas or attach to a mesh so the sound travels with the user for more precision.
 
 There are other assets available that will allow you to work more precisely with space, such as [Audiobounce](https://assetstore.unity.com/packages/tools/audio/audiobounce-265785). See a [tutorial](https://www.youtube.com/watch?v=Avqa49j_FKQ).
 
-** Sources and tutorials
+## Sources and tutorials
 
 Sounds: [freesound.org](https://freesound.org) and [sounddogs.com](https://sounddogs.com)
 
