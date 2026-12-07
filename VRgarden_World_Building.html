@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VRgarden World Building</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Archivo:wght@400;500;600;700;800&display=swap">
+<style>
+/* Layout: a project shelf — a sticky filter bar over a grid of package cards; essentials pinned first with a lime tab */
+:root{
+  --bg:#eef0ee; --card:#ffffff; --ink:#15181a; --muted:#5f676b; --line:#d8dcda;
+  --lime:#a7d129; --lime-ink:#2f4a00; --lime-soft:#eef7d6;
+  --vr:#3a5bd9; --vr-soft:#e6ebfc; --warn:#b26b00; --warn-soft:#fbefd9; --chip:#eef1ef; --ph:#e3e7e5;
+  --display:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Space Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#121516; --card:#1b2022; --ink:#e8ecea; --muted:#9aa3a6; --line:#2c3336;
+  --lime:#b8e23a; --lime-ink:#d9f58a; --lime-soft:#26300f;
+  --vr:#8ea6ff; --vr-soft:#1f2747; --warn:#f0b357; --warn-soft:#3a2a12; --chip:#252b2e; --ph:#232a2c; color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--display);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 48px}
+.wrap{max-width:1320px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px}
+h1{font:800 clamp(28px,4.2vw,44px)/1 var(--display);margin:0;letter-spacing:-.02em;text-wrap:balance}
+h1 span{background:var(--lime);color:#1a2600;padding:0 .18em;border-radius:4px}
+.sub{color:var(--muted);margin:8px 0 0;max-width:64ch}
+.tally{display:flex;gap:20px;flex-wrap:wrap;font:400 12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.tally b{display:block;font:800 26px var(--display);color:var(--ink);letter-spacing:0}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;
+  display:grid;grid-template-columns:2fr minmax(180px,1fr);gap:10px;align-items:end}
+@media (max-width:800px){.bar{grid-template-columns:1fr}}
+.bar label{display:flex;flex-direction:column;gap:4px;font:400 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);min-width:0}
+.bar input[type=search],.bar select{font:15px var(--display);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;width:100%;min-width:0}
+.toggles{display:flex;gap:6px;flex-wrap:wrap}
+.tg{font:600 13px var(--display);border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:7px 12px;cursor:pointer}
+.tg[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--vr);outline-offset:2px}
+.status{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font:12px var(--mono);color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;min-width:0;position:relative}
+.card.ess{border-color:var(--lime);box-shadow:0 0 0 2px var(--lime) inset}
+.ph{aspect-ratio:3/2;max-width:100%;background:var(--ph);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;text-decoration:none;color:var(--muted)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph .none{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px;text-align:center;font:400 12px var(--mono)}
+.ph .none b{font:800 34px var(--display);color:var(--line)}
+.esstag{position:absolute;left:0;top:10px;background:var(--lime);color:#1a2600;font:700 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:3px 10px 3px 8px;border-radius:0 999px 999px 0}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.grp{font:400 11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.nm{font:700 17px/1.2 var(--display);margin:0;overflow-wrap:anywhere}
+.pub{margin:0;color:var(--muted);font-size:13.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font:400 11.5px var(--mono);padding:2px 8px;border-radius:4px;background:var(--chip);color:var(--ink);white-space:nowrap}
+.tag.vr{background:var(--vr-soft);color:var(--vr);font-weight:700}
+.tag.u6{background:var(--lime-soft);color:var(--lime-ink);font-weight:700}
+.tag.warn{background:var(--warn-soft);color:var(--warn)}
+.note{margin:0;font-size:13px;color:var(--muted);border-left:2px solid var(--line);padding-left:8px;overflow-wrap:anywhere}
+.note.req{color:var(--ink);font-weight:600}
+.note.req a{color:inherit}
+.link{margin-top:auto;padding-top:4px;font:700 13px var(--display);color:var(--vr);text-decoration:none}
+.link:hover{text-decoration:underline}
+.link.s{color:var(--muted)}
+.link.doc+.link{margin-top:0;padding-top:0}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px}
+footer{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;max-width:95ch}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>VRgarden <span> world building</span></h1>
+    <p class="sub">MicroVerse and the assets that work with it, from the Unity Asset Store. To use the system fully, install MicroVerse, Biomes and Presets 1 to 5, and one or more of the compatible assets. Each card links to the asset’s store page and shows details such as the version and any compatibility issues. Essentials are the assets we use most often in the course.</p>
+  </div>
+  <div class="tally" id="tally"></div>
+</header>
+<section class="bar" aria-label="Filters">
+  <label class="q" for="q">Search<input id="q" type="search" placeholder="Name, publisher or note"></label>
+  <label for="fg">Group<select id="fg"></select></label>
+</section>
+
+<div class="status"><span id="count"></span></div>
+<main class="grid" id="grid"></main>
+<footer>Copyright Feng-Chia University &amp; VRgarden Architecture Studio (October 2026)<br>Asset names, images and trademarks belong to their respective creators and publishers.</footer>
+</div>
+<script>
+const DATA=[{"e": true, "p": "Jason Booth", "n": "MicroVerse - Roads", "v": "1.8 (2026)", "g": "MicroVerse", "u6": "6", "vr": "", "note": "easy roads for Microverse (install the core collection first)", "url": "https://assetstore.unity.com/packages/slug/208590", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/5059e7b5-76d1-45b1-a7ec-3c8e173d53ed.jpg?v=1", "doc": "https://docs.google.com/document/d/1LuxGQwlUmB5J2ZhNJMX7ggJoyGCfFid4JC86n7f66UQ/edit?usp=sharing", "wiki": ["Roads"]}, {"e": true, "p": "Rowlan", "n": "MicroVerse - Roads (Textures)", "v": "1.0 (2024)", "g": "MicroVerse", "u6": "6", "vr": "", "note": "road textures", "url": "https://assetstore.unity.com/packages/2d/textures-materials/roads/road-textures-for-microverse-roads-271991", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/4e1f0ada-bfdf-4315-9383-5c933ac4f89f.jpg?v=1", "wiki": ["Roads"]}, {"e": true, "p": "Rowlan", "n": "Biomes and Presets 5 for MicroVerse", "v": "5.7.0 (2026)", "g": "MicroVerse", "u6": "6", "vr": "", "note": "Required if you want to use the MicroVerse nature assets.", "url": "https://assetstore.unity.com/packages/slug/342292", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/aa3414ab-c106-46d9-b5cb-224d2ae53abe.jpg?v=1", "o": 2}, {"e": false, "p": "Rowlan", "n": "Biome Factory for MicroVerse", "v": "1.0.0 (2026)", "g": "MicroVerse", "u6": "6", "vr": "", "note": "Turns an environment asset into ready-to-place MicroVerse biomes: classifies its terrain layers and prefabs, then generates presets by rules. Works best with the Vegetation and Objects modules.", "url": "https://assetstore.unity.com/packages/tools/terrain/biome-factory-for-microverse-422794", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/d3dd3e9a-b738-431e-ba47-f32ba0c3aa99.jpg?v=1"}, {"e": false, "p": "Rowlan", "n": "Noise Toolkit for MicroVerse, Gaia and Unity", "v": "1.6.0 (2026)", "g": "tools", "u6": "6", "vr": null, "note": null, "url": "https://assetstore.unity.com/packages/slug/369282", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/df80ade5-4f07-4dcc-8507-bb018b3feb5a.jpg?v=1"}, {"e": false, "p": "Rowlan", "n": "Terrain Converter", "v": "1.11.0 (2026)", "g": "tools", "u6": "6", "vr": "", "note": "microverse terrain to compressed backround terrain", "url": "https://assetstore.unity.com/packages/slug/295048", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/a3f931d5-1810-4a0b-bdbc-20b6ff2584cc.jpg?v=1"}, {"e": false, "p": "Naturemanufacture", "n": "Forest Environment - Dynamic Nature", "v": "1.9.7 (2026)", "g": "nature", "u6": "6", "vr": "", "note": "URP / HDRP, extract the included .unitypackage.", "url": "https://assetstore.unity.com/packages/slug/150668", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/a3e4a8c4-40e7-4616-909e-c522906166cd.png?v=1", "doc": "https://www.dropbox.com/s/qas7q4bl1eldpn6/Dynamic%20Nature%20Manual.pdf?dl=0"}, {"e": false, "p": "NatureManufacture", "n": "Mountain Environment - Dynamic Nature", "v": "1.6.5 (2026)", "g": "nature", "u6": "6", "vr": "", "note": "Unity 2020+. URP / HDRP, extract the included .unitypackage.", "url": "https://assetstore.unity.com/packages/slug/191851", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/fb5af0df-d85c-4995-8a6f-0f0e5d2e9372.png?v=1", "doc": "https://www.dropbox.com/s/qas7q4bl1eldpn6/Dynamic%20Nature%20Manual.pdf?dl=0"}, {"e": false, "p": "NatureManufacture", "n": "Landscape Ground Pack 2", "v": "2.0.1 (2024)", "g": "nature", "u6": "6", "vr": "", "note": "grass, dry grass, moss, leaves, mud and dirt, rocks. for Unity 2020.3 and higher. URP / HDRP, extract the included .unitypackage.", "url": "https://assetstore.unity.com/packages/slug/73547", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/dc6254c3-56ac-486a-8d74-5c7c0c393b4a.png?v=1"}, {"e": false, "p": "NatureManufacture", "n": "Landscape Ground Pack 3", "v": "1.0.2 (2026)", "g": "nature", "u6": "6", "vr": "", "note": "coast, dunes, desert, dry land, beach, island, shorelines. URP / HDRP, extract the included .unitypackage.", "url": "https://assetstore.unity.com/packages/slug/314392", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/09f9566f-3da5-4184-8976-c0e373203dcf.png?v=1"}, {"e": false, "p": "Naturemanufacture", "n": "L.V.E 2019 - Lava & Volcano Environment", "v": "1.8 (2023)", "g": "nature", "u6": "-", "vr": "", "note": "Upgrade to L.V.E 2023 for Unity 6. URP / HDRP, extract the included .unitypackage.", "url": "https://assetstore.unity.com/packages/slug/147383", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/17b35677-6eff-431f-a449-24f1105774e9.jpg?v=1"}, {"e": false, "p": "Naturemanufacture", "n": "Coast & Dunes Environment", "v": "1.1.1 (2026)", "g": "nature", "u6": "6", "vr": null, "note": "URP / HDRP, extract the included .unitypackage.", "url": "https://assetstore.unity.com/packages/slug/309456", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/74fc8794-4438-4fce-b3ce-3700a966734b.png?v=1"}, {"e": false, "p": "NatureManufacture", "n": "Meadow Environment - Dynamic Nature", "v": "3.0.5 (2026)", "g": "nature", "u6": "6", "vr": null, "note": "new version for Unity 6.3. URP / HDRP, extract the included .unitypackage.", "url": "https://assetstore.unity.com/packages/slug/132195", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/513cec41-3388-4bfa-b8fd-238121b4b036.png?v=1", "doc": "https://www.dropbox.com/s/qas7q4bl1eldpn6/Dynamic%20Nature%20Manual.pdf?dl=0"}, {"e": false, "p": "Sandro T", "n": "Flooded Grounds", "v": "1.1 (2019)", "g": "nature", "u6": "", "vr": "", "note": "post apocalyptic/horror style", "url": "https://assetstore.unity.com/packages/slug/48529", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/10ff3322-8a41-4636-bade-bf7fff81406d.jpg?v=1"}, {"e": false, "p": "QuadArt", "n": "RockyDesert", "v": "1.5 (2025)", "g": "nature", "u6": "6", "vr": "", "note": "Unity 6 HDRP/URP. Compatible with Microverse.", "url": "https://assetstore.unity.com/packages/slug/209196", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/1a7d4665-2d90-43ec-ac58-68481c080b5b.jpg?v=1"}, {"e": false, "p": "Quadart", "n": "Survivor Base", "v": "1.4", "g": "nature", "u6": "", "vr": "", "note": "", "url": "https://assetstore.unity.com/packages/slug/315274", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/17b21258-cc13-436c-8396-0499b2e42611.jpg?v=1"}, {"e": false, "p": "Baldinoboy", "n": "Tropical Forest Pack", "v": "1.3.6 (2024)", "g": "nature", "u6": "6", "vr": "", "note": "compatible with Veg Engine and Unity Terrain", "url": "https://assetstore.unity.com/packages/3d/environments/tropical-forest-pack-49391", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/08ca19f5-672e-467e-b9b6-7302eba61aa1.jpg?v=1"}, {"e": false, "p": "Daelonik Artworks", "n": "Alien Terrain Pack", "v": "1.5.2 (2023)", "g": "nature", "u6": "?", "vr": null, "note": null, "url": "https://assetstore.unity.com/packages/slug/38488", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/fa1671de-6a74-4a65-9716-ee63d60ca43c.jpg?v=1"}, {"e": false, "p": "Kripto289", "n": "KWS2 Dynamic Water System (ALL)", "v": "1.1.0f (2026)", "g": "nature", "u6": "6", "vr": "?", "note": "VR compatibility is untested", "url": "https://assetstore.unity.com/packages/slug/323662", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/f7e7992d-b14a-4b08-8d1d-9b547596e61a.jpg?v=1", "doc": "https://kripto289.gitbook.io/kripto289-docs", "wiki": ["Water"]}, {"e": false, "p": "Angry Mesh", "n": "Winter Environment", "v": "3.0 (2025)", "g": "nature", "u6": "6", "vr": "", "note": "HDRP & URP 2023.2.0+.", "url": "https://assetstore.unity.com/packages/slug/142750", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/18d0102a-a295-46c0-9aff-8ccd67bc797c.png?v=1"}, {"e": false, "p": "Toby Fredson", "n": "Juniper Pack - Toby Foliage Engine Assets", "v": "1.0.1 (2026)", "g": "nature", "u6": "", "vr": "", "note": null, "url": "https://assetstore.unity.com/packages/slug/369120", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/ffe4f67f-6fe7-4f1f-95c8-0560f959e770.jpg?v=1"}, {"e": false, "p": "NatureManufacture", "n": "Mountain Trees - Dynamic Nature", "v": "2.9.4 (2026)", "g": "nature", "u6": "", "vr": "", "note": "URP / HDRP, extract the included .unitypackage.", "url": "https://assetstore.unity.com/packages/slug/107004", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/7ee95501-eec4-4be0-a4dc-81d3a13bc101.jpg?v=1"}, {"e": false, "p": "NatureManufacture", "n": "Landscape Ground Pack", "v": "2.0.1 (2024)", "g": "nature", "u6": "", "vr": "", "note": "URP / HDRP, extract the included .unitypackage.", "url": "https://assetstore.unity.com/packages/slug/63023", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/bf4b44a4-a3c6-4e14-87b7-ce63f1b3cb41.jpg?v=1"}, {"e": false, "p": "Unity Technologies", "n": "Unity Terrain - URP Demo Scene", "v": "1.1.0 (2026)", "g": "nature", "u6": "", "vr": "", "note": "free", "match": "Listed on the Asset Store as Unity URP Terrain | Terrain Sample Project.", "url": "https://assetstore.unity.com/packages/slug/213197", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/a0d71c1e-d111-4678-9d83-ca02292419f8.jpg?v=1"}, {"e": false, "p": "Unity Technologies", "n": "URP Samples - Oasis", "v": "", "g": "nature", "u6": "", "vr": "", "note": "Free. Not on the Asset Store: in Unity Hub, create a new project from the \"3D Sample Scenes (URP)\" template; Oasis is one of its four scenes.", "url": "https://unity.com/demos/urp-3d-sample", "img": "https://cdn.sanity.io/images/fuvbjjlp/production/9c2da5a99780c2ad581951c97f3196d6d32c8133-1920x1080.jpg", "lt": "Open on unity.com"}, {"e": false, "p": "SeedMesh Studio", "n": "Jungle - Tropical Vegetation", "v": "3.5.0 (2026)", "g": "nature", "u6": "6", "vr": "", "note": "146 assets: 11 tropical plant species (49 variations), climbing plants and 18 trees, with 4K textures and LODs. URP / HDRP only.", "url": "https://assetstore.unity.com/packages/3d/environments/jungle-tropical-vegetation-178966", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/f8ed731c-d49b-4370-9af1-8c0b218dce66.jpg?v=1", "req": {"n": "SeedMesh Vegetation Shaders", "url": "https://assetstore.unity.com/packages/vfx/shaders/seedmesh-vegetation-shaderss-232690"}}, {"e": true, "p": "Jason Booth", "n": "MicroVerse", "v": "1.8 (2026)", "g": "MicroVerse", "u6": "6", "vr": "", "note": "The core system: non-destructive, real-time terrain building with height, texture and noise stamps. Included in the Core Collection.", "url": "https://assetstore.unity.com/packages/slug/232972", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/24c8c24e-fd4c-463f-8ba7-197b21cc5427.jpg?v=1", "doc": "https://docs.google.com/document/d/1R4Ru7GKdVLLNVmfVwcX7RPRPrvkN0l36LNqm9LIMtno/edit?usp=sharing", "wiki": ["Microverse"]}, {"e": false, "p": "Jason Booth", "n": "MicroVerse - Ambiance", "v": "1.7.18 (2025)", "g": "MicroVerse", "u6": "6", "vr": "", "note": "Places ambient sound across the terrain. Included in the Core Collection.", "url": "https://assetstore.unity.com/packages/slug/233582", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/feed571d-c7f0-416d-84f2-00905545a16d.jpg?v=1", "doc": "https://docs.google.com/document/d/1R4Ru7GKdVLLNVmfVwcX7RPRPrvkN0l36LNqm9LIMtno/edit?usp=sharing"}, {"e": false, "p": "Jason Booth", "n": "MicroVerse - Objects", "v": "1.7.40 (2025)", "g": "MicroVerse", "u6": "6", "vr": "", "note": "Scatters prefabs and other objects over the terrain. Included in the Core Collection.", "url": "https://assetstore.unity.com/packages/slug/239407", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/bf3b66e7-7296-49d5-8777-11da2ef7d231.jpg?v=1", "doc": "https://docs.google.com/document/d/1R4Ru7GKdVLLNVmfVwcX7RPRPrvkN0l36LNqm9LIMtno/edit?usp=sharing"}, {"e": false, "p": "Jason Booth", "n": "MicroVerse - Splines", "v": "1.7.41 (2025)", "g": "MicroVerse", "u6": "6", "vr": "", "note": "Uses splines to shape paths, rivers and areas, and to clear vegetation along them. Included in the Core Collection.", "url": "https://assetstore.unity.com/packages/slug/232974", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/6e1a4962-ba61-49b4-afed-1e087edf1a9b.jpg?v=1", "doc": "https://docs.google.com/document/d/1R4Ru7GKdVLLNVmfVwcX7RPRPrvkN0l36LNqm9LIMtno/edit?usp=sharing"}, {"e": false, "p": "Jason Booth", "n": "MicroVerse - Vegetation", "v": "1.7.40 (2025)", "g": "MicroVerse", "u6": "6", "vr": "", "note": "Spawns trees, grass and other details using filters such as height and slope. Included in the Core Collection.", "url": "https://assetstore.unity.com/packages/slug/232973", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/a7650e02-93eb-48ab-8ee1-5ba491b5ae26.jpg?v=1", "doc": "https://docs.google.com/document/d/1R4Ru7GKdVLLNVmfVwcX7RPRPrvkN0l36LNqm9LIMtno/edit?usp=sharing"}, {"e": false, "p": "Jason Booth", "n": "MicroVerse - Masks", "v": "1.7.40 (2025)", "g": "MicroVerse", "u6": "6", "vr": "", "note": "Blends textures together while stamping and extracts terrain information (such as height and slope) as masks. Sold separately, not part of the Core Collection.", "url": "https://assetstore.unity.com/packages/slug/238841", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/55944bab-bcee-4d6f-bb56-f802edcfd7c2.jpg?v=1", "doc": "https://docs.google.com/document/d/1mFY_H88cyvHL8rtae7f0fWhdW7o7oabjzE7G0Cnuw9w/edit?usp=sharing"}, {"e": false, "p": "Rowlan", "n": "Genesis for MicroVerse", "v": "3.5.5 (2026)", "g": "MicroVerse", "u6": "6", "vr": "", "note": "Extension for MicroVerse that gets a MicroVerse setup started quickly.", "url": "https://assetstore.unity.com/packages/slug/231427", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/bffdd6a9-9634-4f39-adf8-b45081542ff6.jpg?v=1", "o": 1, "wiki": ["Microverse", "Water"]}, {"e": true, "p": "Rowlan", "n": "Genesis Pro for MicroVerse", "v": "6.4.1 (2026)", "g": "MicroVerse", "u6": "6", "vr": "", "note": "Editor toolkit for MicroVerse: a Quick Launch window with a stamp creator, a variator to re-roll seeds across biomes, and noise and filter presets. Everything it creates is standard, non-destructive MicroVerse data.", "url": "https://assetstore.unity.com/packages/tools/terrain/genesis-pro-for-microverse-384942", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/b3f03014-8fb3-4ab1-8c9c-d5de9fb81403.jpg?v=1", "wiki": ["Genesis-Pro"]}, {"e": false, "p": "Rowlan", "n": "Gradient Picker", "v": "2.0.0 (2024)", "g": "tools", "u6": "6", "vr": null, "note": "Conveniently create gradients by sampling the colour within the Unity Editor.", "url": "https://assetstore.unity.com/packages/slug/210950", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/be919544-fcce-4c1d-8c85-4c3ce847b47f.jpg?v=1"}, {"e": false, "p": "Rowlan", "n": "Spline Tools for Unity Splines", "v": "1.9.0 (2026)", "g": "tools", "u6": null, "vr": null, "note": null, "url": "https://assetstore.unity.com/packages/slug/371434", "img": "https://assetstorev1-prd-cdn.unity3d.com/key-image/ad3c81a8-aa62-40c7-9232-4a99a64c4e6e.jpg?v=1"}];
+const WIKI='https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/';
+const WIKIN={'Gaia-Pro':'Gaia Pro','Microverse':'MicroVerse','Realword-Terrain':'Real World Terrain','Roads':'Roads','Water':'Water','MotionMatching':'Motion Matching'};
+const $=id=>document.getElementById(id);
+const grpTop=g=>g.split(' (')[0].trim();
+const sub=g=>(g.match(/\(([^)]+)\)/)||[])[1]||'';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const groups=['MicroVerse','tools','nature'];
+$('fg').innerHTML='<option value="">All groups</option>'+groups.map(g=>`<option>${esc(g)}</option>`).join('');
+function fillSub(){const g=$('fg').value;const s=[...new Set(DATA.filter(d=>!g||grpTop(d.g)===g).map(d=>sub(d.g)).filter(Boolean))].sort();
+  $('fs').innerHTML='<option value="">All</option>'+s.map(x=>`<option>${esc(x)}</option>`).join('');$('fs').disabled=!s.length;}
+const n=f=>DATA.filter(f).length;
+$('tally').innerHTML=`<span><b>${DATA.length}</b>assets</span>`;
+const state={e:false,v:false,u:false};
+function card(d){
+  const tags=[];
+  if(d.u6==='6')tags.push('<span class="tag u6">Unity 6</span>');
+  else if(d.u6==='-')tags.push('<span class="tag warn">Not Unity 6</span>');
+  else if(d.u6==='?')tags.push('<span class="tag warn">Unity 6 ?</span>');
+  if(d.g==='nature')tags.push('<span class="tag u6">MicroVerse</span>');
+  if(d.vr==='VR')tags.push('<span class="tag vr">VR</span>');
+  else if(d.vr==='-')tags.push('<span class="tag warn">No VR</span>');
+  else if(d.vr==='?')tags.push('<span class="tag warn">VR untested</span>');
+  if(d.fab)tags.push('<span class="tag warn">Unreal · Fab</span>');
+  if(d.v)tags.push(`<span class="tag">${esc(d.v)}</span>`);
+  const media=d.img?`<img src="${esc(d.img)}" alt="${esc(d.n)} cover" loading="lazy" referrerpolicy="no-referrer">`
+    :`<span class="none"><b>${esc(d.n.trim()[0]||'?')}</b>${d.s?(d.fab?'Search on Fab':'Search the Asset Store'):'No image'}</span>`;
+  const notes=[d.note,d.match].filter(Boolean).map(t=>`<p class="note">${esc(t)}</p>`).join('');
+  const req=d.req?`<p class="note req">Requires: <a href="${esc(d.req.url)}" target="_blank" rel="noopener">${esc(d.req.n)} ↗</a></p>`:'';
+  return `<article class="card${d.e?' ess':''}">
+   <a class="ph" href="${esc(d.url)}" target="_blank" rel="noopener" tabindex="-1">${media}${d.e?'<span class="esstag">Essential</span>':''}</a>
+   <div class="body"><span class="grp">${esc(d.g)}</span><p class="nm">${esc(d.n)}</p><p class="pub">${esc(d.p)}</p>
+   <div class="tags">${tags.join('')}</div>${notes}${req}
+   ${d.doc?`<a class="link doc" href="${esc(d.doc)}" target="_blank" rel="noopener">Documentation ↗</a>`:''}
+   ${(d.wiki||[]).map(w=>`<a class="link doc wiki" href="${esc(WIKI+w)}" target="_blank" rel="noopener">VRgarden wiki${d.wiki.length>1?' · '+esc(WIKIN[w]||w):''} ↗</a>`).join('')}
+   <a class="link${d.s?' s':''}" href="${esc(d.url)}" target="_blank" rel="noopener">${d.lt?esc(d.lt)+' ↗':d.fab?(d.s?'Search on Fab ↗':'Open on Fab ↗'):(d.s?'Search on Asset Store ↗':'Open on Asset Store ↗')}</a></div></article>`;
+}
+function render(){
+  const q=$('q').value.trim().toLowerCase(),g=$('fg').value;
+  const list=DATA.filter(d=>(!q||(d.n+' '+d.p+' '+d.note+' '+d.g).toLowerCase().includes(q))&&(!g||grpTop(d.g)===g));
+  list.sort((a,b)=>(b.e-a.e)||((a.o||0)-(b.o||0))||a.n.localeCompare(b.n,undefined,{sensitivity:'base',numeric:true}));
+  $('grid').innerHTML=list.length?list.map(card).join(''):'<p class="empty">No assets match these filters.</p>';
+  $('count').textContent=`${list.length} of ${DATA.length} assets shown`;
+  $('grid').querySelectorAll('img').forEach(im=>im.addEventListener('error',()=>{const p=im.parentElement;im.remove();p.insertAdjacentHTML('afterbegin','<span class="none"><b>·</b>Image unavailable</span>')},{once:true}));
+}
+$('q').addEventListener('input',render);
+$('fg').addEventListener('change',render);
+(()=>{try{const v=new URLSearchParams(location.search).get('q');if(v)$('q').value=v;}catch(e){}})();
+render();
+</script>
+</body>
+</html>
