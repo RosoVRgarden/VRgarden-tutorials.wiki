@@ -27,7 +27,7 @@ Select Add (+) > Install package by name. In the package name field, enter com.u
 Choose Roso-VR-garden and choose project (7). Click Link. More details about the [installation](https://docs.unity.com/en-us/asset-store/asset-library/plugin-introduction).
 
 **Using the Asset Library**<br>
-To use the library, click the **Show filtering Options** on the right then select **My Assets** and choose the **Realistic style** to get the best quality assets. 
+To use the library, click the **Show filtering Options** on the right then select **My Assets** and choose the **Realistic style** to get the best quality assets. Find your asset (a chair, a bed, a lamp, ...) and drag them in the scene. You will see a mesh until the object is properly downloaded. If you want to cancel, you can go to the Background Tasks window and  cancel them.
 
 <p align="left"><img src="images/assetlibrary.jpg"></p>
 
