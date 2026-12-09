@@ -28,12 +28,11 @@ Phantom power (the lightning-bolt icon): condenser mics need it. If a mic is plu
 
 ### Recording workflow
 
-**Recording**: press Record and the timecode starts running. Play/Pause pauses and resumes. Stop saves the take to Folder 1, and each take becomes a separate file.
-**Playback**: use Play and the track forward/back buttons. Other files are under Menu → Folder.
-**Transferring files:** power the recorder off, eject the SD card and put it in your computer; this is faster than using USB to transfer.
-
-<https://www.youtube.com/watch?v=_sFfOgsStzE>
+**Recording**: press Record and the timecode starts running. Play/Pause pauses and resumes. Stop saves the take to Folder 1, and each take becomes a separate file.<br>
+**Playback**: use Play and the track forward/back buttons. Other files are under Menu → Folder.<br>
+**Transferring files:** power the recorder off, eject the SD card and put it in your computer; this is faster than using USB to transfer.<br>
 
 ## Manual
 
 <https://zoomcorp.com/manuals/h6essential-en/>
+<https://www.youtube.com/watch?v=_sFfOgsStzE>
