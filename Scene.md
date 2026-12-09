@@ -18,6 +18,21 @@ QuickNav
 
 <p align="left"><img src="images/assetlibrary.jpg"></p>
 
+**Install the plug-in**
+1. To install the Asset Library plug-in, follow these steps:
+With your project open in the Unity Editor, select [Install the Asset Library plug-in](com.unity3d.kharma:upmpackage/com.unity.asset-library). The Package Manager window opens with the package name already entered. Select Install.
+If the link doesn't open the Package Manager window, install the plug-in by name instead:
+Select Add (+) > Install package by name. In the package name field, enter com.unity.asset-library. Select Install.
+
+2.Open the Asset Library window (Select Window > Asset Library).
+
+3. If the window displays No organization selected, your project isn't linked to an organization.
+Link your project to an organization
+To link your project to an organization, follow these steps:
+In the Asset Library window, select Link. The Services page of the Project Settings window opens.
+Link the project to a Unity Cloud project in your organization. For the steps, refer to [Configure a project for Unity Cloud](https://docs.unity.com/en-us/cloud/projects/configure-project-for-unity-cloud).
+The window then fills with assets. To change the organization later, select the organization name in the Asset Library window.
+
 **Prefab World Builder** is a good tool for collecting prefabs (objects) in one scene and then placing them in another scene. Once installed, you can find it in the **Tool menu**, under Plugin Master. You only need the prop placement toolbar, so remove all the others. It has many options, such as creating shapes, using gravity or simply pinning the object (the most useful one). It will place these objects in its own hierarchy (in Prefab World Builder > Palette > Pin, for example) so make sure to open it the first time you pin objects. Also open the Palette tab and place it next to the hierarchy to collect objects in Archviz for example. 
 
 <p align="left"><img src="images/prefab.jpg" width=50%></p>
