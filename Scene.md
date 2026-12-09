@@ -16,7 +16,7 @@ QuickNav
 
 **Unity Asset Library**: Currently in an experimental phase (so it may crash or have other issues), the Asset Library is one of the most promising and easy-to-use tools available at the moment. You can search for an asset across all of your purchased assets, preview it and place it in your scene. 
 
-**Install the plug-in**
+**Install the plug-in**<br>
 1. To install the Asset Library plug-in, follow these steps:
 With your project open in the Unity Editor, select [Install the Asset Library plug-in](com.unity3d.kharma:upmpackage/com.unity.asset-library). The Package Manager window opens with the package name already entered. Select Install. If the link doesn't open the Package Manager window, install the plug-in by name instead:
 Select Add (+) > Install package by name. In the package name field, enter com.unity.asset-library. Select Install.
