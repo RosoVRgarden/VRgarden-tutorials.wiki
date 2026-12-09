@@ -26,7 +26,7 @@ Select Add (+) > Install package by name. In the package name field, enter com.u
 3.In the final step, you will need to link your project to an organisation selected. 
 Choose Roso-VR-garden and choose project (7). Click Link. More details about the [installation](https://docs.unity.com/en-us/asset-store/asset-library/plugin-introduction).
 
-**Using the Asset Library**
+**Using the Asset Library**<br>
 To use the library, click the **Settings button** on the right, select **My Assets** and choose the **Realistic style**. 
 
 <p align="left"><img src="images/assetlibrary.jpg"></p>
