@@ -21,9 +21,9 @@ QuickNav
 With your project open in the Unity Editor, select [Install the Asset Library plug-in](com.unity3d.kharma:upmpackage/com.unity.asset-library). The Package Manager window opens with the package name already entered. Select Install. If the link doesn't open the Package Manager window, install the plug-in by name instead:
 Select Add (+) > Install package by name. In the package name field, enter com.unity.asset-library. Select Install.
 
-2.Open the Asset Library window (Select Window > Asset Library).
+2. Open the Asset Library window (Select Window > Asset Library).
 
-3.In the final step, you will need to link your project to an organisation selected. 
+3. In the final step, you will need to link your project to an organisation selected. 
 Choose Roso-VR-garden and choose project (7). Click Link. More details about the [installation](https://docs.unity.com/en-us/asset-store/asset-library/plugin-introduction).
 
 **Using the Asset Library**<br>
