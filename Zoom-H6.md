@@ -19,10 +19,10 @@ Always listen on headphones. Buzzing or hum from cables or batteries won't show 
 
 ### Microphone and tracks
 
-Interchangeable capsule: the X/Y mic on top can be swapped for a shotgun or other capsules.<br>
+Interchangeable capsule: the X/Y mic on top can be swapped for a shotgun or other capsules.<p>
 **X/Y angle**: twist the capsule to choose the pickup width.<br>
-90° is narrower, for a single subject directly in front.
-120° is wider, for several people or ambient sound.<br>
+90° is narrower, for a single subject directly in front.<br>
+120° is wider, for several people or ambient sound.<p>
 **Selecting inputs**: use the buttons above the screen. L/R turns on the built-in mic, and 1–4 turn on the matching XLR inputs. You can run all of them at once, for example for a podcast or for miking instruments.
 Phantom power (the lightning-bolt icon): condenser mics need it. If a mic is plugged in but you hear nothing, switch it on in the menu.
 
