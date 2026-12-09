@@ -14,24 +14,22 @@ QuickNav
 
 ## Asset Management
 
-**Unity Asset Library**: Currently in an experimental phase (so it may crash or have other issues), the Asset Library is one of the most promising and easy-to-use tools available at the moment. You can search for an asset across all of your purchased assets, preview it and place it in your scene. To do this, click the **Settings button** on the right, select **My Assets** and choose the **Realistic style**. Install it through the package manager, by entering the following in the name field: **com.unity.asset-library**. More details about the [installation](https://docs.unity.com/en-us/asset-store/asset-library/plugin-introduction).
-
-<p align="left"><img src="images/assetlibrary.jpg"></p>
+**Unity Asset Library**: Currently in an experimental phase (so it may crash or have other issues), the Asset Library is one of the most promising and easy-to-use tools available at the moment. You can search for an asset across all of your purchased assets, preview it and place it in your scene. 
 
 **Install the plug-in**
 1. To install the Asset Library plug-in, follow these steps:
-With your project open in the Unity Editor, select [Install the Asset Library plug-in](com.unity3d.kharma:upmpackage/com.unity.asset-library). The Package Manager window opens with the package name already entered. Select Install.
-If the link doesn't open the Package Manager window, install the plug-in by name instead:
+With your project open in the Unity Editor, select [Install the Asset Library plug-in](com.unity3d.kharma:upmpackage/com.unity.asset-library). The Package Manager window opens with the package name already entered. Select Install. If the link doesn't open the Package Manager window, install the plug-in by name instead:
 Select Add (+) > Install package by name. In the package name field, enter com.unity.asset-library. Select Install.
 
 2.Open the Asset Library window (Select Window > Asset Library).
 
-3. If the window displays No organization selected, your project isn't linked to an organization.
-Link your project to an organization
-To link your project to an organization, follow these steps:
-In the Asset Library window, select Link. The Services page of the Project Settings window opens.
-Link the project to a Unity Cloud project in your organization. For the steps, refer to [Configure a project for Unity Cloud](https://docs.unity.com/en-us/cloud/projects/configure-project-for-unity-cloud).
-The window then fills with assets. To change the organization later, select the organization name in the Asset Library window.
+3. In the final step, you will need to link your project to an organisation selected. 
+Choose Roso-VR-garden and choose project (7). Click Link. More details about the [installation](https://docs.unity.com/en-us/asset-store/asset-library/plugin-introduction).
+
+**Using the Asset Library
+To use the library, click the **Settings button** on the right, select **My Assets** and choose the **Realistic style**. 
+
+<p align="left"><img src="images/assetlibrary.jpg"></p>
 
 **Prefab World Builder** is a good tool for collecting prefabs (objects) in one scene and then placing them in another scene. Once installed, you can find it in the **Tool menu**, under Plugin Master. You only need the prop placement toolbar, so remove all the others. It has many options, such as creating shapes, using gravity or simply pinning the object (the most useful one). It will place these objects in its own hierarchy (in Prefab World Builder > Palette > Pin, for example) so make sure to open it the first time you pin objects. Also open the Palette tab and place it next to the hierarchy to collect objects in Archviz for example. 
 
