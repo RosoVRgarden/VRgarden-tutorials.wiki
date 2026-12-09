@@ -30,7 +30,10 @@ For more information, watch the excellent tutorial on splines by the Unity team.
 
 Also, install Rowlan's [Spline Tools for Unity Splines](https://assetstore.unity.com/packages/tools/utilities/spline-tools-for-unity-splines-371434) which provides more options.
 
-Other spline packages:
+## Other spline packages:
 <br>[Spline Architect](https://assetstore.unity.com/packages/package/324111)
 <br>[Spline Mesher Pro](https://assetstore.unity.com/packages/package/338468)
 <br>[Dreamteck Splines](https://assetstore.unity.com/packages/tools/utilities/dreamteck-splines-61926) | [User Manual](https://dreamteck-splines.netlify.app/#/)
+
+## Examples
+[Procedural Buildings](https://www.youtube.com/watch?v=FYmudT12NcI)
