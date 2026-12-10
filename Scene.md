@@ -14,7 +14,20 @@ QuickNav
 
 ## Asset Management
 
-**Unity Asset Library**: Currently in an experimental phase (so it may crash or have other issues), the Asset Library is one of the most promising and easy-to-use tools available at the moment. You can search for an asset across all of your purchased assets, preview it and place it in your scene. To do this, click the **Settings button** on the right, select **My Assets** and choose the **Realistic style**. Install it through the package manager, by entering the following in the name field: **com.unity.asset-library**. More details about the [installation](https://docs.unity.com/en-us/asset-store/asset-library/plugin-introduction).
+**Unity Asset Library**: Currently in an experimental phase (so it may crash or have other issues), the Asset Library is one of the most promising and easy-to-use tools available at the moment. You can search for an asset across all of your purchased assets, preview it and place it in your scene. 
+
+**Install the plug-in**<br>
+1. To install the Asset Library plug-in, follow these steps:
+With your project open in the Unity Editor, select [Install the Asset Library plug-in](com.unity3d.kharma:upmpackage/com.unity.asset-library). The Package Manager window opens with the package name already entered. Select Install. If the link doesn't open the Package Manager window, install the plug-in by name instead:
+Select Add (+) > Install package by name. In the package name field, enter com.unity.asset-library. Select Install.
+
+2. Open the Asset Library window (Select Window > Asset Library).
+
+3. In the final step, you will need to link your project to an organisation selected. 
+Choose Roso-VR-garden and choose project (7). Click Link. More details about the [installation](https://docs.unity.com/en-us/asset-store/asset-library/plugin-introduction).
+
+**Using the Asset Library**<br>
+To use the library, click the **Show filtering Options** on the right then select **My Assets** and choose the **Realistic style** to get the best quality assets. Find your asset (a chair, a bed, a lamp, ...) and drag them in the scene. You will see a mesh until the object is properly downloaded. If you want to cancel, you can go to the Background Tasks window and  cancel them.
 
 <p align="left"><img src="images/assetlibrary.jpg"></p>
 
