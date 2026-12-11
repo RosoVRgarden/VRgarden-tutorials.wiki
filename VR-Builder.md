@@ -80,16 +80,15 @@ Videos from the [MindPort YouTube channel](https://www.youtube.com/@MindPort), t
 
 ### Movement and animation
 
-| Video | Length | Posted |
+| Video | Length |
 |---|---|---|
-| [How to teleport in VR using VR Builder](https://www.youtube.com/watch?v=FinBYWMzm1w) | 7:51 |
 | [How to use Unity's Animator with VR Builder](https://www.youtube.com/watch?v=vEBvg-6oNiQ) | 4:26 |
 | [Rotate Around Axis Behavior Tutorial](https://www.youtube.com/watch?v=hPrTJUEPH7w) | 4:22 |
 | [Create quick and easy animations for VR – Animations for VR Builder](https://www.youtube.com/watch?v=0wZG9VLPumY) | 1:20 |
 
 ### Projects
 
-| Video | Length | Posted |
+| Video | Length |
 |---|---|---|
 | [How to create an Exploded View using VR Builder](https://www.youtube.com/watch?v=ZlTitWsRYIM) | 7:21 |
 | [How to create a barcode scanner to use with VR Builder](https://www.youtube.com/watch?v=F-_-2NVhQaM) | 19:29 |
@@ -97,7 +96,7 @@ Videos from the [MindPort YouTube channel](https://www.youtube.com/@MindPort), t
 
 ## Features and updates
 
-| Video | Length | Posted |
+| Video | Length |
 |---|---|---|
 | [AI Intent Recognition for VR Builder](https://www.youtube.com/watch?v=BWZFYW2cw4w) | 2:00 |
 | [VR Builder – Hand-Tracking Support Trailer](https://www.youtube.com/watch?v=XcDA4zFg_ZY) | 0:41 |
@@ -109,7 +108,7 @@ Videos from the [MindPort YouTube channel](https://www.youtube.com/@MindPort), t
 
 ## Other videos
 
-| Video | Length | Posted |
+| Video | Length |
 |---|---|---|
 | [Deloitte Case Study](https://www.youtube.com/watch?v=CWYAvRssuug) | 0:44 | 
 | [Unboxing HTC XR Elite](https://www.youtube.com/watch?v=NO1GAzEtolk) | 6:19 |
