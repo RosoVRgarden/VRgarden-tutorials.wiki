@@ -67,21 +67,21 @@ Videos from the [MindPort YouTube channel](https://www.youtube.com/@MindPort), t
 
 ### Getting started
 
-| Video | Length | Posted |
-|---|---|---|
+| Video | Length |
+|---|---|
 | [Intro to VR Builder and VR App Development](https://www.youtube.com/watch?v=k8byXiyU_5U) | 4:51 |
 | [How to Make Objects Grabbable in VR & Place Them in the Right Position](https://www.youtube.com/watch?v=V1Lb3lPkmKs) | 4:33 |
 ### Snap zones
 
-| Video | Length | Posted |
-|---|---|---|
+| Video | Length |
+|---|---|
 | [How to Customize and Interact with Snapzones](https://www.youtube.com/watch?v=7pWDi05Osf8) | 3:45 |
 | [How to Snap Multiple Objects Into the Same Snapzone](https://www.youtube.com/watch?v=EUI3ymuvEG8) | 3:11 |
 
 ### Movement and animation
 
 | Video | Length |
-|---|---|---|
+|---|---|
 | [How to use Unity's Animator with VR Builder](https://www.youtube.com/watch?v=vEBvg-6oNiQ) | 4:26 |
 | [Rotate Around Axis Behavior Tutorial](https://www.youtube.com/watch?v=hPrTJUEPH7w) | 4:22 |
 | [Create quick and easy animations for VR – Animations for VR Builder](https://www.youtube.com/watch?v=0wZG9VLPumY) | 1:20 |
@@ -89,7 +89,7 @@ Videos from the [MindPort YouTube channel](https://www.youtube.com/@MindPort), t
 ### Projects
 
 | Video | Length |
-|---|---|---|
+|---|---|
 | [How to create an Exploded View using VR Builder](https://www.youtube.com/watch?v=ZlTitWsRYIM) | 7:21 |
 | [How to create a barcode scanner to use with VR Builder](https://www.youtube.com/watch?v=F-_-2NVhQaM) | 19:29 |
 | [Community Contribution – Levers & Buttons for VR Builder (Nicolas Cabello)](https://www.youtube.com/watch?v=axIEIfzwDdM) | 3:44 |
@@ -97,7 +97,7 @@ Videos from the [MindPort YouTube channel](https://www.youtube.com/@MindPort), t
 ## Features and updates
 
 | Video | Length |
-|---|---|---|
+|---|---|
 | [AI Intent Recognition for VR Builder](https://www.youtube.com/watch?v=BWZFYW2cw4w) | 2:00 |
 | [VR Builder – Hand-Tracking Support Trailer](https://www.youtube.com/watch?v=XcDA4zFg_ZY) | 0:41 |
 | [New Major VR Builder Version v5 supporting Unity 6 and XRI 3.0](https://www.youtube.com/watch?v=WoXwb26_3aQ) | 1:55 |
@@ -109,7 +109,7 @@ Videos from the [MindPort YouTube channel](https://www.youtube.com/@MindPort), t
 ## Other videos
 
 | Video | Length |
-|---|---|---|
+|---|---|
 | [Deloitte Case Study](https://www.youtube.com/watch?v=CWYAvRssuug) | 0:44 | 
 | [Unboxing HTC XR Elite](https://www.youtube.com/watch?v=NO1GAzEtolk) | 6:19 |
 | [Unboxing ThinkReality VRX from Lenovo](https://www.youtube.com/watch?v=aMylyvWTbO4) | 4:23 |
