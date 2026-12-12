@@ -30,7 +30,7 @@ Normal maps: carry surface detail in a texture instead of in geometry.
 
 ## 3. Draw things together (batching)
 
-Mainly saves CPU and draw calls.
+Mainly saves CPU and draw calls. Check the [[Draw Calls]] page for more details.
 
 Static batching, GPU instancing, the SRP Batcher and the GPU Resident Drawer.
 Mesh combining (MeshFusion, Mesh Baker).
