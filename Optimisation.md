@@ -17,7 +17,7 @@ Streaming loads only the part of the world near the player (World Streamer, addi
 
 ## 2. Draw a cheaper version (level of details)
 
-Mainly saves GPU vertex work. See [[LOD]] page.
+Mainly saves GPU vertex work. See the [[LOD]] page.
 
 LOD: lower-poly versions of a mesh at a distance (Mantis, AutoLOD).
 Impostors and billboards: flat cards that stand in for distant 3D objects (Starasgames Impostors, TVE).
@@ -30,7 +30,7 @@ Normal maps: carry surface detail in a texture instead of in geometry.
 
 ## 3. Draw things together (batching)
 
-Mainly saves CPU and draw calls. Check the [[Draw Calls]] page for more details.
+Mainly saves CPU and draw calls. See the [[Draw Calls]] page for more details.
 
 Static batching, GPU instancing, the SRP Batcher and the GPU Resident Drawer.
 Mesh combining (MeshFusion, Mesh Baker).
