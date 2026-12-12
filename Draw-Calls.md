@@ -1,0 +1,33 @@
+# Reducing draw calls in Unity
+
+The usual order is to measure first, then fix the cheapest causes before reaching for tools.
+
+## 1. Measure before changing anything
+
+- In the Game view, open **Stats**. The number that matters most in URP is **SetPass calls** (how often the shader/material state changes), more than "Batches".
+- Use the **Frame Debugger** (Window → Analysis) to see exactly why two draws weren't batched together. It tells you the reason, e.g. "different materials" or "objects affected by different lights".
+- Use the **Profiler** to check whether you're limited by the CPU (draw calls) or the GPU (fill rate, shadows). Reducing draw calls only helps if the CPU is the bottleneck.
+
+## 2. Built-in Unity tricks
+
+- **Single Pass Instanced stereo rendering** (XR Plug-in Management → OpenXR → Render Mode). Multi-pass draws everything twice, once per eye, so check this first.
+- **GPU Resident Drawer** (Unity 6). In the URP asset, turn it on and switch the renderer to Forward+. In Graphics settings, set BatchRendererGroup Variants to "Keep All". After that, repeated meshes like plants, chairs and columns are instanced automatically. You can also turn on **GPU Occlusion Culling** alongside it. For architectural scenes this is often the single biggest win.
+- **SRP Batcher**: keep it on, and use as few *different shaders* as possible. Many materials that share one shader are cheap; many shaders are expensive.
+- **Share materials.** In scripts, `renderer.material` silently makes a copy of the material, so use `sharedMaterial` instead. Texture atlases let several objects share one material.
+- **Static batching**: tick *Static* on objects that never move, like buildings and terrain props.
+- **Lights and shadows** add hidden draw calls, because every shadow-casting object is drawn again for each light and each cascade. Bake what you can, lower the shadow distance and cascade count, and untick *Cast Shadows* on small props.
+- **Culling**: bake Occlusion Culling for interiors, reduce the camera far plane, and add LOD Groups. Terrain trees and details should use *Draw Instanced*.
+- Transparent materials (glass, foliage) don't batch well, so use them sparingly.
+
+## 3. Finishing Tools (VRgarden)
+
+- **Auto VR Optimizer** (Valem): a good first step. It scans the project and scenes for VR performance issues and fixes most of them in one click.
+- **MeshFusion Pro**, **Advanced Culling System 2**, and **MeshFusion & Advanced Culling Integration** (all New Game Studio) form the core pipeline. MeshFusion combines static objects and LOD Groups (and dynamic ones that can still move), ACS culls meshes, LODs and lights, and the integration package makes the two work together.
+- **The Visual Engine (TVE)**: optimises vegetation, which is usually the biggest draw-call source in VRgarden scenes.
+- **Bakery**: baked lighting removes realtime shadow passes, which means fewer draw calls.
+
+Also useful:
+
+- **Mantis LOD Editor** or **AutoLOD** generate LODs. These mostly cut triangles, not draw calls.
+- **Mesh Baker** combines meshes and builds texture atlases. **Super Level Optimizer 2** is easy to use but its impact isn't striking.
+- **World Streamer 2** is for very large worlds.
