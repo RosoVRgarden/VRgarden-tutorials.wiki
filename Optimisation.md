@@ -15,9 +15,9 @@ Streaming loads only the part of the world near the player (World Streamer, addi
 - **Unity:** frustum culling (automatic), Occlusion Culling (Window → Rendering), GPU Occlusion Culling with the GPU Resident Drawer, the camera far plane, `Camera.layerCullDistances`, Light/Shadow distance in the URP asset, and Additive scenes / Addressables for streaming.
 - **VRgarden:**: Advanced Culling System 2 (meshes, LOD Groups, lights), MeshFusion & Advanced Culling Integration, World Streamer 2 for large worlds.
 
-## 2. Draw a cheaper version (simplification)
+## 2. Draw a cheaper version (level of details)
 
-Mainly saves GPU vertex work.
+Mainly saves GPU vertex work. See [[LOD]] page.
 
 LOD: lower-poly versions of a mesh at a distance (Mantis, AutoLOD).
 Impostors and billboards: flat cards that stand in for distant 3D objects (Starasgames Impostors, TVE).
