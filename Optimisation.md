@@ -12,8 +12,8 @@ Distance culling uses per-layer cull distances and the camera far plane.
 Light and shadow culling limits how far lights and shadows reach. Advanced Culling System does this.
 Streaming loads only the part of the world near the player (World Streamer, additive scenes).
 
-**Unity:** frustum culling (automatic), Occlusion Culling (Window → Rendering), GPU Occlusion Culling with the GPU Resident Drawer, the camera far plane, `Camera.layerCullDistances`, Light/Shadow distance in the URP asset, and Additive scenes / Addressables for streaming.
-**VRgarden:**: Advanced Culling System 2 (meshes, LOD Groups, lights), MeshFusion & Advanced Culling Integration, World Streamer 2 for large worlds.
+- **Unity:** frustum culling (automatic), Occlusion Culling (Window → Rendering), GPU Occlusion Culling with the GPU Resident Drawer, the camera far plane, `Camera.layerCullDistances`, Light/Shadow distance in the URP asset, and Additive scenes / Addressables for streaming.
+- **VRgarden:**: Advanced Culling System 2 (meshes, LOD Groups, lights), MeshFusion & Advanced Culling Integration, World Streamer 2 for large worlds.
 
 ## 2. Draw a cheaper version (simplification)
 
