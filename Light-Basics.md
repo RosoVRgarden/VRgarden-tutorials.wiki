@@ -1,4 +1,4 @@
-# VRgarden tutorials: Light Basics - Building and Environment
+# Light Basics - Building and Environment
 
 1. When you import a building, select ‘Generate UV’ in the import tab.
 
