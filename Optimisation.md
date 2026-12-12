@@ -26,7 +26,7 @@ Mesh decimation and cleanup: fewer triangles overall (MeshKit).
 Normal maps: carry surface detail in a texture instead of in geometry.
 
 - **Unity:** the Mesh LOD generator in Unity 6, and normal maps. LOD Group component with LOD Cross-fade, terrain tree billboards, 
-- **VRgarden:** Mantis LOD Editor**, AutoLOD**, **MeshKit**, ★ **The Visual Engine** (vegetation LODs and impostors). Amplify Impostors and TVE's Amplify Impostors module aren't officially supported in VR.
+- **VRgarden:** Mantis LOD Editor, AutoLOD, The Visual Engine (vegetation LODs and impostors). Amplify Impostors and TVE's Amplify Impostors module aren't officially supported in VR.
 
 ## 3. Draw things together (batching)
 
