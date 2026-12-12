@@ -3,9 +3,9 @@
 A VR headset must show a new image 72–120 times per second for each eye (this is known as the headset’s refresh rate, which ranges from 72 Hz to 120 Hz). If the computer can’t keep up, the image stutters and you may feel sick. Optimising is an important part of the work. The size of your site, the vegetation, the size of your buildings, the textures, the furniture and the characters all count against your performance budget, and your graphics card is either capable of running it or not.
 
 
-In the tools menu, there are a few tools to help you. One of them is the Optimiser. Find it in **Tools › VRgarden › Optimiser** (or right-click an FBX › **VRgarden › Optimiser**). 
+In the tools menu, there are a few tools to help you. One of them is the Optimiser. Find it in **Tools › Optimiser**.
 
-Each line has a dot: 🟢 fine · 🔵 info · 🟠 check · 🔴 problem. **Hover over a line** for the explanation.
+Each line has a dot: 🟢 fine · 🔵 info · 🟠 check · 🔴 problem. Hover over a line for tips and explanations.
 
 ---
 
