@@ -1,4 +1,4 @@
-# VRgarden tutorials: Light Settings
+# Light Settings
 
 If you are new to the light settings, have a look at the following tutorial [Lightmapping](https://www.youtube.com/watch?v=Dv2CtcvkA4Q).
 
