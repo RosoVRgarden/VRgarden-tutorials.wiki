@@ -56,12 +56,12 @@
 * [[Optimisation]]
 * [[LOD]]
 * [[Meta Quest]]
-* [[Artificial Intelligence]]
 
 **Experiments**
+* [[Artificial Intelligence]]
+* [[AI tools]]
 * [[Gaussian Splatting]]
 * [[Texture]]
-* [[AI tools]]
 
 **Equipment**
 * [[Install Meta Quest]]
