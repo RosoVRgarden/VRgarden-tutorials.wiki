@@ -28,11 +28,7 @@ Normal maps: carry surface detail in a texture instead of in geometry.
 
 ## 3. Draw things together (batching)
 
-Mainly saves CPU and draw calls. See the [[Draw Calls]] page for more details.
-
-Static batching, GPU instancing, the SRP Batcher and the GPU Resident Drawer.
-Mesh combining (MeshFusion, Mesh Baker).
-Texture atlases and shared materials, so that objects can actually be batched together.
+Mainly saves CPU and draw calls. See the [[Draw Calls]] page for more details. Batching is grouping meshes together to reduce the draw calls. Use Static batching, GPU instancing, the SRP Batcher and the GPU Resident Drawer. Texture atlases and shared materials, so that objects can actually be batched together.
 
 - **Unity:** SRP Batcher, GPU Resident Drawer, Static batching, Enable GPU Instancing on materials, terrain Draw Instanced, and `Graphics.RenderMeshInstanced` from code.
 - **VRgarden:** MeshFusion Pro, Mesh Baker (combining plus texture atlases), Infini GRASS GPU Vegetation (instanced grass).
