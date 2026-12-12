@@ -35,10 +35,6 @@
 * [[Decal]]
 * [[Troubleshooting]]
 
-**Interior**
-* [[Archviz Pro]]
-* [[Survivor Base]]
-
 **VR Tutorials**
 * [[Controllers]]
 * [[Doors]]
