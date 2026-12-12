@@ -1,6 +1,6 @@
 # Reducing draw calls in Unity
 
-The usual order is to measure first, then fix the cheapest causes before reaching for tools.
+A draw call is a command sent from the CPU (via a graphics API like DirectX, Vulkan, or Metal) to the GPU telling it what geometry to render and how to render it. In plain terms, the CPU says: "Here is this mesh, with this material and texture—draw it on screen." Even if a mesh is small or simple, preparing and issuing each draw call takes CPU work and can become a performance bottleneck when there are too many of them. The usual order is to measure first, then fix the cheapest causes before reaching for tools.
 
 ## 1. Measure before changing anything
 
@@ -8,7 +8,14 @@ The usual order is to measure first, then fix the cheapest causes before reachin
 - Use the **Frame Debugger** (Window → Analysis) to see exactly why two draws weren't batched together. It tells you the reason, e.g. "different materials" or "objects affected by different lights".
 - Use the **Profiler** to check whether you're limited by the CPU (draw calls) or the GPU (fill rate, shadows). Reducing draw calls only helps if the CPU is the bottleneck.
 
-## 2. Built-in Unity tricks
+## 2. How to reduce draw calls
+
+- Combine materials & atlas textures: Merge textures into a texture atlas and reduce the number of separate materials on your assets.
+- Use GPU instancing: Draw multiple copies of the same mesh using the same material in a single call (great for foliage, props, or repeated structures).
+- Batch or merge meshes: Group static objects that share materials/render states so the engine can submit them together rather than switching states repeatedly.
+- Cull what isn't visible: Rely on frustum/occlusion culling and LODs so off-screen or distant objects don't waste draw calls.
+
+## 3. Built-in Unity tricks
 
 - **Single Pass Instanced stereo rendering** (XR Plug-in Management → OpenXR → Render Mode). Multi-pass draws everything twice, once per eye, so check this first.
 - **GPU Resident Drawer** (Unity 6). In the URP asset, turn it on and switch the renderer to Forward+. In Graphics settings, set BatchRendererGroup Variants to "Keep All". After that, repeated meshes like plants, chairs and columns are instanced automatically. You can also turn on **GPU Occlusion Culling** alongside it. For architectural scenes this is often the single biggest win.
@@ -19,7 +26,7 @@ The usual order is to measure first, then fix the cheapest causes before reachin
 - **Culling**: bake Occlusion Culling for interiors, reduce the camera far plane, and add LOD Groups. Terrain trees and details should use *Draw Instanced*.
 - Transparent materials (glass, foliage) don't batch well, so use them sparingly.
 
-## 3. Finishing Tools (VRgarden)
+## 4. Finishing Tools (VRgarden)
 
 - **Auto VR Optimizer** (Valem): a good first step. It scans the project and scenes for VR performance issues and fixes most of them in one click.
 - **MeshFusion Pro**, **Advanced Culling System 2**, and **MeshFusion & Advanced Culling Integration** (all New Game Studio) form the core pipeline. MeshFusion combines static objects and LOD Groups (and dynamic ones that can still move), ACS culls meshes, LODs and lights, and the integration package makes the two work together.
