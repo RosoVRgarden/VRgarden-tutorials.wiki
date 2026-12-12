@@ -113,7 +113,3 @@ Combines many small objects into a few bigger meshes, so Unity has far fewer obj
 
 [MeshFusion & Advanced Culling Integration](https://assetstore.unity.com/packages/slug/346852)
 An add-on that makes MeshFusion Pro and Advanced Culling System 2 work together, so combined meshes can still be hidden when they are out of view.
-
-[Super Level Optimizer 2](https://assetstore.unity.com/packages/slug/319098)
-*New Game Studio · Unity 6 · VR*
-Combines the meshes and materials of a whole level automatically. Easy to use, but the performance gain is modest.
