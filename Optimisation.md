@@ -1,6 +1,6 @@
 # Unity optimisation techniques and tools
 
-Optimisation techniques grouped into seven families by strategy, meaning how each one saves work. Each family lists the built-in Unity tools first, then the matching assets from the VRgarden library.
+Optimisation techniques grouped into seven families by strategy, meaning how each one saves work. Each family lists the built-in Unity tools first, then the matching assets from the VRgarden library. A good tool in the VRgarden is the [[Optimiser]].
 
 ## 1. Don't draw it (culling)
 
