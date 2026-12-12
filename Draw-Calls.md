@@ -28,8 +28,18 @@ A draw call is a command sent from the CPU (via a graphics API like DirectX, Vul
 
 ## 4. Finishing Tools (VRgarden)
 
-- **Auto VR Optimizer** (Valem): a good first step. It scans the project and scenes for VR performance issues and fixes most of them in one click.
-- **MeshFusion Pro**, **Advanced Culling System 2**, and **MeshFusion & Advanced Culling Integration** (all New Game Studio) form the core pipeline. MeshFusion combines static objects and LOD Groups (and dynamic ones that can still move), ACS culls meshes, LODs and lights, and the integration package makes the two work together.
+[Auto VR Optimizer](https://assetstore.unity.com/packages/tools/utilities/auto-vr-optimizer-318687)
+Scans your project settings, scenes and files for common VR performance problems and lists them as "tickets". You can read each one and fix most of them in one click.
+
+[Advanced Culling System 2](https://assetstore.unity.com/packages/slug/272830)
+Hides everything the camera cannot see, such as objects behind walls or outside the view, so Unity does not waste time drawing them. Works with meshes, LOD Groups, lights and custom objects.
+
+[MeshFusion Pro: Ultimate Optimization Tool](https://assetstore.unity.com/packages/slug/255560)
+Combines many small objects into a few bigger meshes, so Unity has far fewer objects to draw (fewer draw calls). Useful for scenes full of props, furniture or modular pieces.
+
+[MeshFusion & Advanced Culling Integration](https://assetstore.unity.com/packages/slug/346852)
+An add-on that makes MeshFusion Pro and Advanced Culling System 2 work together, so combined meshes can still be hidden when they are out of view.
+
 - **The Visual Engine (TVE)**: optimises vegetation, which is usually the biggest draw-call source in VRgarden scenes.
 - **Bakery**: baked lighting removes realtime shadow passes, which means fewer draw calls.
 
