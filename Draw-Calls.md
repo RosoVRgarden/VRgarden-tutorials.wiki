@@ -40,11 +40,10 @@ Combines many small objects into a few bigger meshes, so Unity has far fewer obj
 [MeshFusion & Advanced Culling Integration](https://assetstore.unity.com/packages/slug/346852)
 An add-on that makes MeshFusion Pro and Advanced Culling System 2 work together, so combined meshes can still be hidden when they are out of view.
 
-- **The Visual Engine (TVE)**: optimises vegetation, which is usually the biggest draw-call source in VRgarden scenes.
-- **Bakery**: baked lighting removes realtime shadow passes, which means fewer draw calls.
-
 Also useful:
 
+- **The Visual Engine (TVE)**: optimises vegetation, which is usually the biggest draw-call source in VRgarden scenes.
+- **Bakery**: baked lighting removes realtime shadow passes, which means fewer draw calls.
 - **Mantis LOD Editor** or **AutoLOD** generate LODs. These mostly cut triangles, not draw calls.
-- **Mesh Baker** combines meshes and builds texture atlases. **Super Level Optimizer 2** is easy to use but its impact isn't striking.
+- **Mesh Baker** combines meshes and builds texture atlases.
 - **World Streamer 2** is for very large worlds.
