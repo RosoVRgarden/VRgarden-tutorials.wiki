@@ -100,5 +100,5 @@ These families overlap. The biggest gains in VRgarden-type scenes usually come f
 The library is strong on families 1–4, partial on 5–6, and thin on 7. If you want to fill a gap, the obvious one is GPU instancing for large numbers of props and trees beyond terrain. Something like GPU Instancer Pro would cover it, though Unity 6's GPU Resident Drawer now does a lot of that for free.
 
 ## Ressources
-[Unity Optimisation](https://docs.unity.com/en-us/engine/6000.3/manual/analysis)
-[Unity Optimization: Complete Mesh Combining Tu](https://www.youtube.com/watch?v=han6RdRcxrQ)
+[Unity Optimisation](https://docs.unity.com/en-us/engine/6000.3/manual/analysis)<br>
+[Unity Optimization: Complete Mesh Combining Tutorial](https://www.youtube.com/watch?v=han6RdRcxrQ)
