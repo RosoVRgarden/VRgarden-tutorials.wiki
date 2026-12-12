@@ -111,4 +111,6 @@ In URP, there are different **rendering paths** that you can change in **Assets>
 | Forward+       | VR PCVR, Indoor scenes | Many | Partial | Excellent | Mixed | Medium |
 | Deferred       | PC/console realism | Many | No | Mixed | No | High memory |
 
+## Resources
+
 Unity has published an in-depth tutorial on [URP for Unity 6](https://www.youtube.com/watch?v=HCXCmHgV7Sk)
