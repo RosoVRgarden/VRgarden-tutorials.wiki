@@ -13,26 +13,26 @@ Based on the video [Easy Way How to Import MetaHuman into Unreal Engine 5.6](htt
 
 ---
 
-## 1. Download the MetaHuman core data (0:16)
+## 1. Download the MetaHuman core data
 
 1. In the Epic Games Launcher, open **Unreal Engine > Library**.
 2. Next to your 5.6 install, open the **drop-down menu** (the small arrow by Launch) and choose **Options**.
 3. Scroll down, tick **MetaHuman Creator Core Data** and click **Apply**.
 4. Wait while it initialises and downloads, then **Launch** the engine.
 
-## 2. Enable the MetaHuman Creator plugin (0:38)
+## 2. Enable the MetaHuman Creator plugin
 
 1. Open your project, then **Edit > Plugins**.
 2. Search for **metahuman** and tick **MetaHuman Creator**.
 3. Accept the warning that the plugin is in beta, then click **Restart Now**.
 
-## 3. Create a MetaHuman character asset (0:56)
+## 3. Create a MetaHuman character asset
 
 1. In the **Content Browser**, right-click and choose **MetaHuman > MetaHuman Character**.
 2. Give it a name.
 3. Double-click the new asset to open it.
 
-### Fix: "Missing project settings" (1:09)
+### Fix: "Missing project settings"
 
 The first time you open it, a message says some project settings are missing.
 
@@ -48,7 +48,7 @@ The first time you open it, a message says some project settings are missing.
 
 ## 5. Download textures and rig the character
 
-### Fix: texture download error (1:53)
+### Fix: texture download error
 
 Clicking **Download textures** can fail with an error. To fix it:
 
@@ -62,14 +62,14 @@ Clicking **Download textures** can fail with an error. To fix it:
 - While the rig is in place, the character can't be edited. Click **Remove Rig** if you want to change it, then download the textures and **Create Full Rig** again.
 - Turn on **playback** and press play to preview the rigged MetaHuman in a pose.
 
-## 6. Assemble the MetaHuman (3:38)
+## 6. Assemble the MetaHuman
 
 1. Open the **Assembly** section.
 2. Click **Assemble**. Unreal builds a ready-to-use Blueprint for the character.
 
 **Issue:** sometimes you need to go back to the level and open the MetaHuman again to see the **Assemble** button.
 
-## 7. Put the MetaHuman in a level (4:04)
+## 7. Put the MetaHuman in a level
 
 1. Open a level, for example the **First Person** template.
 2. In the Content Browser, open the **MetaHumans** folder and find your character's Blueprint (named **BP_** followed by the character name).
