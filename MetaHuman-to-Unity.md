@@ -104,3 +104,7 @@ The importer is still being tested, so there may be issues with the character, t
 | Texture download fails | Sign in at metahuman.com with your Epic account, then **Create Full Rig** and download again |
 | Can't edit the character | **Remove Rig**, edit, then rig again |
 | Character looks grey or unfinished in Play | Wait for shaders to finish compiling |
+
+## More
+
+[Metahuman vs Character Creator](https://www.youtube.com/watch?v=ceNsJupyD5k)
