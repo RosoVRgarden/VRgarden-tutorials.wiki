@@ -34,6 +34,8 @@ Mainly saves CPU and draw calls. See the [[Draw Calls]] page for more details. B
 
 Note: Unity uses additional GPU memory to store the combined meshes, even if the meshes are the same. For example, marking trees as static in a dense forest environment can have a large impact on memory. If static batching uses too much memory, combine meshes manually instead. Use **Super Level Optimizer 2** (static objects), MeshFusion Pro (dynamic objects), Mesh Baker (combining plus texture atlases), Infini GRASS GPU Vegetation (instanced grass).
 
+This video by Game Dev Box explains what is [combining Meshes](https://www.youtube.com/watch?v=K-zw3QFaTqg) in Unity
+
 ## 4. Compute it once (precomputation)
 
 Saves GPU and CPU at runtime.
