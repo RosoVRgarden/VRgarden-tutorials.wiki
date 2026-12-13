@@ -38,7 +38,7 @@ The installation will start and you will get a new menu in Unity called Reallusi
 
 ## More tutorials
 
-Import the [FBX in Unity](https://www.youtube.com/watch?v=tgirPjknAv4&amp;t=57s)<br>
+[Import Motion in Unity](https://www.youtube.com/watch?v=tgirPjknAv4&amp;t=57s)<br>
 [Character Creator UI](https://www.youtube.com/watch?v=mhhRAfEPmvU&list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE&index=5)<br>
 [Character model head and body](https://www.youtube.com/watch?v=nxXIC_OXUtQ&list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE&index=6)<br>
 [Headshot 2.0](https://www.youtube.com/watch?v=CVLGXsJoosc&list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE&index=12)<br>
