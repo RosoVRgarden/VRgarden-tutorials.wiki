@@ -1,6 +1,6 @@
 # Unity optimisation techniques and tools
 
-Optimisation techniques grouped into seven families by strategy, meaning how each one saves work. Each family lists the built-in Unity tools first, then the matching assets from the VRgarden library. A good tool in the VRgarden is the [[Optimiser]].
+Optimisation techniques grouped into seven families by strategy, meaning how each one saves work. Each family lists the built-in Unity tools first, then the matching assets from the VRgarden library. A good tool to get a grasp on the situation is the VRgarden is the [[Optimiser]]. In the assets, I recommend: Super Level Optimizer 2 (reduce Draw Calls), Advanced Culling System 2 (Cull Meshes, LODGroups, Lights). 
 
 ## 1. Don't draw it (culling)
 
@@ -10,8 +10,8 @@ Culling skips objects outside the camera's view. It's automatic. Occlusion culli
 Distance culling uses per-layer cull distances and the camera far plane.
 Light and shadow culling limits how far lights and shadows reach. Streaming loads only the part of the world near the player (World Streamer, additive scenes).
 
-- **Unity:** frustum culling (automatic), Occlusion Culling (Window → Rendering), GPU Occlusion Culling with the GPU Resident Drawer (URP Asset: SRP Batcher, GPU Resident Drawer to Instanced Drawing; the camera far plane, Light/Shadow distance in the URP asset, and Additive scenes / Addressables for streaming.
-- **VRgarden:**: Advanced Culling System 2 (meshes, LOD Groups, lights), MeshFusion & Advanced Culling Integration, World Streamer 2 for large worlds.
+- Unity:frustum culling (automatic), Occlusion Culling (Window → Rendering), GPU Occlusion Culling with the GPU Resident Drawer (URP Asset: SRP Batcher, GPU Resident Drawer to Instanced Drawing; the camera far plane, Light/Shadow distance in the URP asset, and Additive scenes / Addressables for streaming.
+- VRgarden:: **Advanced Culling System 2** (meshes, LOD Groups, lights), MeshFusion & Advanced Culling Integration, World Streamer 2 for large worlds.
 
 ## 2. Draw a cheaper version (level of details)
 
@@ -23,15 +23,16 @@ HLOD (hierarchical LOD): whole clusters of objects replaced by one simplified me
 Mesh decimation and cleanup: fewer triangles overall (MeshKit).
 Normal maps: carry surface detail in a texture instead of in geometry.
 
-- **Unity:** the Mesh LOD generator in Unity 6, and normal maps. LOD Group component with LOD Cross-fade, terrain tree billboards, 
-- **VRgarden:** Mantis LOD Editor, AutoLOD, The Visual Engine (vegetation LODs and impostors). Amplify Impostors and TVE's Amplify Impostors module aren't officially supported in VR.
+- Unity: Mesh LOD generator in Unity 6, LOD Group component with LOD Cross-fade, terrain tree billboards, 
+- VRgarden: Mantis LOD Editor, AutoLOD, The Visual Engine (vegetation LODs and impostors).
 
 ## 3. Draw things together (batching)
 
 Mainly saves CPU and draw calls. See the [[Draw Calls]] page for more details. Batching is grouping meshes together to reduce the draw calls. Use Static batching, GPU instancing, the SRP Batcher and the GPU Resident Drawer. Texture atlases and shared materials, so that objects can actually be batched together.
 
-- **Unity:** SRP Batcher, GPU Resident Drawer, Static batching, Enable GPU Instancing on materials, terrain Draw Instanced, and `Graphics.RenderMeshInstanced` from code.
-- **VRgarden:** MeshFusion Pro, Mesh Baker (combining plus texture atlases), Infini GRASS GPU Vegetation (instanced grass).
+- Unity: SRP Batcher, GPU Resident Drawer, Static batching, Enable GPU Instancing on materials, terrain Draw Instanced, and `Graphics.RenderMeshInstanced` from code.
+
+Note: Unity uses additional GPU memory to store the combined meshes, even if the meshes are the same. For example, marking trees as static in a dense forest environment can have a large impact on memory. If static batching uses too much memory, combine meshes manually instead. Use **Super Level Optimizer 2** (static objects), MeshFusion Pro (dynamic objects), Mesh Baker (combining plus texture atlases), Infini GRASS GPU Vegetation (instanced grass).
 
 ## 4. Compute it once (precomputation)
 
@@ -41,8 +42,8 @@ Lightmaps (Bakery), light probes and reflection probes baked instead of updated 
 Baked ambient occlusion and vertex colours instead of screen-space effects.
 Baked animation or physics: pre-recorded instead of simulated.
 
-- **Unity:** Lightmapping (Progressive GPU lightmapper), Light Probes, Reflection Probes set to Baked, Adaptive Probe Volumes (Unity 6), and Animation baking at import.
-- **VRgarden:** Bakery and Bakery Real-Time Preview, Magic Light Probes (automatic probe placement), Receive GI Switcher (sets which prefabs contribute to or receive GI), AnimFuse (animation baking).
+- Unity: Lightmapping (Progressive GPU lightmapper), Light Probes, Reflection Probes set to Baked, Adaptive Probe Volumes (Unity 6), and Animation baking at import.
+- VRgarden: Bakery and Bakery Real-Time Preview, Magic Light Probes (automatic probe placement), Receive GI Switcher (sets which prefabs contribute to or receive GI), AnimFuse (animation baking).
 
 ## 5. Make each pixel cheaper (shading and fill rate)
 
@@ -54,8 +55,8 @@ Post-processing budget: drop or downgrade bloom, SSAO, depth of field and simila
 Render scale, dynamic resolution and foveated rendering in VR.
 MSAA rather than heavy post-process anti-aliasing, which is the usual choice in VR.
 
-- **Unity:** URP asset settings (Render Scale, MSAA, HDR off if unused, fewer shadow cascades), the Rendering Debugger in Overdraw mode, Shader Graph with simple shaders, Shader variant stripping, Foveated Rendering (OpenXR, if your headset supports it), and the URP Volume to limit post-processing.
-- **VRgarden:** Amplify Shader Editor and ShaderGraph Essentials for writing lean custom shaders, Atmospheric Height Fog (built for VR, much cheaper than volumetric fog), FXAA.
+- Unity: URP asset settings (Render Scale, MSAA, HDR off if unused, fewer shadow cascades), the Rendering Debugger in Overdraw mode, Shader Graph with simple shaders, Shader variant stripping, Foveated Rendering (OpenXR, if your headset supports it), and the URP Volume to limit post-processing.
+- VRgarden: Amplify Shader Editor and ShaderGraph Essentials for writing lean custom shaders, Atmospheric Height Fog (built for VR, much cheaper than volumetric fog), FXAA.
 - **Watch out for the expensive effects:** Radiant GI, Amplify Occlusion, volumetric lighting, and the Glass Shader (transparent, so overdraw). Use them sparingly in VR.
 
 ## 6. Use less memory (data)
@@ -67,8 +68,8 @@ Mesh compression, stripping unused vertex data, and turning off Read/Write on me
 Audio compression and streaming settings.
 Addressables to load and unload assets on demand.
 
-- **Unity:** Texture import settings (Max Size, compression format, mipmaps), mesh import (Mesh Compression, Read/Write off, Optimize Mesh Data), Audio import (Compressed In Memory / Streaming)
-- **VRgarden:** Asset Cleaner PRO and Maintainer 2 to find and remove unused assets.
+- Unity: Texture import settings (Max Size, compression format, mipmaps), mesh import (Mesh Compression, Read/Write off, Optimize Mesh Data), Audio import (Compressed In Memory / Streaming)
+- VRgarden: Asset Cleaner PRO and Maintainer 2 to find and remove unused assets.
 
 ## 7. Run less code (CPU logic)
 
@@ -79,13 +80,13 @@ Fewer or cheaper Update calls, and physics simplification (simple colliders, a l
 Jobs, Burst and DOTS to spread work across multiple cores.
 Animation culling: don't animate what nobody can see.
 
-- **Unity:** the Profiler (CPU, Physics, GC Alloc columns), the built-in `ObjectPool<T>`, Jobs + Burst, the Animator's Culling Mode set to "Cull Completely", physics settings (Fixed Timestep, Layer Collision Matrix, simple colliders), and Entities/DOTS for very large counts.
-- **VRgarden:** ★ Audio Manager Pro (includes pooling). For animation, Animancer Pro is lighter than complex Animator controllers. Obi simulations can run on the GPU to free up the CPU.
+- Unity: the Profiler (CPU, Physics, GC Alloc columns), the built-in `ObjectPool<T>`, Jobs + Burst, the Animator's Culling Mode set to "Cull Completely", physics settings (Fixed Timestep, Layer Collision Matrix, simple colliders), and Entities/DOTS for very large counts.
+- VRgarden: Audio Manager Pro (includes pooling). For animation, Animancer Pro is lighter than complex Animator controllers. Obi simulations can run on the GPU to free up the CPU.
 
 ## All families: diagnosis
 
-- **Unity:** Stats, Frame Debugger, Profiler, Rendering Debugger, Memory Profiler, Project Auditor.
-- **VRgarden:** Auto VR Optimizer, a good first pass before anything else.
+- Unity: Stats, Frame Debugger, Profiler, Rendering Debugger, Memory Profiler, Project Auditor.
+- VRgarden: Auto VR Optimizer, a good first pass before anything else.
 
 ## Gaps in the library
 
