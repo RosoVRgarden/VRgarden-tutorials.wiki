@@ -30,8 +30,6 @@ Normal maps: carry surface detail in a texture instead of in geometry.
 
 Mainly saves CPU and draw calls. See the [[Draw Calls]] page for more details. Batching is grouping meshes together to reduce the draw calls. Use Static batching, GPU instancing, the SRP Batcher and the GPU Resident Drawer. Texture atlases and shared materials, so that objects can actually be batched together.
 
-- Unity: SRP Batcher, GPU Resident Drawer, Static batching, Enable GPU Instancing on materials, terrain Draw Instanced, and `Graphics.RenderMeshInstanced` from code.
-
 Note: Unity uses additional GPU memory to store the combined meshes, even if the meshes are the same. For example, marking trees as static in a dense forest environment can have a large impact on memory. If static batching uses too much memory, combine meshes manually instead. Use **Super Level Optimizer 2** (static objects), MeshFusion Pro (dynamic objects), Mesh Baker (combining plus texture atlases), Infini GRASS GPU Vegetation (instanced grass).
 
 This video by Game Dev Box explains what is [combining Meshes](https://www.youtube.com/watch?v=K-zw3QFaTqg) in Unity (only meshes and no texture atlases).
