@@ -65,6 +65,7 @@ Clicking **Download textures** can fail with an error. To fix it:
 ## 6. Assemble the MetaHuman
 
 1. Open the **Assembly** section.
+2. Choose UE Optimised with a High quality (UE Cinematic is too heavy and doesn't work with well with the exporter)
 2. Click **Assemble**. Unreal builds a ready-to-use Blueprint for the character.
 
 **Issue:** sometimes you need to go back to the level and open the MetaHuman again to see the **Assemble** button.
