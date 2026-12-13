@@ -23,7 +23,13 @@ Based on the video [Easy Way How to Import MetaHuman into Unreal Engine 5.6](htt
 ## 2. Enable the MetaHuman Creator plugin
 
 1. Open your project, then **Edit > Plugins**.
+
+<p align="left"><img src="images/metahuman0.jpg" width=50%></p>
+
 2. Search for **metahuman** and tick **MetaHuman Creator**.
+
+<p align="left"><img src="images/metahuman1.jpg" width=50%></p>
+
 3. Accept the warning that the plugin is in beta, then click **Restart Now**.
 
 ## 3. Create a MetaHuman character asset
@@ -31,6 +37,8 @@ Based on the video [Easy Way How to Import MetaHuman into Unreal Engine 5.6](htt
 1. In the **Content Browser**, right-click and choose **MetaHuman > MetaHuman Character**.
 2. Give it a name.
 3. Double-click the new asset to open it.
+
+<p align="left"><img src="images/metahuman3.jpg" width=50%></p>
 
 ### Fix: "Missing project settings"
 
@@ -40,11 +48,15 @@ The first time you open it, a message says some project settings are missing.
 2. Accept the restart.
 3. After the restart, create the character asset again (step 3) and open it.
 
+<p align="left"><img src="images/metahuman4.jpg" width=50%></p>
+
 ## 4. Shape the character
 
 - Dock the MetaHuman editor window where it suits you.
 - Use the Body panel on the left to adjust the figure.
 - Under Hair and Clothing, add a hairstyle and default garments.
+
+<p align="left"><img src="images/metahuman5.jpg" width=50%></p>
 
 ## 5. Download textures and rig the character
 
@@ -61,6 +73,8 @@ Clicking **Download textures** can fail with an error. To fix it:
 
 - While the rig is in place, the character can't be edited. Click **Remove Rig** if you want to change it, then download the textures and **Create Full Rig** again.
 - Turn on **playback** and press play to preview the rigged MetaHuman in a pose.
+
+<p align="left"><img src="images/metahuman6.jpg" width=50%></p>
 
 ## 6. Assemble the MetaHuman
 
