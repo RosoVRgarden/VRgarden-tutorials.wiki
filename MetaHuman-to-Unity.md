@@ -1,6 +1,6 @@
-# Making a MetaHuman in Unreal Engine 5.6+ then export it to Unity 6.3+
+# Making a MetaHuman in Unreal Engine 5.6+ and exporting it to Unity 6.3+
 
-A step-by-step guide to making a MetaHuman character directly inside Unreal Engine 5.6, from turning on the plugins to placing the finished character in a level. It also covers errors you are likely to hit along the way. At the end, I explain how to export then import the Metahumans in Unty. 
+A step-by-step guide to making a MetaHuman character directly inside Unreal Engine 5.6, from turning on the plugins to placing the finished character in a level. It also covers errors you are likely to hit along the way. At the end, I explain how to export the MetaHuman and import it into Unity.
 
 Based on the video [Easy Way How to Import MetaHuman into Unreal Engine 5.6](https://www.youtube.com/watch?v=x-q73Yw_Tgc) by EZ Unreal (June 2025, about 4 minutes). The steps below are a summary in my own words.
 
@@ -67,31 +67,31 @@ Clicking **Download textures** can fail with an error. To fix it:
 1. Open the **Assembly** section.
 2. Click **Assemble**. Unreal builds a ready-to-use Blueprint for the character.
 
-Issue: sometimes you need to go back to the level and open Metahuman again in order to see the Assemble function.
+**Issue:** sometimes you need to go back to the level and open the MetaHuman again to see the **Assemble** button.
 
-## 7. Put the Metahuman in a level (4:04)
+## 7. Put the MetaHuman in a level (4:04)
 
 1. Open a level, for example the **First Person** template.
 2. In the Content Browser, open the **MetaHumans** folder and find your character's Blueprint (named **BP_** followed by the character name).
 3. Drag it into the level.
 4. Press **Play** (F11 for full screen). The first time, wait a moment while the shaders compile.
 
-## 8. Export the Metahuman
+## 8. Export the MetaHuman
 
-There are many ways to export a metahuman but none are yet compatible with Unity. At the moment, I have tried [GoDNA Character Export Utility] (https://www.fab.com/listings/ca55a2e2-9054-4d81-a897-3b47775d1690) and [Blender importer by Digiform] (https://www.youtube.com/watch?v=Bp9egnPTGrw).
+There are many ways to export a MetaHuman, but none of them works with Unity yet. So far, I have tried the [GoDNA Character Export Utility](https://www.fab.com/listings/ca55a2e2-9054-4d81-a897-3b47775d1690) and the [Blender importer by Digiform](https://www.youtube.com/watch?v=Bp9egnPTGrw).
 
-1. With GoDNA Character Export Utility, the easiest is to install it directly in the the [Fab store](https://www.fab.com/listings/ca55a2e2-9054-4d81-a897-3b47775d1690)
-2. To export, go to Tools > GoDNA > Export Selected MetaHuman Blueprint (or right-click the Blueprint).
-3. When it finishes the export, you get a message asking to open it in Godot but we will open it in Unity instead. 
-4. Go to the explorer / finder and go to Unreal Projects folder > {your project} > Saved > GoDNAHumanExporter. Eventual warnings and errors are explained in the folder meshes/ export_log.txt. 
-5. Move the GoDNAHumanExporter folder containing the files (for example `one.gdna`, `meshes/`, `textures/`) into an easier place to find. 
+1. The easiest way to install the GoDNA Character Export Utility is directly from the [Fab store](https://www.fab.com/listings/ca55a2e2-9054-4d81-a897-3b47775d1690).
+2. To export, go to **Tools > GoDNA > Export Selected MetaHuman Blueprint** (or right-click the Blueprint).
+3. When the export is finished, a message asks whether to open it in Godot. Skip this: we will open it in Unity instead.
+4. In File Explorer (Windows) or Finder (Mac), go to **Unreal Projects > {your project} > Saved > GoDNAHumanExporter**. Any warnings and errors are listed in `meshes/export_log.txt`.
+5. Move the GoDNAHumanExporter folder with its files (for example `one.gdna`, `meshes/`, `textures/`) somewhere easier to find.
 
-## 9. Import Metahuman in Unity
+## 9. Import the MetaHuman into Unity
 
-The project is in testing, be warned that there might be issues with the character, the dress or the animation.
+The importer is still being tested, so there may be issues with the character, the clothes or the animation.
 
-1. Import using the Tools > Metahuman Import tool. 
-2. Create a timeline, import animations, place the character like in the Character Controler importer. 
+1. Import it with **Tools > MetaHuman Import**.
+2. Create a Timeline, import the animations and place the character, as with the Character Controller importer.
 
 ---
 
