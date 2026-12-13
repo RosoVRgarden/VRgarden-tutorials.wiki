@@ -22,29 +22,23 @@ The installation will start and you will get a new menu in Unity called Reallusi
 
 1. [Getting started Video](https://www.youtube.com/watch?v=EwdMSC8UjSY)
 
-2. Once your character is ready and the Unity project is set up, you can export the character from CC4. Go to file > export > clothed character (I’m using Kevin as an example).
+2. Once your character is ready and the Unity project is set up, you can export the character from CC4. Go to file > export > clothed character.
 
 3. In the export dialogue, select **Unity 3D**, **Mesh and Motion**, **Current Animation (ALL)**, **Delete Hidden faces** and **enable Subdivision Meshes**.
 
-see: [Character Creator 4 Export](https://manual.reallusion.com/CC_and_IC_Auto_Setup_Plugin/ENU/CC_and_iC_Auto_Setup/1.0/03_for_Unity/UI-Intro-in-CC-iC-Unity-Export-FBX.htm?Highlight=unity)
+[Character Creator 4 Export](https://manual.reallusion.com/CC_and_IC_Auto_Setup_Plugin/ENU/CC_and_iC_Auto_Setup/1.0/03_for_Unity/UI-Intro-in-CC-iC-Unity-Export-FBX.htm?Highlight=unity)
 
-4. Next, find the files on your computer. You should have 4 folders/files: an fbx, an fbm and a json file, and a folder called textures. The fbm file is an FBX Material file. Import all the files to your assets in Unity. 
+4. Next, find the files on your computer. You should have 4 folders/files: **an fbx, an fbm and a json file, and a folder called textures**. An fbm file is an FBX Material file. Import all the files to your assets in Unity. 
 
-5. Go to the Reallusion menu and select import character. You will have a series of options for importing your character: Reflexive SSR eyes, Two Pass hair and Everything (under features) give the best quality. Then click build material.
+5. In Unity, the easiest is to use our own Character Creator Importer (Tools). It takes you step by from importing the Reallusion character, to building the character, helping you with the timeline, browsing animations and the placement of the character and animation in space. 
 
-6. You can then drag your character from the prefab folder to the scene (Kevin.prefab for example).
+6. in the building part, in the Reallusionm you also have a series of options for importing your character such as reflexive SSR eyes, Two Pass hair and Everything to give the best quality.
 
-7. You can tweak the material in the inspector (normal on the skin, roughness, skin colour, hair colour, ...) or tweak the face movements by selecting the CC_Base_Body prefab under Kevin. In the inspector, they are under <i>Blendshape</i>. 
-
-## Part IV Import Animations (or Motions)
-Once the character is set up, you can use animations from CC4 or Unity's Asset Store, see the tutorial [[CC4_Timeline]] if you want Unity animations.
-
-1. You can import multiple animations. Find the animation tab, right-click on one of the animations and select find file to locate them on your hard drive. Copy the entire file structure and go to the FBX export menu (see 1).</p>
-2. Select Unity 3D and only Motion this time. Then go to Custom, click on the folder icon with an arrow and paste the file structure you have just copied. Select the animation(s) that you need and deselect First Frame in Bind Pose option.
-3. Import the [FBX in Unity](https://www.youtube.com/watch?v=tgirPjknAv4&amp;t=57s).
+7. Once you character is ready, you can tweak the material in the inspector (normal on the skin, roughness, skin colour, hair colour, ...) or tweak the face movements by selecting the CC_Base_Body prefab under Kevin. In the inspector, they are under <i>Blendshape</i>. 
 
 ## More tutorials
 
+Import the [FBX in Unity](https://www.youtube.com/watch?v=tgirPjknAv4&amp;t=57s)<br>
 [Character Creator UI](https://www.youtube.com/watch?v=mhhRAfEPmvU&list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE&index=5)<br>
 [Character model head and body](https://www.youtube.com/watch?v=nxXIC_OXUtQ&list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE&index=6)<br>
 [Headshot 2.0](https://www.youtube.com/watch?v=CVLGXsJoosc&list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE&index=12)<br>
