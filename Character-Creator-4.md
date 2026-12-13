@@ -16,7 +16,7 @@
 
 The installation will start and you will get a new menu in Unity called Reallusion.
 
-<p align="left"><img src="images/character02.jpg" width=50%></p>
+<p align="left"><img src="images/character02.jpg" width=40%></p>
 
 ## Part III Character Export
 
