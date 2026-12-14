@@ -87,4 +87,6 @@ The stamps get a texture filter, so they only grow on the chosen layers.
 
 ## Tutorials
 
-[World Wizard](https://www.youtube.com/watch?v=ti_ute5vCTI) · [Genesis Pro – A New Release Introduction](https://www.youtube.com/watch?v=y4o_3-4Ylw4) · [Update September 2026](https://www.youtube.com/watch?v=Ts0wYdK97qM)
+[World Wizard](https://www.youtube.com/watch?v=ti_ute5vCTI)<br>
+[Genesis Pro – A New Release Introduction](https://www.youtube.com/watch?v=y4o_3-4Ylw4)<br>
+[Update September 2026](https://www.youtube.com/watch?v=Ts0wYdK97qM)
