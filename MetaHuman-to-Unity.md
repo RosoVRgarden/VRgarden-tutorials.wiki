@@ -16,7 +16,7 @@ Based on the video [Easy Way How to Import MetaHuman into Unreal Engine 5.6](htt
 ## 1. Download the MetaHuman core data
 
 1. In the Epic Games Launcher, open **Unreal Engine > Library**.
-2. Next to your 5.6 install, open the **drop-down menu** (the small arrow by Launch) and choose **Options**.
+2. Next to your 5.6 install, open the **drop-down menu** (the three dots) and choose **Options**.
 3. Scroll down, tick **MetaHuman Creator Core Data** and click **Apply**.
 4. Wait while it initialises and downloads, then **Launch** the engine.
 
