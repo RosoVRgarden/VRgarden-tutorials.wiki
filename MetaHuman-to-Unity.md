@@ -2,7 +2,7 @@
 
 A step-by-step guide to making a MetaHuman character directly inside Unreal Engine 5.6, from turning on the plugins to placing the finished character in a level. It also covers errors you are likely to hit along the way. At the end, I explain how to export the MetaHuman and import it into Unity.
 
-Based on the video [Easy Way How to Import MetaHuman into Unreal Engine 5.6](https://www.youtube.com/watch?v=x-q73Yw_Tgc) (EZ Unreal, June 2025).
+Based on the video [Easy Way How to Import MetaHuman into Unreal Engine 5.6](https://www.youtube.com/watch?v=x-q73Yw_Tgc) (EZ Unreal, June 2025) and Anderson Rohr's [Quick Tutorial](https://www.youtube.com/watch?v=z_tEoNW9PKI)
 
 ---
 
