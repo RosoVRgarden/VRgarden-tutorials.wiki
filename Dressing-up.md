@@ -20,11 +20,11 @@ It can be restyled with the [Substance Appearance Editor](https://www.youtube.co
 
 | Tool | Platform | Education price | Ready examples | Difficulty |
 |---|---|---|---|---|
-| Marvelous Designer | Win + Mac (Apple Silicon) | Student $8.25/month (4-year eligibility); school: $300/seat/yr, $150 for 10+ seats; 2-week trial | Sample garments to adapt | Medium |
-| CLO | Win + Mac | Student $25/month or $225/year (50% off); 14-day trial — verify student status *before* the trial | Few built in (tee only); more on CONNECT marketplace | Medium; fashion/manufacturing focus |
 | MetaTailor | **Windows only** | Free (5 FBX exports/month); Pro $35/month or $336/year; no edu discount found | Library (free + Pro + partner + Daz Originals) — dress content not confirmed | Easy (fitting only, not designing) |
-| Character Creator 4/5 | **Windows only** | Already own CC4; 60% edu coupon from Reallusion | Built-in templates limited; buy packs | Very easy |
+| Character Creator 4/5 | **Windows only** | 60% edu coupon from Reallusion | Built-in templates limited; buy packs | Very easy |
 | MetaHuman Creator (Unreal) | Win, Mac & Linux from UE 5.7 | Free | Outfits on Fab | Hard (Dataflow / Chaos Cloth setup) |
+| Marvelous Designer | Win + Mac (Apple Silicon) | Student $8.25/month (4-year eligibility) | Sample garments to adapt | Medium |
+| CLO | Win + Mac | Student $25/month or $225/year (50% off); 14-day trial — verify student status *before* the trial | Few built in (tee only); more on CONNECT marketplace | Medium; fashion/manufacturing focus |
 | Blender + Simply Cloth Studio | Win + Mac + Linux | Free Blender; add-on $36, or $66 with 200+ garment patterns | Pattern library (with $66 version) | Hard |
 | Blender + Garment Tool / Garment Studio (beta) | Win + Mac + Linux | Paid add-ons | Few samples | Hard |
 | Style3D Studio | Win + Mac | 30-day trial; student offers unconfirmed | Yes | Medium; fashion oriented |
