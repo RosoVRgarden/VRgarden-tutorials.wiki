@@ -121,4 +121,7 @@ The importer is still being tested, so there may be issues with the character, t
 
 ## More
 
+[Metahuman-documentation](https://dev.epicgames.com/documentation/metahuman/metahuman-documentation)
+[Tailoring-your-own-wardrobe-items](https://dev.epicgames.com/documentation/metahuman/tailoring-your-own-wardrobe-items)
+[Metahuman Fab store](https://www.fab.com/channels/metahuman)
 [Metahuman vs Character Creator](https://www.youtube.com/watch?v=ceNsJupyD5k)
