@@ -21,7 +21,7 @@ URP now has its own screen-space reflections, including reflections of moving ob
 
 **Limitation:** only what is visible on screen can be reflected. If you look down at the floor, reflections fade as the reflected objects leave the view.
 
-## 3. GTAO – Ground Truth Ambient Occlusion
+## 3. GTAO (Ground Truth Ambient Occlusion)
 
 More accurate contact shadows in corners and where objects meet, with less over-darkening than the older SSAO.
 
