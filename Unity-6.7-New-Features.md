@@ -1,6 +1,6 @@
 How to turn on the main new features of Unity 6.7 LTS in a URP project: real-time bounced lighting (Surface Cache GI), built-in screen-space reflections and GTAO ambient occlusion.
 
-## 1. Surface Cache GI – real-time bounced light
+## 1. Surface Cache GI (real-time bounced light)
 
 Light now bounces onto nearby surfaces without baking. For example, a moving flashlight also lights the walls around its beam, and the bounce updates as it moves.
 
