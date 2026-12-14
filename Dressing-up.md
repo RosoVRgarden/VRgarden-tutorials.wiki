@@ -55,18 +55,15 @@ It can be restyled with the [Substance Appearance Editor](https://www.youtube.co
 | CC4 + bought dress with cloth bases | Apply, then restyle | Very easy |
 | Garment → MetaTailor → CC4 / MetaHuman | ~5* | Easy |
 | Marvelous Designer → CC4 | ~6–8* | Medium |
-| Marvelous Designer → MetaHuman (resizable outfit) | 8 steps / ~35 sub-steps (official guide) | Hard |
+| Marvelous Designer → [MetaHuman](https://www.youtube.com/watch?v=9AqiFwsSY00) | around 8 steps | Medium |
 | Blender + add-on → CC4 / MetaHuman | ~8–10* | Hard |
 
 ## Links
 
 - Marvelous Designer student plan: https://support.marvelousdesigner.com/hc/en-us/articles/59985521768345
-- Marvelous Designer academic (school) licence: https://support.marvelousdesigner.com/hc/en-us/articles/47358257905049
 - MD → MetaHuman USD workflow: https://support.marvelousdesigner.com/hc/en-us/articles/52699135975705
 - Epic — CLO / MD to MetaHuman resources: https://www.unrealengine.com/news/tailoring-for-metahumans-clo-and-marvelous-designer-to-unreal-engine-demo
 - CLO pricing: https://support.clo3d.com/hc/en-us/articles/115012815487
-- MetaTailor pricing: https://metatailor.com/pricing
 - Reallusion education licensing: https://www.reallusion.com/global-training/educational-licensing.html
-- Reallusion Street Fashion MD pack: https://www.reallusion.com/ContentStore/Character-Creator/Pack/MDCG-Street-Fashion-Learning-Resource/default.html
 - Simply Cloth Studio: https://superhivemarket.com/products/simply-cloth
 - Garment Tool: https://bartoszstyperek.gumroad.com/l/GarmentTool
