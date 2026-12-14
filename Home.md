@@ -1,4 +1,4 @@
-This page presents the virtual reality courses taught by Prof. Nicolas Marechal at Feng Chia University (Taiwan), along with an extensive collection of tutorials designed to support students in achieving better outcomes. VRgarden is a research and teaching lab at Feng Chia University. We use virtual reality to rethink the relationship between humanity, society and nature.
+This page presents the courses in virtual reality and architecture taught by Prof. Nicolas Marechal at Feng Chia University, Taiwan. It also includes an extensive collection of tutorials designed to help students achieve better results. VRgarden is a research and teaching lab in interaction and architecture that uses virtual reality to rethink the relationship between humanity, society and nature.
 
 ## DESIGNING NEW EXPERIENCES THROUGH EXTENDED REALITIES
 
