@@ -5,7 +5,7 @@
 1. **Making** the dress (design tool: Marvelous Designer, CLO, Blender, Style3D…)
 2. **Putting it on** the character (CC4, MetaTailor, MetaHuman outfit pipeline)
 
->> Most of the difficulty is in step 2, especially for MetaHuman.
+*Most of the difficulty is in step 2, especially for MetaHuman.*
 
 ## Recommendation
 
