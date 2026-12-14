@@ -1,11 +1,10 @@
 # Genesis Pro for MicroVerse
 
-Genesis Pro is an editor toolkit that builds MicroVerse terrains **from your own assets**: you drag terrain layers and prefabs onto ready-made templates, and it creates the MicroVerse stamps for you. Everything it makes is normal, non-destructive MicroVerse data, so you can still edit every stamp by hand.
+[Genesis Pro](https://assetstore.unity.com/packages/tools/terrain/genesis-pro-for-microverse-384942) is an editor toolkit that builds MicroVerse terrains **from your own assets**: you drag terrain layers and prefabs onto ready-made templates, and it creates the MicroVerse stamps for you. Everything it makes is normal, non-destructive MicroVerse data, so you can still edit every stamp by hand.
 
 > Genesis (the older tool) worked *top-down*: you described terrain features and it built the world. Genesis Pro works *bottom-up*: you start from the textures, plants and objects you want.
 
 **Requires:** MicroVerse (Core Collection) and content: terrain layers, grass, tree and rock prefabs (e.g. a NatureManufacture environment).
-[Asset Store](https://assetstore.unity.com/packages/tools/terrain/genesis-pro-for-microverse-384942)
 
 ---
 
