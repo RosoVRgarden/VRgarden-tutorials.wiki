@@ -12,7 +12,7 @@
 - **Baseline (everyone):** CC4 + dress packs that include *cloth bases*, 
 It can be restyled with the [Substance Appearance Editor](https://www.youtube.com/watch?v=L-eBm4VW7qU). Quick, no modelling.
 - **Market Place:** Buy a dress on the [Reallusion market place](https://marketplace.reallusion.com).
-- ** MetaTailor:** has a vast library of ready made dresses. Free to export 5 fbx per month or pay for a month of services.
+- **MetaTailor:** has a vast library of ready made dresses. Free to export 5 fbx per month or pay for a month of services.
 - **Make your own dress:** Marvelous Designer student plan (Mac or PC), start from a sample garment, bring it back into CC4 or Metahuman.
 
 
