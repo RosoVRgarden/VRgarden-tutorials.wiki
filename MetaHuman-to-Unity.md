@@ -64,23 +64,22 @@ The first time you open it, a message says some project settings are missing.
 
 ### Fix: texture download error
 
-Clicking **Download textures** can fail with an error. To fix it:
+Clicking **Download textures** can fail with an error. To fix it: go to **metahuman.com** and **sign in with your Epic Games account**, completing two-factor sign-in if asked.
 
-1. Go to **metahuman.com** and **sign in with your Epic Games account**, completing two-factor sign-in if asked.
-2. Back in Unreal, click **Create Full Rig**.
-3. Accept the face-mesh agreement and click **Confirm**. Unreal now auto-rigs the face.
-4. Click **Download Texture Source** again. It should now work.
+1. Back in Metahuman, click **Create Full Rig**.
+2. Accept the face-mesh agreement and click **Confirm**. Unreal now auto-rigs the face.
+3. Click **Download Texture Source** again. It should now work.
+4. Turn on **playback** and press play to preview the rigged MetaHuman in a pose.
 
 ### Editing after rigging
 
-- While the rig is in place, the character can't be edited. Click **Remove Rig** if you want to change it, then download the textures and **Create Full Rig** again.
-- Turn on **playback** and press play to preview the rigged MetaHuman in a pose.
+**Note:** while the rig is in place, the character can't be edited. Click **Remove Rig** if you want to change it, then download the textures and **Create Full Rig** again.
 
 <p align="left"><img src="images/metahuman6.jpg" width=100%></p>
 
 ## 6. Assemble the MetaHuman
 
-1. Open the **Assembly** section.
+1. Open the **Assembly** section (left)
 2. Choose UE Optimised with a High quality (UE Cinematic is too heavy and doesn't work with well with the exporter)
 2. Click **Assemble**. Unreal builds a ready-to-use Blueprint for the character.
 
@@ -121,7 +120,7 @@ The importer is still being tested, so there may be issues with the character, t
 | Can't edit the character | **Remove Rig**, edit, then rig again |
 | Character looks grey or unfinished in Play | Wait for shaders to finish compiling |
 
-## More
+## Ressources
 
 [Metahuman-documentation](https://dev.epicgames.com/documentation/metahuman/metahuman-documentation)
 [Tailoring-your-own-wardrobe-items](https://dev.epicgames.com/documentation/metahuman/tailoring-your-own-wardrobe-items)
