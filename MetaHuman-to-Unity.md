@@ -30,7 +30,7 @@ Based on the video [Easy Way How to Import MetaHuman into Unreal Engine 5.6](htt
 
 2. Search for **metahuman** and tick **MetaHuman Creator**.
 
-<p align="left"><img src="images/metahuman1.jpg" width=75%></p>
+<p align="left"><img src="images/metahuman1.jpg" width=85%></p>
 
 3. Accept the warning that the plugin is in beta, then click **Restart Now**.
 
