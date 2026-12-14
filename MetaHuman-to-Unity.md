@@ -28,7 +28,7 @@ Based on the video [Easy Way How to Import MetaHuman into Unreal Engine 5.6](htt
 
 <p align="left"><img src="images/metahuman0.jpg" width=60%></p>
 
-2. Search for **Metahuman** and tick **MetaHuman Creator**. (Check [Metahuman plugins](https://dev.epicgames.com/documentation/metahuman/metahuman-plugins-overview-in-unreal-engine)if you want to know more)
+2. Search for **Metahuman** and tick **MetaHuman Creator**. (Check [Metahuman plugins](https://dev.epicgames.com/documentation/metahuman/metahuman-plugins-overview-in-unreal-engine) if you want to know more)
 
 <p align="left"><img src="images/metahuman1.jpg" width=85%></p>
 
