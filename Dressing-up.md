@@ -31,27 +31,19 @@ It can be restyled with the [Substance Appearance Editor](https://www.youtube.co
 
 ## Notes per tool
 
-### Marvelous Designer (main pick)
-- Same simulation engine as CLO but aimed at games/film, and about a third of CLO's student price.
-- MD 2025.2 imports a MetaHuman (DNA) as avatar; exports USD for Unreal. Requires UE 5.6+ (UE 5.5 not compatible for cloth assets).
-- Epic's sweater tutorial starts from an MD sample garment and edits pattern pieces — a good model for non-fashion students.
-
-### CLO
-- Use only if pattern accuracy / fashion realism is the goal. Otherwise MD is better value for game characters.
-
 ### MetaTailor
 - Auto-fits and skin-weights existing garments to any biped avatar (CC4, MetaHuman, Unity…).
 - Bridge plugins (one-click CC4 / Unreal / Unity round trip) require Pro. Free tier = manual FBX export/import.
 - Version 3.0 (30 Nov 2026) rebuilt the marketplace. **To check:** open a free account and browse the library to judge the realism of the dresses before paying.
 - Can also fit garments bought elsewhere or made in MD (check store licences for use outside their own software).
 
-### Character Creator 4 — dress packs with editable bases
-- Shirt Style Dresses: 2 cloth bases + 10 pre-textured dresses
-- Summer Dresses: cloth bases + textured pieces, Substance-editable
-- Sckript Women Collection 4.0: 8 looks, 22 clothing items
-- Sckript Dickens Women Collection (1812–1864): ~$52.50 on sale, needs CC 4.10+
-- Check whether the 60% edu coupon applies to Content Store packs.
-- Reallusion "Street Fashion – Marvelous Designer Pipeline Learning Resources": PDF + 6 videos + 7 wind coats (970 MB). Price not shown; uses ZBrush + Maya, so probably too advanced/dated for students — useful as teacher reference only.
+### Marvelous Designer
+- Same simulation engine as CLO but aimed at games/film, and about a third of CLO's student price.
+- MD 2025.2 imports a MetaHuman (DNA) as avatar; exports USD for Unreal. Requires UE 5.6+ (UE 5.5 not compatible for cloth assets).
+- Epic's sweater tutorial starts from an MD sample garment and edits pattern pieces — a good model for non-fashion students.
+
+### CLO
+- Use only if pattern accuracy / fashion realism is the goal. Otherwise MD is better value for game characters.
 
 ### MetaHuman native outfit pipeline
 - Official MD → MetaHuman guide: **8 steps, ~35 sub-steps**, using the experimental Dataflow Editor. Too technical for this group.
