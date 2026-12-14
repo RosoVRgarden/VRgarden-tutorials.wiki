@@ -11,7 +11,7 @@ Light now bounces onto nearby surfaces without baking. For example, a moving fla
 
 Check Unity's documentation for the hardware requirements, settings and limitations before using it in a VR project.
 
-## 2. Screen Space Reflections
+## 2. Screen Space Reflections (SSR)
 
 URP now has its own screen-space reflections, including reflections of moving objects.
 
@@ -21,7 +21,7 @@ URP now has its own screen-space reflections, including reflections of moving ob
 
 **Limitation:** only what is visible on screen can be reflected. If you look down at the floor, reflections fade as the reflected objects leave the view.
 
-## 3. GTAO (Ground Truth Ambient Occlusion)
+## 3. Ground Truth Ambient Occlusion (GTAO)
 
 More accurate contact shadows in corners and where objects meet, with less over-darkening than the older SSAO.
 
