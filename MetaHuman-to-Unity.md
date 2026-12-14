@@ -48,7 +48,7 @@ The first time you open it, a message says some project settings are missing.
 
 1. Click **Enable Missing**.
 2. Accept the restart.
-3. After the restart, create the character asset again (step 3) and open it.
+3. After the restart, create the character asset again (step 3) and open it (double click)
 
 <p align="left"><img src="images/metahuman4.jpg" width=100%></p>
 
