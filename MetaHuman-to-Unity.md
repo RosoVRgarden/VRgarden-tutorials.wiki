@@ -20,6 +20,8 @@ Based on the video [Easy Way How to Import MetaHuman into Unreal Engine 5.6](htt
 3. Scroll down, tick **MetaHuman Creator Core Data** and click **Apply**.
 4. Wait while it initialises and downloads, then **Launch** the engine.
 
+<p align="left"><img src="images/metahuman.jpg" width=50%></p>
+
 ## 2. Enable the MetaHuman Creator plugin
 
 1. Open your project, then **Edit > Plugins**.
