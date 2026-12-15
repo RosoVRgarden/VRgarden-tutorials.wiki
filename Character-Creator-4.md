@@ -4,7 +4,7 @@
 
 1. [Getting started](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
 
-## Importing: installing Unity Tools 2.x.x
+**Importing: installing Unity Tools 2.x.x**
 
 1. [Getting started](https://www.youtube.com/watch?v=GcjTYAHNe2A)
 
@@ -18,7 +18,7 @@ The installation will start and you will get a new menu in Unity called **Reallu
 
 <p align="left"><img src="images/character02.jpg" width=30%></p>
 
-## Importing: Character Creator Importer
+**Character Creator Importer**
 
 4. In Unity, the easiest is to use our own Character Creator Importer (Tools). It takes you step by from importing the Reallusion character, to building the character, helping you with the timeline, browsing animations and the placement of the character and animation in space. 
 
