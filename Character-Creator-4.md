@@ -26,7 +26,7 @@
 
 <p align="left"><img src="images/character02.jpg" width=30%></p>
 
-6. In Unity, the easiest is to use our own **Character Creator Importer** (Tools). It takes you step by from importing the Reallusion character, to building the character, helping you with the timeline, browsing animations and the placement of the character and animation in space. 
+6. In Unity, the easiest is to use our own **Character Creator Importer** (Tools). It takes you step by step from importing the character files from the computer, to building the character, helping you with the timeline, browsing animations and the placement of the character and animation in space. 
 
 <p align="left"><img src="images/cci.jpg" width=50%></p>
 
