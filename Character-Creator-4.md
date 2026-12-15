@@ -22,7 +22,7 @@
 
 <p align="left"><img src="images/character01.jpg"/></p>
 
-5. The installation will start and you will get a new menu in Unity called **Reallusion**. Open the import menu.
+5. The installation will start and you will get a new menu in Unity called **Reallusion**. Open the Import Characters menu.
 
 <p align="left"><img src="images/character02.jpg" width=30%></p>
 
