@@ -6,7 +6,7 @@
 
 1. Once your character is ready and the Unity project is set up, you can export the character from CC4. Go to file > export > clothed character.
 
-2. In the export dialogue, select **Unity 3D**, **Mesh**, **Delete Hidden faces** and **Enable Subdivision Meshes**. [Unity Pipeline Export FBX](https://manual.reallusion.com/CC_and_IC_Auto_Setup_Plugin/ENU/CC_and_iC_Auto_Setup/1.0/03_for_Unity/UI-Intro-in-CC-iC-Unity-Export-FBX.htm?Highlight=unity)
+2. In the export dialogue, select **Unity 3D**, **Mesh**, **Delete Hidden faces** and **Enable Subdivision Meshes**. More about parameters:[Unity Pipeline Export FBX](https://manual.reallusion.com/CC_and_IC_Auto_Setup_Plugin/ENU/CC_and_iC_Auto_Setup/1.0/03_for_Unity/UI-Intro-in-CC-iC-Unity-Export-FBX.htm?Highlight=unity)
 
 3. Next, find the files on your computer. You should have 4 folders/files: **an fbx, an fbm and a json file, and a folder called textures**. An fbm file is an FBX Material file. Import all the files to your assets in Unity. 
 
