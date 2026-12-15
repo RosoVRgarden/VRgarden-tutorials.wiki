@@ -1,6 +1,6 @@
 # Making your character in Character Creator 4 and exporting it to Unity.
 
-Check the [Getting started with CC video](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
+[Getting started with CC4](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
 
 ## Character Export
 
