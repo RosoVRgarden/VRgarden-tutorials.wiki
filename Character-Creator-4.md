@@ -1,18 +1,18 @@
 # Making your character in Character Creator 4 and exporting it to Unity.
 
+[Getting started with CC](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
+
 ## Character Export
 
-1. [Getting started tutorial](https://www.youtube.com/watch?v=EwdMSC8UjSY) (for information)
+1. Once your character is ready and the Unity project is set up, you can export the character from CC4. Go to file > export > clothed character.
 
-2. Once your character is ready and the Unity project is set up, you can export the character from CC4. Go to file > export > clothed character.
+2. In the export dialogue, select **Unity 3D**, **Mesh**, **Delete Hidden faces** and **Enable Subdivision Meshes**. [Unity Pipeline Export FBX](https://manual.reallusion.com/CC_and_IC_Auto_Setup_Plugin/ENU/CC_and_iC_Auto_Setup/1.0/03_for_Unity/UI-Intro-in-CC-iC-Unity-Export-FBX.htm?Highlight=unity)
 
-3. In the export dialogue, select **Unity 3D**, **Mesh**, **Delete Hidden faces** and **Enable Subdivision Meshes**. [Unity Pipeline Export FBX](https://manual.reallusion.com/CC_and_IC_Auto_Setup_Plugin/ENU/CC_and_iC_Auto_Setup/1.0/03_for_Unity/UI-Intro-in-CC-iC-Unity-Export-FBX.htm?Highlight=unity)
-
-4. Next, find the files on your computer. You should have 4 folders/files: **an fbx, an fbm and a json file, and a folder called textures**. An fbm file is an FBX Material file. Import all the files to your assets in Unity. 
+3. Next, find the files on your computer. You should have 4 folders/files: **an fbx, an fbm and a json file, and a folder called textures**. An fbm file is an FBX Material file. Import all the files to your assets in Unity. 
 
 ## Character Import
 
-1. [Getting started tutorial](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
+1. [Getting started tutorial](https://www.youtube.com/watch?v=EwdMSC8UjSY) (for information)
 
 2. [Installing Unity Tools 2.x.x](https://www.youtube.com/watch?v=GcjTYAHNe2A)
 
