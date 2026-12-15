@@ -1,8 +1,6 @@
 # Making your character in Character Creator 4 and exporting it to Unity.
 
-## Getting started with Character Creator
-
-**Character Export**
+## Character Export
 
 1. [Getting started Video](https://www.youtube.com/watch?v=EwdMSC8UjSY)
 
@@ -12,7 +10,7 @@
 
 4. Next, find the files on your computer. You should have 4 folders/files: **an fbx, an fbm and a json file, and a folder called textures**. An fbm file is an FBX Material file. Import all the files to your assets in Unity. 
 
-**Character Import**
+## Character Import
 
 1. [Getting started](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
 
