@@ -4,19 +4,27 @@
 
 1. [Getting started](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
 
-## Preparing to import: installing Unity Tools 2.x.x
+## Importing: installing Unity Tools 2.x.x
 
 1. [Getting started](https://www.youtube.com/watch?v=GcjTYAHNe2A)
 
-2. Download [CC/iC Unity Tools 2.x.x](https://github.com/soupday/CCiC-Unity-Tools/archive/refs/tags/2.2.7.zip) - for Unity 2022.3 - 6000.6. Unzip it on your computer and put it in the **Common folder** on your desktop.
+2. In the **Common folder** of your computer, there should be a copy of [CC/iC Unity Tools 2.x.x](https://github.com/soupday/CCiC-Unity-Tools/archive/refs/tags/2.2.7.zip) - for Unity 2022.3 - 6000.6. If it's not there, download it, unzip it and put it in the **Common folder**.
 
-3. In Unity, go to Window > Package Manager, click on + and select Add package from disk. Find the folder in Common > CCiC-Unity-Tools and select the package.json file.
+3. In Unity, go to Window > Package Manager, click on + and select Add package from disk. Find the Common folder > CCiC-Unity-Tools and select the package.json file.
 
 <p align="left"><img src="images/character01.jpg"/></p>
 
-The installation will start and you will get a new menu in Unity called Reallusion.
+The installation will start and you will get a new menu in Unity called **Reallusion**.
 
 <p align="left"><img src="images/character02.jpg" width=40%></p>
+
+## Importing: Character Creator Importer
+
+4. In Unity, the easiest is to use our own Character Creator Importer (Tools). It takes you step by from importing the Reallusion character, to building the character, helping you with the timeline, browsing animations and the placement of the character and animation in space. 
+
+5. in the re-building of the character, in the Reallusion menu, you also have a series of options for better importing your character such as reflexive SSR eyes, Two Pass hair and Everything to give the best quality (I normally skip those).
+
+6. Once you character is ready, you can tweak the material in the inspector (normal on the skin, roughness, skin colour, hair colour, ...) or tweak the face movements by selecting the CC_Base_Body prefab under Kevin. In the inspector, they are under <i>Blendshape</i>. 
 
 ## Character Export
 
@@ -29,12 +37,6 @@ The installation will start and you will get a new menu in Unity called Reallusi
 [Character Creator 4 Export](https://manual.reallusion.com/CC_and_IC_Auto_Setup_Plugin/ENU/CC_and_iC_Auto_Setup/1.0/03_for_Unity/UI-Intro-in-CC-iC-Unity-Export-FBX.htm?Highlight=unity)
 
 4. Next, find the files on your computer. You should have 4 folders/files: **an fbx, an fbm and a json file, and a folder called textures**. An fbm file is an FBX Material file. Import all the files to your assets in Unity. 
-
-5. In Unity, the easiest is to use our own Character Creator Importer (Tools). It takes you step by from importing the Reallusion character, to building the character, helping you with the timeline, browsing animations and the placement of the character and animation in space. 
-
-6. in the re-building of the character, in the Reallusion menu, you also have a series of options for better importing your character such as reflexive SSR eyes, Two Pass hair and Everything to give the best quality (I normally skip those).
-
-7. Once you character is ready, you can tweak the material in the inspector (normal on the skin, roughness, skin colour, hair colour, ...) or tweak the face movements by selecting the CC_Base_Body prefab under Kevin. In the inspector, they are under <i>Blendshape</i>. 
 
 ## More tutorials
 
