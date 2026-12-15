@@ -2,7 +2,7 @@
 
 ## Character Export
 
-1. [Getting started tutorial](https://www.youtube.com/watch?v=EwdMSC8UjSY)
+1. [Getting started tutorial](https://www.youtube.com/watch?v=EwdMSC8UjSY) (for information)
 
 2. Once your character is ready and the Unity project is set up, you can export the character from CC4. Go to file > export > clothed character.
 
