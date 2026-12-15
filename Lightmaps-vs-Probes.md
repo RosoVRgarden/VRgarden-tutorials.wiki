@@ -10,7 +10,7 @@ Use it for large, static objects whose lighting changes across their surface: fl
 Why: it captures detailed lighting, such as soft shadows, colour bleeding and darker corners where surfaces meet.
 Cost: it needs clean lightmap UVs (tick Generate Lightmap UVs in the model's import settings), increases bake time, and takes texture memory. The bigger the object and the higher its Scale in Lightmap, the more space it uses.
 
-## Small or detailed objects
+## Small, detailed objects
 
 Use it for small or detailed objects: plants, grass, props, furniture details, anything with many small parts or no good UVs.
 Why: there's no texture cost, no UVs are needed, and the bake is faster. The objects still match the lighting around them, and many small objects stay cheap.
