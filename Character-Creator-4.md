@@ -28,7 +28,7 @@
 
 6. In Unity, the easiest is to use our own **Character Creator Importer** (Tools). It takes you step by from importing the Reallusion character, to building the character, helping you with the timeline, browsing animations and the placement of the character and animation in space. 
 
-<p align="left"><img src="images/cci.jpg" width=70%></p>
+<p align="left"><img src="images/cci.jpg" width=50%></p>
 
 7. Optional: in the re-building of the character, in the Reallusion menu, you also have a series of options for better importing your character such as reflexive SSR eyes, Two Pass hair and Everything to give the best quality (I normally skip those).
 
