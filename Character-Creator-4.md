@@ -1,10 +1,10 @@
-# VRgarden tutorials: Making your character and exporting it to Unity.
+# Making your character in Character Creator 4 and exporting it to Unity.
 
-## Part I - Getting started with Character Creator
+## Getting started with Character Creator
 
 1. [Getting started](https://www.youtube.com/watch?v=6U7gr-IVc6U&amp;list=PLNV5zSFadPdkRZZ7WIkctjGd3HD1q8wgE)
 
-## Part II - Installing Unity Tools 2.x.x
+## Preparing to import: installing Unity Tools 2.x.x
 
 1. [Getting started](https://www.youtube.com/watch?v=GcjTYAHNe2A)
 
@@ -18,7 +18,7 @@ The installation will start and you will get a new menu in Unity called Reallusi
 
 <p align="left"><img src="images/character02.jpg" width=40%></p>
 
-## Part III Character Export
+## Character Export
 
 1. [Getting started Video](https://www.youtube.com/watch?v=EwdMSC8UjSY)
 
@@ -32,7 +32,7 @@ The installation will start and you will get a new menu in Unity called Reallusi
 
 5. In Unity, the easiest is to use our own Character Creator Importer (Tools). It takes you step by from importing the Reallusion character, to building the character, helping you with the timeline, browsing animations and the placement of the character and animation in space. 
 
-6. in the building part, in the Reallusionm you also have a series of options for importing your character such as reflexive SSR eyes, Two Pass hair and Everything to give the best quality.
+6. in the re-building of the character, in the Reallusion menu, you also have a series of options for better importing your character such as reflexive SSR eyes, Two Pass hair and Everything to give the best quality (I normally skip those).
 
 7. Once you character is ready, you can tweak the material in the inspector (normal on the skin, roughness, skin colour, hair colour, ...) or tweak the face movements by selecting the CC_Base_Body prefab under Kevin. In the inspector, they are under <i>Blendshape</i>. 
 
