@@ -31,6 +31,7 @@
 * [[Light Emissive]]
 * [[Light Settings]]
 * [[Light Rendering]]
+* [[Lightmaps vs Probes]]
 * [[Lens Flare]]
 * [[TD Density]]
 * [[Decal]]
