@@ -37,7 +37,7 @@ The best-looking water is <b>KWS Water System</b>, with which you can create und
 
 2.3 Finally, KWS also works with Microverse, check the following tutorials:<br>
 [KWS Integration](https://www.youtube.com/watch?v=yug1nQ66L6U)<br>
-[KWS2 Integration](https://www.youtube.com/watch?v=QqtzCWUgEW4)
+[KWS2 Integration](https://www.youtube.com/watch?v=r3gLyehoBVw)
 
 ## 3. Underwater Effect
 
