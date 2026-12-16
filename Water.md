@@ -117,7 +117,13 @@ public class SliderController : MonoBehaviour
 You can create your own liquid if you prefer, using Unity Shader Graph. [Shader Graphs](https://www.youtube.com/watch?v=TbZYoSu1w8Y) are powerful ways to create textures and effects in Unity. The [liquid effect tutorial](https://www.youtube.com/watch?v=tI3USKIbnh0) is a complete tutorial on how to do that. The author also sells the result for $5. 
 
 ## 8. Add life to your water
-You can add life to your water by adding fish, such as the [Fish School Bundle](https://assetstore.unity.com/packages/3d/characters/animals/fish/fish-school-bundle-31110) or [corals](https://assetstore.unity.com/packages/3d/vegetation/plants/corals-153595)
+You can add life to your water by adding fish, such as the 
+[Fish School Bundle](https://assetstore.unity.com/packages/3d/characters/animals/fish/fish-school-bundle-31110)<be>
+[Corals](https://assetstore.unity.com/packages/3d/vegetation/plants/corals-153595)<br>
+[Lambis Shell](https://polyhaven.com/a/lambis_shell)**, Poly Haven. *Small Models › decor*
+[Ocean Buoy](https://polyhaven.com/a/ocean_buoy) 
+[Lateral Sea Marker](https://polyhaven.com/a/lateral_sea_marker)**, Poly Haven. Seen from below with their anchor chains. *Small Models › vehicles*
+[Fishing boat – water vehicle](https://assetstore.unity.com/packages/slug/197154)
 
 ## More information
 [RAM 3](https://www.youtube.com/watch?v=VI7CiHcemzU)<br>
