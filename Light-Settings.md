@@ -2,11 +2,16 @@
 
 If you are new to the light settings, have a look at the following tutorial [Lightmapping](https://www.youtube.com/watch?v=Dv2CtcvkA4Q).
 
-## Mixed Lighting
+## Real-time vs Mixed Lighting
 
-Controls how baked lighting works with dynamic objects.
+Realtime GI generates real-time lightmaps that give bounced light on static objects. Indirect Resolution sets their detail.
 
 <p align="left"><img src="images/scene.jpg"/></p>
+
+In Mixed Lighting, the lighting mode decides what gets baked and controls how baked lighting works with dynamic objects.
+- Shadowmask: best quality, with real-time shadows close up and baked shadows further away.
+- Subtractive: cheapest, supports only one main directional light, and suits mobile devices.
+- Baked Indirect: bakes only the bounced light and keeps direct light real-time, so you get soft bounce light while lights stay responsive.
 
 ### Baked indirect
 	•	Direct lighting is real time
