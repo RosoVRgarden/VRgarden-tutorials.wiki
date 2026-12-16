@@ -35,8 +35,7 @@ The best-looking water is <b>KWS Water System</b>, with which you can create und
 
 <p align="left"><img src="images/depth.jpg" width=50%></p>
 
-2.3 Finally, KWS also works with Microverse, check the following [[tutorials]] to create a river with KWS2.
-[KWS2 Integration](https://www.youtube.com/watch?v=r3gLyehoBVw)
+2.3 Finally, KWS also works with Microverse, check the following [[tutorials]] to create a river with KWS2 with Genesis: [KWS2 Integration](https://www.youtube.com/watch?v=r3gLyehoBVw)
 
 ## 3. Underwater Effect
 
