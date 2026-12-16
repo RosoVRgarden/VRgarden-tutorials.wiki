@@ -14,11 +14,7 @@ Draw one spline and use it twice: **MicroVerse** carves the riverbed into the te
 
 In the **Hierarchy**, select your MicroVerse object, right-click and choose **Spline › Draw Splines Tool…**.
 
-![Spline menu](images/GenesisRiver_01.jpg)
-
 Click on the terrain to place the points (knots) along the river's course, from source to mouth. The new **Spline** object lists its knots in the Inspector. Leave **Closed** unticked, because a river is an open path.
-
-![Spline knots](images/GenesisRiver_02.jpg)
 
 > **Tip:** a few well-spaced knots give a smoother river than many close ones. You can move the knots later with the Spline Edit Mode in the Scene Tools overlay.
 
@@ -26,21 +22,15 @@ Click on the terrain to place the points (knots) along the river's course, from 
 
 On the Spline object, click **Add Component** and add **Spline Path** (MicroVerse).
 
-<img src="images/GenesisRiver_03.jpg" width="400">
-
 ## 3. Add the KWS synchronisation
 
 Click **Add Component** again and add **Sync Kws Spline** (KWS River Synchronization, experimental). It will link the spline to the KWS water.
-
-![Sync Kws Spline added](images/GenesisRiver_04.jpg)
 
 For now, the **Spline Path** field is filled in and **River Spline** is empty.
 
 ## 4. Create the KWS water
 
 In the Hierarchy, right-click and choose **Effects › Water System**.
-
-![Create Water System](images/GenesisRiver_05.jpg)
 
 On the new **Water System**:
 
@@ -50,13 +40,9 @@ On the new **Water System**:
    - **Waves**: wind speed and turbulence.
 3. Leave **Volumetric Lighting**, **Caustic** and **Underwater** on if you want the water to look good from below too.
 
-![Water System settings](images/GenesisRiver_06.jpg)
-
 ## 5. Link the water to the spline
 
 Go back to the Spline object. In **Sync Kws Spline**, drag the **Water System** into **River Spline**, then click **Update**.
-
-![Link and update](images/GenesisRiver_07.jpg)
 
 The KWS river now follows your spline.
 
@@ -75,8 +61,6 @@ In **Spline Path**, tick **Modify Height Map** and set:
 
 At first the water is wider than the narrow channel, so it lies flat over the terrain:
 
-![Water too wide for the channel](images/GenesisRiver_09.jpg)
-
 Widen the channel until it holds the water. In the example, **Width** goes from 1 to **7.86**.
 
 ![Wider channel](images/GenesisRiver_10.jpg)
@@ -85,11 +69,9 @@ Widen the channel until it holds the water. In the example, **Width** goes from 
 
 In **Sync Kws Spline**, set **Offset Y** to a negative value so the water surface sits inside the trench instead of at ground level. The example uses **-1.93**, a little less than the 2.5 trench depth. Click **Update** again.
 
-![Offset Y](images/GenesisRiver_11.jpg)
-
 ---
 
-## Sync Kws Spline settings
+## Sync KWS Spline settings
 
 | Setting | Use |
 |---|---|
