@@ -57,17 +57,13 @@ In **Spline Path**, tick **Modify Height Map** and set:
 | **Trench** | How deep the channel is cut | 2.5 |
 | **Embankment Easing** | The shape of the banks | Linear |
 
-![First settings](images/GenesisRiver_08.jpg)
-
 At first the water is wider than the narrow channel, so it lies flat over the terrain:
 
 Widen the channel until it holds the water. In the example, **Width** goes from 1 to **7.86**.
 
-![Wider channel](images/GenesisRiver_10.jpg)
-
 ## 7. Lower the water into the bed
 
-In **Sync Kws Spline**, set **Offset Y** to a negative value so the water surface sits inside the trench instead of at ground level. The example uses **-1.93**, a little less than the 2.5 trench depth. Click **Update** again.
+In **Sync KWS Spline**, set **Offset Y** to a negative value so the water surface sits inside the trench instead of at ground level. The example uses **-1.93**, a little less than the 2.5 trench depth. Click **Update** again.
 
 ---
 
