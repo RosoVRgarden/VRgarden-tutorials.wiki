@@ -1,4 +1,4 @@
-# Making a MetaHuman in Unreal Engine 5.6+ and exporting it to Unity 6.3+
+# MetaHuman (Unreal Engine 5.6+) to Unity 6.3+
 
 A step-by-step guide to making a MetaHuman character directly inside Unreal Engine 5.6, from turning on the plugins to placing the finished character in a level. It also covers errors you are likely to hit along the way. At the end, I explain how to export the MetaHuman and import it into Unity.
 
