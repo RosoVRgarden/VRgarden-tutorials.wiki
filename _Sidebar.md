@@ -47,6 +47,7 @@
 
 **Animation**
 * [[Character Creator 4]]
+* [[CC4 export]]
 * [[CC4_Timeline]]
 * [[Dressing up]]
 * [[Old Animation]]
