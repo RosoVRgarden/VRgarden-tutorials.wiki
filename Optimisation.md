@@ -12,6 +12,8 @@ Light and shadow culling limits how far lights and shadows reach. Streaming load
 - Unity: frustum culling (skips outside the camera's viewable area), Occlusion Culling (Window → Rendering), GPU Occlusion Culling with the GPU Resident Drawer (URP Asset: SRP Batcher, GPU Resident Drawer to Instanced Drawing; the camera far plane, Light/Shadow distance in the URP asset, and Additive scenes / Addressables for streaming.
 - VRgarden: **Advanced Culling System 2** (meshes, LOD Groups, lights), MeshFusion & Advanced Culling Integration, World Streamer 2 for large worlds.
 
+Note: if your project crashes after changing the GPU occlusion, turn it off in the Assets/Settings/PC_RPAsset. The file can also be replaced.
+
 ## 2. Draw a cheaper version (level of details)
 
 Mainly saves GPU vertex work. See the [[LOD]] page.
