@@ -2,8 +2,9 @@
 
 **Source:** "Unity Mesh LOD, Nanite - And the Truth About Paid LOD Assets", New Game Studio<br>
 https://www.youtube.com/watch?v=cWngvrHRj0o<br>
-https://assetstore.unity.com/packages/tools/utilities/magic-lod-burst-mesh-optimizer-402168<br>
-**Note:** the video is made by the developer of *Magic LOD*, a paid Asset Store tool, and ends by promoting it. Read the comparisons with that in mind.
+https://assetstore.unity.com/packages/tools/utilities/magic-lod-burst-mesh-optimizer-402168<p>
+
+**Note:** the video is made by the developer of *Magic LOD*, a paid Asset Store tool.
 
 ---
 
@@ -83,5 +84,4 @@ He stresses that time matters in production, because you regenerate LODs constan
 
 ## Notes
 
-- **Bias:** this is a promotional video. The benchmark compares his own tool with a free one, and the speed figure comes from a single scene.
-- **For VR on standalone headsets (my note):** Mesh LOD's memory savings make it attractive for static props. For anything where the silhouette matters, and for skinned characters, traditional LOD groups remain the safer choice.
+- **For VR on standalone headsets:** Mesh LOD's memory savings make it attractive for static props. For anything where the silhouette matters, and for skinned characters, traditional LOD groups remain the safer choice.
