@@ -39,9 +39,9 @@
 
 **VR Tutorials**
 * [[Controllers]]
-* [[Doors]]
 * [[Climbable]]
 * [[Swimming]]
+* [[Doors]]
 * [[Boating]]
 * [[VR Builder]]
 
