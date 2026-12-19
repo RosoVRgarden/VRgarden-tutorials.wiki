@@ -1,4 +1,4 @@
-# VRgarden: Changing Pivot
+# Changing Pivot
  
 1. As an example, create a Cube (GameObject > 3D Object > Cube). Its pivot is at the centre.
 
