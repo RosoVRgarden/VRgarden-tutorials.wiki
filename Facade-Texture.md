@@ -1,5 +1,3 @@
-# Turning a Facade into a Texture
-
 This is a guide to turning a building facade into a texture for real-time 3D. You will need to create a set of PBR texture maps (base, normal, height, roughness, AO) applied to a simple surface in your scene.
 
 ---
