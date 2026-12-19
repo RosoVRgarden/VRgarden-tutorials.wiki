@@ -6,5 +6,5 @@ Photogrammetry is the science and process of extracting reliable measurements, m
 Hybrid LiDAR + Photogrammetry Apps: Apps like [poly.cam](https://poly.cam), [KIRI Engine](https://www.kiriengine.app), and [3D Scanner App](https://3dscannerapp.com) pair depth maps with multi-angle photos to generate textured OBJ, FBX, GLB, or USDZ assets. Newer pipelines also add ML cleanup or AI-assisted PBR material generation on paid tiers.
 
 [Hybrid-mapping](https://anvil.so/post/hybrid-mapping-with-lidar-and-photogrammetry)
-
-[Tutorial](https://www.youtube.com/watch?v=F2VBqWU9CFA)
+[Tutorial 1](https://www.youtube.com/watch?v=bvF6WfenqDI)
+[Tutorial 2](https://www.youtube.com/watch?v=F2VBqWU9CFA)
