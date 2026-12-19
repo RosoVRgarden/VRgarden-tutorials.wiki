@@ -59,7 +59,7 @@
 
 **Experiments**
 * [[AI Unity]]
-* [[AI tools]]
+* [[AI Misc]]
 * [[Gaussian Splatting]]
 * [[Texture]]
 
