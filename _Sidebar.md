@@ -50,7 +50,7 @@
 * [[CC4 export]]
 * [[CC4_Timeline]]
 * [[Dressing up]]
-* [[Old Animation]]
+* [[Misc]]
 
 **Optimisation**
 * [[Optimisation]]
