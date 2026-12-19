@@ -59,9 +59,9 @@
 
 **Experiments**
 * [[AI Unity]]
-* [[AI Misc]]
 * [[Gaussian Splatting]]
-* [[Texture]]
+* [[Facade Texture]]
+* [[AI Misc]]
 
 **Equipment**
 * [[Install Meta Quest]]
