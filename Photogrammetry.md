@@ -1,1 +1,1 @@
-[photogrammetry](https://polyhaven.com/learn/photogrammetry)
+[Polyhaven photogrammetry course](https://polyhaven.com/learn/photogrammetry)
