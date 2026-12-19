@@ -58,7 +58,7 @@
 * [[Meta Quest]]
 
 **Experiments**
-* [[Artificial Intelligence]]
+* [[AI Unity]]
 * [[AI tools]]
 * [[Gaussian Splatting]]
 * [[Texture]]
