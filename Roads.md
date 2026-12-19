@@ -1,4 +1,4 @@
-# VRgarden Roads
+# Roads
 
 Roads can add an extra layer of realism when you create your site. There are two main solutions using the tools available in the VRgarden. The first is [EasyRoad 3D](https://www.easyroads3d.com). It is very complete, easy at first but can be rather complex when you consider all the options available. I will present the first steps to get you going. The second one is part of Microverse, an extra package that you can download in order to create [Roads](https://assetstore.unity.com/packages/tools/terrain/microverse-roads-208590) in Microverse.
 
