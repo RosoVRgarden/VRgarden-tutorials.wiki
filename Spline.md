@@ -37,6 +37,7 @@ For more information, watch the excellent [tutorial on splines](https://www.yout
 ## Other spline packages:
 [Spline Architect](https://assetstore.unity.com/packages/package/324111)
 <br>[Spline Mesher Pro](https://assetstore.unity.com/packages/package/338468)
+<br>[Spline Mesh (free)](https://assetstore.unity.com/packages/tools/modeling/splinemesh-104989)
 <br>[Dreamteck Splines](https://assetstore.unity.com/packages/tools/utilities/dreamteck-splines-61926) | [User Manual](https://dreamteck-splines.netlify.app/#/)
 
 ## Examples
