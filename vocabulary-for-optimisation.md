@@ -2,17 +2,17 @@
 
 | Term | Meaning | 中文 |
 |---|---|---|
-| **optimisation** | Making a project run faster or use less memory | 最佳化 / 優化 |
+| **optimisation** | Making a project run faster or use less memory | 最佳化 |
 | **performance** | How fast and smoothly the project runs | 效能 |
-| **frame** | One image drawn on the screen | 幀 / 畫格 |
-| **frame rate (fps)** | How many frames are drawn per second (VR needs 72–90 fps or more) | 幀率 / 每秒幀數 |
-| **frame time (ms)** | How long one frame takes to draw, in milliseconds (11 ms = 90 fps) | 幀時間 |
+| **frame** | One image drawn on the screen | 影格 |
+| **frame rate (fps)** | How many frames are drawn per second (VR needs 72–90 fps or more) | 影格率 / 每秒影格數 |
+| **frame time (ms)** | How long one frame takes to draw, in milliseconds (11 ms = 90 fps) | 影格時間 |
 | **CPU** | The main processor: runs the code and tells the GPU what to draw | 中央處理器 |
-| **GPU** | The graphics processor: draws the triangles and pixels | 圖形處理器 / 顯示卡 |
+| **GPU** | The graphics processor: draws the triangles and pixels | 圖形處理器 |
 | **bottleneck** | The part that slows everything down (CPU or GPU) | 瓶頸 |
 | **memory / RAM** | Where the running program keeps its data | 記憶體 |
-| **VRAM** | The graphics card's (GPU) own memory, for textures and meshes | 顯示記憶體 |
-| **at runtime** | While the app is running (as opposed to in the Editor) | 執行時 / 運行時 |
+| **VRAM** | The graphics card's own memory, for textures and meshes | 顯示記憶體 |
+| **at runtime** | While the app is running (as opposed to in the Editor) | 執行時 |
 | **real-time** | Calculated again every frame | 即時 |
 
 ## 1. Profiling
@@ -22,7 +22,7 @@
 | **profile / profiling** | Measuring what uses time and memory in your project | 效能分析 |
 | **Profiler** | Unity's window for measuring CPU, GPU and memory use | 效能分析器 |
 | **Stats window** | A quick overview of fps and draw calls in the Game view | 統計資訊視窗 |
-| **Frame Debugger** | Shows, step by step, how Unity draws one frame | 幀除錯器 |
+| **Frame Debugger** | Shows, step by step, how Unity draws one frame | 影格除錯器 |
 
 ## 2. Culling
 
@@ -51,12 +51,12 @@
 | Term | Meaning | 中文 |
 |---|---|---|
 | **draw call** | One instruction from the CPU to the GPU to draw something | 繪製呼叫 |
-| **batching** | Grouping objects so they are drawn with fewer draw calls | 批次處理 / 合批 |
-| **static batching** | Combining objects that don't move | 靜態合批 |
+| **batching** | Grouping objects so they are drawn with fewer draw calls | 批次處理 |
+| **static batching** | Combining objects that don't move | 靜態批次處理 |
 | **GPU instancing** | Drawing many copies of the same mesh in one go (trees, grass) | GPU 實例化 |
-| **SRP Batcher** | URP's system for drawing objects with similar shaders faster | SRP 合批器 |
+| **SRP Batcher** | URP's system for drawing objects with similar shaders faster | SRP 批次處理器 |
 | **combining meshes** | Merging several objects into one mesh | 網格合併 |
-| **texture atlas** | One big texture that holds the textures of many objects | 紋理圖集 |
+| **texture atlas** | One big texture that holds the textures of many objects | 貼圖集 |
 
 ## 5. Precomputation
 
@@ -86,8 +86,8 @@
 
 | Term | Meaning | 中文 |
 |---|---|---|
-| **texture compression** | Making textures smaller in memory | 紋理壓縮 |
-| **mipmaps** | Smaller copies of a texture used at a distance | 多級紋理 |
+| **texture compression** | Making textures smaller in memory | 貼圖壓縮 |
+| **mipmaps** | Smaller copies of a texture used at a distance | Mipmap 貼圖 |
 | **Addressables** | A system to load and unload assets only when needed | 可定址資源 |
 
 ## 8. CPU logic
@@ -96,5 +96,5 @@
 |---|---|---|
 | **object pooling** | Reusing objects instead of creating and destroying them | 物件池 |
 | **garbage collection (GC)** | Unity freeing unused memory; can cause short freezes | 垃圾回收 |
-| **collider** | The invisible shape used for physics and collisions | 碰撞體 |
+| **collider** | The invisible shape used for physics and collisions | 碰撞器 |
 | **multithreading / Jobs** | Splitting work across several CPU cores | 多執行緒 |
