@@ -12,7 +12,8 @@ Check that you actually need it before setting anything up.
 
 <p align="left"><img src="images/structure_of_a_frame.jpg"/></p>
 
-Tools in Unity: Stats (game view), Profiler (press record), [Frame Debugger](https://www.youtube.com/watch?v=4N8GxCeolzM), [Rendering Debugger](https://www.youtube.com/watch?v=trdeAq3WPkQ&t=470s), [Memory Profiler](https://www.youtube.com/watch?v=Uuzd39AjFWQ), [Project Auditor](https://docs.unity3d.com/Packages/com.unity.project-auditor@3.2/manual/index.html). **VRgarden:** [Auto VR Optimizer](https://assetstore.unity.com/packages/tools/utilities/auto-vr-optimizer-318687) scans your project settings, scenes and files for common VR performance problems and lists them as "tickets". You can read each one and fix most of them in one click.
+Tools in Unity: Stats (game view), Profiler (press record), [Frame Debugger](https://www.youtube.com/watch?v=4N8GxCeolzM), [Rendering Debugger](https://www.youtube.com/watch?v=trdeAq3WPkQ&t=470s), [Memory Profiler](https://www.youtube.com/watch?v=Uuzd39AjFWQ), [Project Auditor](https://docs.unity3d.com/Packages/com.unity.project-auditor@3.2/manual/index.html).<br>
+**VRgarden:** [Auto VR Optimizer](https://assetstore.unity.com/packages/tools/utilities/auto-vr-optimizer-318687) scans your project settings, scenes and files for common VR performance problems and lists them as "tickets". You can read each one and fix most of them in one click.
 
 > Don't rely on the **Stats** window alone: it doesn't show what is using the CPU or GPU.
 > Slowdown can come from real-time shadows, for example and baking the lights is the easiest way to fix it.
