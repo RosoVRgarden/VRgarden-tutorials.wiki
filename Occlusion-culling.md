@@ -100,8 +100,8 @@ An **Occlusion Portal** is a box that can be **open** (you can see through) or *
 - Scenes where almost everything is visible all the time: there is little to gain, and the CPU cost and data remain.
 
 **Known drawbacks:**
-- **Unpredictable culling:** with complex or modular geometry, objects may stay visible when they should be hidden, or worse, disappear when they are visible.
-- **Resource cost:** large occlusion data uses disk space and memory, and can slow loading.
+- Unpredictable culling: with complex or modular geometry, objects may stay visible when they should be hidden, or worse, disappear when they are visible.
+- Resource cost: large occlusion data uses disk space and memory, and can slow loading.
 
 ## Ressources
 
