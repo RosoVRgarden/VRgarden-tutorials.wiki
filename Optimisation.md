@@ -10,7 +10,7 @@ Check that you actually need it before setting anything up.
 2. Check whether frames take longer than your target (for example 11 ms for 90 fps in VR).
 3. See whether the **CPU** or the **GPU** is the bottleneck. Occlusion culling only helps when the GPU is too busy drawing objects.
 
-**Unity:** Stats, Profiler, Frame Debugger, Rendering Debugger, Memory Profiler, Project Auditor. **VRgarden:** Auto VR Optimizer, a good first pass before anything else.<br>
+**Unity:** Stats, Profiler, Frame Debugger, Rendering Debugger, Memory Profiler, Project Auditor. **VRgarden:** [Auto VR Optimizer](https://assetstore.unity.com/packages/tools/utilities/auto-vr-optimizer-318687) scans your project settings, scenes and files for common VR performance problems and lists them as "tickets". You can read each one and fix most of them in one click.
 
 > Don't rely on the **Stats** window alone: it doesn't show what is using the CPU or GPU.
 > Slowdown can come from real-time shadows, for example and baking the lights is the easiest way to fix it.
@@ -96,13 +96,12 @@ Animation culling: don't animate what nobody can see.
 > **Unity:** the Profiler (CPU, Physics, GC Alloc columns), the built-in `ObjectPool<T>`, Jobs + Burst, the Animator's Culling Mode set to "Cull Completely", physics settings (Fixed Timestep, Layer Collision Matrix, simple colliders), and Entities/DOTS for very large counts. <p>
 > **VRgarden:** Audio Manager Pro (includes pooling). For animation, Animancer Pro is lighter than complex Animator controllers. Obi simulations can run on the GPU to free up the CPU.<br>
 
-## Gaps in the library
+## Conclusion
 
-These families overlap. The biggest gains in VRgarden-type scenes usually come from combining families on the same objects: a tree with LOD, then an impostor at a distance, then culled entirely beyond that, with instancing throughout. Also, simplifying an object (family 3) doesn't reduce draw calls unless it's paired with batching or culling, which is why LOD alone often disappoints when draw calls are the problem.
+Often, you will need to overlap different solutions. The biggest gains usually come from combining families on the same objects: a tree with LOD, then an impostor at a distance, then culled entirely beyond that and  instancing throughout when they are visible in quantity. Simplifying an object (3) doesn't reduce draw calls unless it's paired with batching or culling, which is why LOD alone often disappoints when draw calls are the problem.
 
-## Finishing Tools
-[Auto VR Optimizer](https://assetstore.unity.com/packages/tools/utilities/auto-vr-optimizer-318687)
-Scans your project settings, scenes and files for common VR performance problems and lists them as "tickets". You can read each one and fix most of them in one click.
+## VRgarden Tools
+[Super Level Optimizer 2](https://assetstore.unity.com/packages/tools/utilities/super-level-optimizer-2-319098?srsltid=AY6E960LYQNJ5AuXrLeaoQTDbUQmYjT0mWA-sA9F4A11vkjAODUr7plH) Reduce Draw Calls by combining objects and materials —
 
 [MeshFusion Pro: Ultimate Optimization Tool](https://assetstore.unity.com/packages/slug/255560)
 Combines many small objects into a few bigger meshes, so Unity has far fewer objects to draw (fewer draw calls). Useful for scenes full of props, furniture or modular pieces.
