@@ -95,8 +95,6 @@ Other settings Unity recommends for Quest with URP:
 | Post-processing | Universal Renderer Data | **Off**, unless you really need it |
 | MSAA | URP Asset | **4x** |
 
-**Sources:** [Meta – Prepare your app for publishing](https://developers.meta.com/horizon/documentation/unity/unity-prepare-for-publish/) · [Unity – Meta Quest build profile](https://docs.unity3d.com/Manual/xr-meta-quest-build-profile-settings.html) · [Unity OpenXR: Meta – graphics settings](https://docs.unity3d.com/Packages/com.unity.xr.meta-openxr@2.5/manual/get-started/graphics-settings.html)
-
 ## Checklist
 
 - [ ] Android module installed, platform switched (Meta Quest build profile in Unity 6)
@@ -110,5 +108,8 @@ Other settings Unity recommends for Quest with URP:
 
 ## Resources
 
-[Unity Game Settings for the Meta Quest](https://www.youtube.com/watch?v=swQFRKlgL24)<BR>
+[Meta – Prepare your app for publishing](https://developers.meta.com/horizon/documentation/unity/unity-prepare-for-publish/)<br>
+[Unity – Meta Quest build profile](https://docs.unity3d.com/Manual/xr-meta-quest-build-profile-settings.html)<br>
+[Unity OpenXR: Meta – graphics settings](https://docs.unity3d.com/Packages/com.unity.xr.meta-openxr@2.5/manual/get-started/graphics-settings.html)<br>
+[Unity Game Settings for the Meta Quest](https://www.youtube.com/watch?v=swQFRKlgL24)<br>
 [Optimize VR Settings](https://www.youtube.com/watch?v=BeB9Cx_msKA)
