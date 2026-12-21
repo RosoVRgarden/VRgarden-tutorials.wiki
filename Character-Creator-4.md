@@ -22,3 +22,7 @@ If the dress is already applied as clothing on your character and is too tight o
 • Open the Conform panel. Go to Modify > Conform in the top menu (or click the Conform Clothing icon on the Modify toolbar).
 • Adjust the size. Drag the Increase Size slider at the top of the panel to uniformly expand the dress outward away from the body mesh.
 • Fix remaining poke-through. Click Calculate Collision to automatically push out any remaining vertices where the skin clips through the fabric
+
+## Ressources
+[Manual](https://manual.reallusion.com/Character-Creator-4/Content/ENU/4.0/01_Welcome/Welcome.htm)
+[Creating_LOD](https://manual.reallusion.com/Character-Creator-4/Content/ENU/4.0/17_Export/Creating_LOD_with_Remesher.htm)
