@@ -15,7 +15,8 @@ Plugins:
 Headshot turns a photo into a 3D head.
 SkinGen adds skin detail such as pores, freckles and make-up.
 Game-ready export, with levels of detail and optimised meshes for real-time engines like Unity.
-## 1. Resize a Fitted Dress (Using Conform Clothing)
+
+## Resize a Fitted Dress (Using Conform Clothing)
 
 If the dress is already applied as clothing on your character and is too tight or has skin poking through:
 • Select the dress. Click the dress in the viewport or select it in the Scene manager.
