@@ -58,7 +58,9 @@ Lightmaps (Bakery), light probes and reflection probes baked instead of updated 
 Baked ambient occlusion and vertex colours instead of screen-space effects.
 Baked animation or physics: pre-recorded instead of simulated.
 
-> **Unity:** Lightmapping (Progressive GPU lightmapper), Light Probes, Reflection Probes set to Baked, Adaptive Probe Volumes (Unity 6), and Animation baking at import. <p>
+> **Unity:** Lightmapping (Progressive GPU lightmapper), Light Probes, Reflection Probes set to Baked, Adaptive Probe Volumes (Unity 6), and Animation baking at import. 
+<p>
+
 > **VRgarden:** Bakery and Bakery Real-Time Preview, Magic Light Probes (automatic probe placement), Receive GI Switcher (sets which prefabs contribute to or receive GI), AnimFuse (animation baking).
 
 ## 6. Make each pixel cheaper (shading and fill rate)
@@ -71,7 +73,9 @@ Post-processing budget: drop or downgrade bloom, SSAO, depth of field and simila
 Render scale, dynamic resolution and foveated rendering in VR.
 MSAA rather than heavy post-process anti-aliasing, which is the usual choice in VR.
 
-> **Unity:** URP asset settings (Render Scale, MSAA, HDR off if unused, fewer shadow cascades), the Rendering Debugger in Overdraw mode, Shader Graph with simple shaders, Shader variant stripping, Foveated Rendering (OpenXR, if your headset supports it), and the URP Volume to limit post-processing.<p>
+> **Unity:** URP asset settings (Render Scale, MSAA, HDR off if unused, fewer shadow cascades), the Rendering Debugger in Overdraw mode, Shader Graph with simple shaders, Shader variant stripping, Foveated Rendering (OpenXR, if your headset supports it), and the URP Volume to limit post-processing.
+<p>
+
 > **VRgarden:** Amplify Shader Editor and ShaderGraph Essentials for writing lean custom shaders, Atmospheric Height Fog (built for VR, much cheaper than volumetric fog), FXAA.<br>
 
 **Watch out for the expensive effects:** Radiant GI, Amplify Occlusion, volumetric lighting, and the Glass Shader (transparent, so overdraw). Use them sparingly in VR.<br>
@@ -85,7 +89,9 @@ Mesh compression, stripping unused vertex data, and turning off Read/Write on me
 Audio compression and streaming settings.
 Addressables to load and unload assets on demand.
 
-> **Unity:** Texture import settings (Max Size, compression format, mipmaps), mesh import (Mesh Compression, Read/Write off, Optimize Mesh Data), Audio import (Compressed In Memory / Streaming). <p>
+> **Unity:** Texture import settings (Max Size, compression format, mipmaps), mesh import (Mesh Compression, Read/Write off, Optimize Mesh Data), Audio import (Compressed In Memory / Streaming). 
+<p>
+
 > **VRgarden:** Asset Cleaner PRO and Maintainer 2 to find and remove unused assets.<br>
 
 ## 8. Run less code (CPU logic)
@@ -97,7 +103,9 @@ Fewer or cheaper Update calls, and physics simplification (simple colliders, a l
 Jobs, Burst and DOTS to spread work across multiple cores.
 Animation culling: don't animate what nobody can see.
 
-> **Unity:** the Profiler (CPU, Physics, GC Alloc columns), the built-in `ObjectPool<T>`, Jobs + Burst, the Animator's Culling Mode set to "Cull Completely", physics settings (Fixed Timestep, Layer Collision Matrix, simple colliders), and Entities/DOTS for very large counts. <p>
+> **Unity:** the Profiler (CPU, Physics, GC Alloc columns), the built-in `ObjectPool<T>`, Jobs + Burst, the Animator's Culling Mode set to "Cull Completely", physics settings (Fixed Timestep, Layer Collision Matrix, simple colliders), and Entities/DOTS for very large counts. 
+<p>
+
 > **VRgarden:** Audio Manager Pro (includes pooling). For animation, Animancer Pro is lighter than complex Animator controllers. Obi simulations can run on the GPU to free up the CPU.<br>
 
 ## Conclusion
