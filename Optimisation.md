@@ -10,6 +10,9 @@ Check that you actually need it before setting anything up.
 2. Check whether frames take longer than your target (for example 11 ms for 90 fps in VR).
 3. See whether the **CPU** or the **GPU** is the bottleneck. Occlusion culling only helps when the GPU is too busy drawing objects.
 
+**Unity:** Stats, Profiler, Frame Debugger, Rendering Debugger, Memory Profiler, Project Auditor.<p>
+**VRgarden:** Auto VR Optimizer, a good first pass before anything else.<br>
+
 > Don't rely on the **Stats** window alone: it doesn't show what is using the CPU or GPU.
 > Slowdown can come from real-time shadows, for example and baking the lights is the easiest way to fix it.
 
@@ -93,11 +96,6 @@ Animation culling: don't animate what nobody can see.
 
 > **Unity:** the Profiler (CPU, Physics, GC Alloc columns), the built-in `ObjectPool<T>`, Jobs + Burst, the Animator's Culling Mode set to "Cull Completely", physics settings (Fixed Timestep, Layer Collision Matrix, simple colliders), and Entities/DOTS for very large counts. <p>
 > **VRgarden:** Audio Manager Pro (includes pooling). For animation, Animancer Pro is lighter than complex Animator controllers. Obi simulations can run on the GPU to free up the CPU.<br>
-
-## All families: diagnosis
-
-> Unity: Stats, Profiler, Frame Debugger, Rendering Debugger, Memory Profiler, Project Auditor.<br>
-> VRgarden: Auto VR Optimizer, a good first pass before anything else.<br>
 
 ## Gaps in the library
 
