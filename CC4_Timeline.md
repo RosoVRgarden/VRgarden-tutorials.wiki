@@ -1,6 +1,3 @@
-# VRgarden tutorials: CC4 Unity Animation
-# Applying animations 
-
 We use the Reallusion Character Creator to make characters, [choose a character](https://rosovrgarden.github.io/vrgarden/VRgarden_Reallusion.html), dress them up and [export them to Unity](https://github.com/RosoVRgarden/VRgarden-tutorials/wiki/Character-Controller-4). In Unity, install the CC/iC Unity Tools 2.x.x and, once your character is set up, import the VRgarden Animation folder (in the common folder) and choose an [animation](https://rosovrgarden.github.io/vrgarden/VRgarden_Animation_Clips.html).
 
 <b>Part I - Create a Timeline</b></p>
