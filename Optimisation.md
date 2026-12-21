@@ -101,15 +101,15 @@ Animation culling: don't animate what nobody can see.
 Often, you will need to overlap different solutions. The biggest gains usually come from combining families on the same objects: a tree with LOD, then an impostor at a distance, then culled entirely beyond that and  instancing throughout when they are visible in quantity. Simplifying an object (3) doesn't reduce draw calls unless it's paired with batching or culling, which is why LOD alone often disappoints when draw calls are the problem.
 
 ## VRgarden Tools
-[Super Level Optimizer 2](https://assetstore.unity.com/packages/tools/utilities/super-level-optimizer-2-319098?srsltid=AY6E960LYQNJ5AuXrLeaoQTDbUQmYjT0mWA-sA9F4A11vkjAODUr7plH) Reduce Draw Calls by combining objects and materials —
+[Super Level Optimizer 2](https://assetstore.unity.com/packages/tools/utilities/super-level-optimizer-2-319098?srsltid=AY6E960LYQNJ5AuXrLeaoQTDbUQmYjT0mWA-sA9F4A11vkjAODUr7plH): Reduce Draw Calls by combining objects and materials —
 
-[MeshFusion Pro: Ultimate Optimization Tool](https://assetstore.unity.com/packages/slug/255560)
+[MeshFusion Pro: Ultimate Optimization Tool](https://assetstore.unity.com/packages/slug/255560):
 Combines many small objects into a few bigger meshes, so Unity has far fewer objects to draw (fewer draw calls). Useful for scenes full of props, furniture or modular pieces.
 
-[Advanced Culling System 2](https://assetstore.unity.com/packages/slug/272830)
+[Advanced Culling System 2](https://assetstore.unity.com/packages/slug/272830):
 Hides everything the camera cannot see, such as objects behind walls or outside the view, so Unity does not waste time drawing them. Works with meshes, LOD Groups, lights and custom objects.
 
-[MeshFusion & Advanced Culling Integration](https://assetstore.unity.com/packages/slug/346852)
+[MeshFusion & Advanced Culling Integration](https://assetstore.unity.com/packages/slug/346852):
 An add-on that makes MeshFusion Pro and Advanced Culling System 2 work together, so combined meshes can still be hidden when they are out of view.
 
 ## Ressources
