@@ -6,7 +6,7 @@ Optimisation techniques grouped into seven families by strategy, meaning how eac
 
 Mainly saves CPU and GPU.
 
-Culling skips objects outside the camera's view. It's automatic. Occlusion culling skips objects hidden behind other objects. You can bake it, or use [GPU occlusion culling](https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/in-urp/gpu-culling) in Unity 6. Distance culling uses per-layer cull distances and the camera far plane.
+Culling skips objects outside the camera's view. It's automatic. Occlusion culling skips objects hidden behind other objects. You can bake it, or use [GPU occlusion culling](https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/in-urp/gpu-culling) in Unity 6 (if the objects are similar, like a forest). Distance culling uses per-layer cull distances and the camera far plane.
 Light and shadow culling limits how far lights and shadows reach. Streaming loads only the part of the world near the player (World Streamer, additive scenes).
 
 - Unity: Frustum Culling (skips outside the camera's viewable area), Occlusion Culling (Window → Rendering), GPU Occlusion Culling with the [[GPU Resident Drawer]]. Also check the SRP Batcher, the camera far plane, Light/Shadow distance.
