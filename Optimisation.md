@@ -93,6 +93,19 @@ These families overlap. The biggest gains in VRgarden-type scenes usually come f
 
 The library is strong on families 1–4, partial on 5–6, and thin on 7. If you want to fill a gap, the obvious one is GPU instancing for large numbers of props and trees beyond terrain. Something like GPU Instancer Pro would cover it, though Unity 6's GPU Resident Drawer now does a lot of that for free.
 
+## Finishing Tools
+[Auto VR Optimizer](https://assetstore.unity.com/packages/tools/utilities/auto-vr-optimizer-318687)
+Scans your project settings, scenes and files for common VR performance problems and lists them as "tickets". You can read each one and fix most of them in one click.
+
+[MeshFusion Pro: Ultimate Optimization Tool](https://assetstore.unity.com/packages/slug/255560)
+Combines many small objects into a few bigger meshes, so Unity has far fewer objects to draw (fewer draw calls). Useful for scenes full of props, furniture or modular pieces.
+
+[Advanced Culling System 2](https://assetstore.unity.com/packages/slug/272830)
+Hides everything the camera cannot see, such as objects behind walls or outside the view, so Unity does not waste time drawing them. Works with meshes, LOD Groups, lights and custom objects.
+
+[MeshFusion & Advanced Culling Integration](https://assetstore.unity.com/packages/slug/346852)
+An add-on that makes MeshFusion Pro and Advanced Culling System 2 work together, so combined meshes can still be hidden when they are out of view.
+
 ## Ressources
 [Unity Optimisation](https://docs.unity.com/en-us/engine/6000.3/manual/analysis)<br>
 [Unity Optimization: Complete Mesh Combining Tutorial](https://www.youtube.com/watch?v=han6RdRcxrQ)<br>
