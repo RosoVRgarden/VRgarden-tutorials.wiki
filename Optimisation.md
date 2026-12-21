@@ -10,7 +10,7 @@ Check that you actually need it before setting anything up.
 2. Check whether frames take longer than your target (for example 11 ms for 90 fps in VR).
 3. See whether the **CPU** or the **GPU** is the bottleneck. Occlusion culling only helps when the GPU is too busy drawing objects.
 
-**Unity:** Stats, Profiler, Frame Debugger, Rendering Debugger, Memory Profiler, Project Auditor.**VRgarden:** Auto VR Optimizer, a good first pass before anything else.<br>
+**Unity:** Stats, Profiler, Frame Debugger, Rendering Debugger, Memory Profiler, Project Auditor. **VRgarden:** Auto VR Optimizer, a good first pass before anything else.<br>
 
 > Don't rely on the **Stats** window alone: it doesn't show what is using the CPU or GPU.
 > Slowdown can come from real-time shadows, for example and baking the lights is the easiest way to fix it.
