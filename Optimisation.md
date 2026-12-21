@@ -10,6 +10,8 @@ Check that you actually need it before setting anything up.
 2. Check whether frames take longer than your target. For example, in VR, you should aim between 60 fps (16.6 ms) and 90 fps (11 ms).
 3. See whether the **CPU** or the **GPU** is the bottleneck.
 
+<p align="left"><img src="images/structure_of_a_frame.jpg"/></p>
+
 **Unity:** Stats, Profiler, Frame Debugger, Rendering Debugger, Memory Profiler, Project Auditor. **VRgarden:** [Auto VR Optimizer](https://assetstore.unity.com/packages/tools/utilities/auto-vr-optimizer-318687) scans your project settings, scenes and files for common VR performance problems and lists them as "tickets". You can read each one and fix most of them in one click.
 
 > Don't rely on the **Stats** window alone: it doesn't show what is using the CPU or GPU.
