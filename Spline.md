@@ -38,7 +38,8 @@ For more information, watch the excellent [tutorial on splines](https://www.yout
 [Spline Architect](https://assetstore.unity.com/packages/package/324111)
 <br>[Spline Mesher Pro](https://assetstore.unity.com/packages/package/338468)
 <br>[Spline Mesh (free)](https://assetstore.unity.com/packages/tools/modeling/splinemesh-104989)
-<br>[Dreamteck Splines](https://assetstore.unity.com/packages/tools/utilities/dreamteck-splines-61926) | [User Manual](https://dreamteck-splines.netlify.app/#/). Old, only to support the [Motion-Matching Locomotion](https://assetstore.unity.com/packages/tools/game-toolkits/motion-matching-locomotion-controller-243179) package.
+<br>[Dreamteck Splines](https://assetstore.unity.com/packages/tools/utilities/dreamteck-splines-61926) | [User Manual](https://dreamteck-splines.netlify.app/#/). <br>
+>> Old, only to support the [Motion-Matching Locomotion](https://assetstore.unity.com/packages/tools/game-toolkits/motion-matching-locomotion-controller-243179) package.
 
 ## Examples
 [Procedural Buildings](https://www.youtube.com/watch?v=FYmudT12NcI)
