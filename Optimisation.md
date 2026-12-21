@@ -8,7 +8,7 @@ Check that you actually need it before setting anything up.
 
 1. Open the **Profiler** (**Window › Analysis › Profiler**, or Ctrl+7), press **Record** and play.
 2. Check whether frames take longer than your target (for example 11 ms for 90 fps in VR).
-3. See whether the **CPU** or the **GPU** is the bottleneck. Occlusion culling only helps when the GPU is too busy drawing objects.
+3. See whether the **CPU** or the **GPU** is the bottleneck.
 
 **Unity:** Stats, Profiler, Frame Debugger, Rendering Debugger, Memory Profiler, Project Auditor. **VRgarden:** [Auto VR Optimizer](https://assetstore.unity.com/packages/tools/utilities/auto-vr-optimizer-318687) scans your project settings, scenes and files for common VR performance problems and lists them as "tickets". You can read each one and fix most of them in one click.
 
@@ -19,8 +19,7 @@ Check that you actually need it before setting anything up.
 
 Mainly saves CPU and GPU.
 
-Culling skips objects outside the camera's view is automatic, it's called distance culling and uses per-layer cull distances and the camera far plane (camera object). [[Occlusion culling]] is a specific technique to skips objects hidden behind other objects needs to be activated. When you have many similar objects such as trees in a forest, use [GPU occlusion culling](https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/in-urp/gpu-culling) instead. 
-Light and shadow culling limits how far lights and shadows reach. Streaming loads only the part of the world near the player (World Streamer, additive scenes).
+Occlusion culling only helps when the GPU is too busy drawing objects. Culling skips objects outside the camera's view is automatic, it's called distance culling and uses per-layer cull distances and the camera far plane (camera object). [[Occlusion culling]] is a specific technique to skips objects hidden behind other objects needs to be activated. When you have many similar objects such as trees in a forest, use [GPU occlusion culling](https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/in-urp/gpu-culling) instead. Light and shadow culling limits how far lights and shadows reach. Streaming loads only the part of the world near the player (World Streamer, additive scenes). 
 
 > **Unity:** Frustum Culling (skips outside the camera's viewable area), Occlusion Culling (Window → Rendering), GPU Occlusion Culling with the [[GPU Resident Drawer]]. Also check the SRP Batcher (in the URP Asset), Light/Shadow distance (in the URP Asset) and the camera far plane (Camera)<p>
 > **VRgarden:** Advanced Culling System 2, MeshFusion & Advanced Culling Integration, World Streamer 2 for large worlds.
