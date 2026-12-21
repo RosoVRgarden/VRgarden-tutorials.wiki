@@ -54,7 +54,6 @@
 
 **Optimisation**
 * [[Optimisation]]
-* [[LOD]]
 * [[Meta Quest]]
 
 **Experiments**
