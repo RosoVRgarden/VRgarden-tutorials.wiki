@@ -2,7 +2,18 @@
 
 Optimisation techniques grouped into seven families by strategy, meaning how each one saves work. Each family lists the built-in Unity tools first, then the matching assets from the VRgarden library. From the VRgarden assets, I recommend: [Super Level Optimizer 2](https://assetstore.unity.com/packages/tools/utilities/super-level-optimizer-2-319098?srsltid=AY6E960LYQNJ5AuXrLeaoQTDbUQmYjT0mWA-sA9F4A11vkjAODUr7plH) (reduce draw calls). Watch [this video](https://www.youtube.com/watch?v=han6RdRcxrQ) to get started.
 
-## 1. Don't draw it (culling)
+## 1 – Profile first
+
+Check that you actually need it before setting anything up.
+
+1. Open the **Profiler** (**Window › Analysis › Profiler**, or Ctrl+7), press **Record** and play.
+2. Check whether frames take longer than your target (for example 11 ms for 90 fps in VR).
+3. See whether the **CPU** or the **GPU** is the bottleneck. Occlusion culling only helps when the GPU is too busy drawing objects.
+
+> Don't rely on the **Stats** window alone: it doesn't show what is using the CPU or GPU.
+> Slowdown can come from real-time shadows, for example and baking the lights is the easiest way to fix it.
+
+## 2. Don't draw it (culling)
 
 Mainly saves CPU and GPU.
 
@@ -12,7 +23,7 @@ Light and shadow culling limits how far lights and shadows reach. Streaming load
 - Unity: Frustum Culling (skips outside the camera's viewable area), Occlusion Culling (Window → Rendering), GPU Occlusion Culling with the [[GPU Resident Drawer]]. Also check the SRP Batcher (in the URP Asset), Light/Shadow distance (in the URP Asset) and the camera far plane (Camera)
 - VRgarden: Advanced Culling System 2 (meshes, LOD Groups, lights), MeshFusion & Advanced Culling Integration, World Streamer 2 for large worlds.
 
-## 2. Draw a cheaper version (level of details)
+## 3. Draw a cheaper version (level of details)
 
 Mainly saves GPU vertex work. See the [[LOD]] page.
 
@@ -25,7 +36,7 @@ Normal maps: carry surface detail in a texture instead of in geometry.
 - Unity: Mesh LOD generator in Unity 6 (on import), LOD Group component with LOD Cross-fade (when you have your own LOD's).
 - VRgarden: Mantis LOD Editor, AutoLOD, The Visual Engine (vegetation LODs and impostors).
 
-## 3. Draw things together (batching)
+## 4. Draw things together (batching)
 
 Mainly saves CPU and draw calls. See the [[Draw Calls]] page for more details. Batching is grouping meshes together to reduce the draw calls. Use Static batching, GPU instancing, the SRP Batcher and the GPU Resident Drawer. Texture atlases and shared materials, so that objects can actually be batched together.
 
@@ -33,7 +44,7 @@ Note: Unity uses additional GPU memory to store the combined meshes, even if the
 
 This video by Game Dev Box explains what is [combining Meshes](https://www.youtube.com/watch?v=K-zw3QFaTqg) in Unity (only meshes and no texture atlases). [Super Level Optimizer 2 tutorial](https://www.youtube.com/watch?v=i8dm_GRHuIQ).
 
-## 4. Compute it once (precomputation)
+## 5. Compute it once (precomputation)
 
 Saves GPU and CPU at runtime.
 
@@ -44,7 +55,7 @@ Baked animation or physics: pre-recorded instead of simulated.
 - Unity: Lightmapping (Progressive GPU lightmapper), Light Probes, Reflection Probes set to Baked, Adaptive Probe Volumes (Unity 6), and Animation baking at import.
 - VRgarden: Bakery and Bakery Real-Time Preview, Magic Light Probes (automatic probe placement), Receive GI Switcher (sets which prefabs contribute to or receive GI), AnimFuse (animation baking).
 
-## 5. Make each pixel cheaper (shading and fill rate)
+## 6. Make each pixel cheaper (shading and fill rate)
 
 Mainly saves GPU pixel work, and matters a lot in VR.
 
@@ -58,7 +69,7 @@ MSAA rather than heavy post-process anti-aliasing, which is the usual choice in 
 - VRgarden: Amplify Shader Editor and ShaderGraph Essentials for writing lean custom shaders, Atmospheric Height Fog (built for VR, much cheaper than volumetric fog), FXAA.
 - **Watch out for the expensive effects:** Radiant GI, Amplify Occlusion, volumetric lighting, and the Glass Shader (transparent, so overdraw). Use them sparingly in VR.
 
-## 6. Use less memory (data)
+## 7. Use less memory (data)
 
 Saves memory, VRAM and loading time.
 
@@ -70,7 +81,7 @@ Addressables to load and unload assets on demand.
 - Unity: Texture import settings (Max Size, compression format, mipmaps), mesh import (Mesh Compression, Read/Write off, Optimize Mesh Data), Audio import (Compressed In Memory / Streaming)
 - VRgarden: Asset Cleaner PRO and Maintainer 2 to find and remove unused assets.
 
-## 7. Run less code (CPU logic)
+## 8. Run less code (CPU logic)
 
 Saves CPU outside rendering.
 
