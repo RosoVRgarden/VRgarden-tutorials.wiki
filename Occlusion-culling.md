@@ -88,6 +88,7 @@ An **Occlusion Portal** is a box that can be **open** (you can see through) or *
 ## When to use it, and when not to
 
 **It works well:**
+- Architecture interiors are a good case for occlusion culling. Open nature scenes usually aren't.
 - Indoors with many rooms and corridors: buildings, dungeons, offices.
 - Streets between tall buildings, canyons, alleys.
 - Levels split into distinct zones.
@@ -102,8 +103,6 @@ An **Occlusion Portal** is a box that can be **open** (you can see through) or *
 - **Unpredictable culling:** with complex or modular geometry, objects may stay visible when they should be hidden, or worse, disappear when they are visible.
 - **Resource cost:** large occlusion data uses disk space and memory, and can slow loading.
 
-## For VRgarden projects
+## Ressources
 
-- Architecture interiors are a good case for occlusion culling. Open nature scenes usually aren't.
-- In VR, check both eyes and walk right up to walls and doors, where culling errors are most visible.
-- For large or dynamic scenes, see also **Advanced Culling System 2** (Finishing page), which can cull moving objects, lights and particles.
+See also **[Advanced Culling System 2](https://assetstore.unity.com/packages/tools/utilities/advanced-culling-system-2-complete-optimization-solution-272830?srsltid=AY6E961WyiUdiO8wrk3Xj68_r0CVfTlFtfkoEvzJYDTKc1vH7mZpyP2o)** (Finishing page), which can cull moving objects, lights and particles.
