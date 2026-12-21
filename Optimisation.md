@@ -23,7 +23,7 @@ Culling skips objects outside the camera's view is automatic, it's called distan
 Light and shadow culling limits how far lights and shadows reach. Streaming loads only the part of the world near the player (World Streamer, additive scenes).
 
 > **Unity:** Frustum Culling (skips outside the camera's viewable area), Occlusion Culling (Window → Rendering), GPU Occlusion Culling with the [[GPU Resident Drawer]]. Also check the SRP Batcher (in the URP Asset), Light/Shadow distance (in the URP Asset) and the camera far plane (Camera)<p>
-> **VRgarden:** Advanced Culling System 2 (meshes, LOD Groups, lights), MeshFusion & Advanced Culling Integration, World Streamer 2 for large worlds.
+> **VRgarden:** Advanced Culling System 2, MeshFusion & Advanced Culling Integration, World Streamer 2 for large worlds.
 
 ## 3. Draw a cheaper version (level of details)
 
