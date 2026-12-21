@@ -3,8 +3,8 @@
 | | **Unity AI** (Unity) | **Coplay** (Paid) | **Coplay (Free)**|
 |---|---|---|---|
 | Made by | Unity | Coplay | Coplay |
-| Location | Inside the Unity Editor | Inside the Unity Editor | Claude, or another |
-| AI models | Third-party models (Gemini) | Coplay's model | Whichever AI you connect |
+| Location | Unity Editor | Unity Editor | Outside Unity Editor |
+| AI models | Third-party models (Gemini) | Coplay's model | Whichever AI |
 | Cost | $10/month for [1000 credits](https://docs.unity.com/en-us/ai/credits/credits-about) | Coplay subscription | AI app subscription |
 | Status | Unity Pro | Commercial | Community project |
 | Strengths | Built in; generates sprites, textures and animations; explains console errors; can undo its changes | More tools (about 86), understands images and assets, learns your project | Works with any AI |
