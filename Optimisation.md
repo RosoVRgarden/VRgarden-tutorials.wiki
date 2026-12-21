@@ -7,7 +7,7 @@ This page groups optimisation techniques into seven families according to their 
 Check that you actually need it before setting anything up.
 
 1. Open the [Profiler](https://www.youtube.com/watch?v=xjsqv8nj0cw) (**Window › Analysis › Profiler**, or Ctrl+7), press **Record** and play.
-2. Check whether frames take longer than your target (for example 11 ms for 90 fps in VR).
+2. Check whether frames take longer than your target. For example, in VR, you should aim between 60 fps (16.6 ms) and 90 fps (11 ms).
 3. See whether the **CPU** or the **GPU** is the bottleneck.
 
 **Unity:** Stats, Profiler, Frame Debugger, Rendering Debugger, Memory Profiler, Project Auditor. **VRgarden:** [Auto VR Optimizer](https://assetstore.unity.com/packages/tools/utilities/auto-vr-optimizer-318687) scans your project settings, scenes and files for common VR performance problems and lists them as "tickets". You can read each one and fix most of them in one click.
