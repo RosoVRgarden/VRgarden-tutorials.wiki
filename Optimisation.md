@@ -12,7 +12,9 @@ Check that you actually need it before setting anything up.
 
 <p align="left"><img src="images/structure_of_a_frame.jpg"/></p>
 
-Tools in Unity: Stats (game view), Profiler (press record), [Frame Debugger](https://www.youtube.com/watch?v=4N8GxCeolzM), [Rendering Debugger](https://www.youtube.com/watch?v=trdeAq3WPkQ&t=470s), [Memory Profiler](https://www.youtube.com/watch?v=Uuzd39AjFWQ), [Project Auditor](https://docs.unity3d.com/Packages/com.unity.project-auditor@3.2/manual/index.html).<p>
+Tools in Unity: Stats (game view), Profiler (press record), [Frame Debugger](https://www.youtube.com/watch?v=4N8GxCeolzM), [Rendering Debugger](https://www.youtube.com/watch?v=trdeAq3WPkQ&t=470s), [Memory Profiler](https://www.youtube.com/watch?v=Uuzd39AjFWQ), [Project Auditor](https://docs.unity3d.com/Packages/com.unity.project-auditor@3.2/manual/index.html).
+<p>
+
 **VRgarden:** [Auto VR Optimizer](https://assetstore.unity.com/packages/tools/utilities/auto-vr-optimizer-318687) scans your project settings, scenes and files for common VR performance problems and lists them as "tickets". You can read each one and fix most of them in one click.
 
 > Don't rely on the **Stats** window alone: it doesn't show what is using the CPU or GPU.
@@ -39,7 +41,9 @@ HLOD (hierarchical LOD): whole clusters of objects replaced by one simplified me
 Mesh decimation and cleanup: fewer triangles overall (MeshKit).
 Normal maps: carry surface detail in a texture instead of in geometry.
 
-> **Unity:** Mesh LOD generator in Unity 6 (on import), LOD Group component with LOD Cross-fade (when you have your own LOD's).<p>
+> **Unity:** Mesh LOD generator in Unity 6 (on import), LOD Group component with LOD Cross-fade (when you have your own LOD's).
+<p>
+
 > **VRgarden:** Mantis LOD Editor, AutoLOD, The Visual Engine (vegetation LODs and impostors).
 
 ## 4. Draw things together (batching)
