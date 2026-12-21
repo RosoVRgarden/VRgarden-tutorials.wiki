@@ -1,6 +1,6 @@
 # Unity optimisation techniques and tools
 
-Optimisation techniques grouped into seven families by strategy, meaning how each one saves work. Each family lists the built-in Unity tools first, then the matching assets from the VRgarden library. I have many tools from New Game Studio, watch [this tutorial](https://www.youtube.com/watch?v=han6RdRcxrQ) to get started. I recommend: [Super Level Optimizer 2](https://assetstore.unity.com/packages/tools/utilities/super-level-optimizer-2-319098?srsltid=AY6E960LYQNJ5AuXrLeaoQTDbUQmYjT0mWA-sA9F4A11vkjAODUr7plH) (reduce draw calls). Understanding this page requires a lot of specific [[vocabulary for optimisation]].
+This page groups optimisation techniques into seven families according to their strategy, that is, how each one saves gain speed. Each family lists Unity's built-in tools first, followed by the matching assets in the VRgarden library. Many of these tools come from New Game Studio, so watch [this tutorial](https://www.youtube.com/watch?v=han6RdRcxrQ) to get started. I particularly recommend [Super Level Optimizer 2](https://assetstore.unity.com/packages/tools/utilities/super-level-optimizer-2-319098), which reduces draw calls. Understanding this page requires specific [[vocabulary for optimisation]].
 
 ## 1. Profile first
 
