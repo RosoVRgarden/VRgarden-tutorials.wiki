@@ -9,10 +9,8 @@ Mainly saves CPU and GPU.
 Culling skips objects outside the camera's view. It's automatic. Occlusion culling skips objects hidden behind other objects. You can bake it, or use [GPU occlusion culling](https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/in-urp/gpu-culling) in Unity 6 (if the objects are similar, like a forest). Distance culling uses per-layer cull distances and the camera far plane.
 Light and shadow culling limits how far lights and shadows reach. Streaming loads only the part of the world near the player (World Streamer, additive scenes).
 
-- Unity: Frustum Culling (skips outside the camera's viewable area), Occlusion Culling (Window → Rendering), GPU Occlusion Culling with the [[GPU Resident Drawer]]. Also check the SRP Batcher, the camera far plane, Light/Shadow distance.
+- Unity: Frustum Culling (skips outside the camera's viewable area), Occlusion Culling (Window → Rendering), GPU Occlusion Culling with the [[GPU Resident Drawer]]. Also check the SRP Batcher (in the URP Asset), Light/Shadow distance (in the URP Asset) and the camera far plane (Camera)
 - VRgarden: Advanced Culling System 2 (meshes, LOD Groups, lights), MeshFusion & Advanced Culling Integration, World Streamer 2 for large worlds.
-
-Note: if your project crashes after changing the GPU occlusion, turn it off in the Assets/Settings/PC_RPAsset. The file can also be replaced.
 
 ## 2. Draw a cheaper version (level of details)
 
@@ -24,7 +22,7 @@ HLOD (hierarchical LOD): whole clusters of objects replaced by one simplified me
 Mesh decimation and cleanup: fewer triangles overall (MeshKit).
 Normal maps: carry surface detail in a texture instead of in geometry.
 
-- Unity: Mesh LOD generator in Unity 6, LOD Group component with LOD Cross-fade, terrain tree billboards, 
+- Unity: Mesh LOD generator in Unity 6 (on import), LOD Group component with LOD Cross-fade (when you have your own LOD's).
 - VRgarden: Mantis LOD Editor, AutoLOD, The Visual Engine (vegetation LODs and impostors).
 
 ## 3. Draw things together (batching)
