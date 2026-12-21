@@ -31,11 +31,11 @@ A draw call is a command sent from the CPU (via a graphics API like DirectX, Vul
 [Auto VR Optimizer](https://assetstore.unity.com/packages/tools/utilities/auto-vr-optimizer-318687)
 Scans your project settings, scenes and files for common VR performance problems and lists them as "tickets". You can read each one and fix most of them in one click.
 
-[Advanced Culling System 2](https://assetstore.unity.com/packages/slug/272830)
-Hides everything the camera cannot see, such as objects behind walls or outside the view, so Unity does not waste time drawing them. Works with meshes, LOD Groups, lights and custom objects.
-
 [MeshFusion Pro: Ultimate Optimization Tool](https://assetstore.unity.com/packages/slug/255560)
 Combines many small objects into a few bigger meshes, so Unity has far fewer objects to draw (fewer draw calls). Useful for scenes full of props, furniture or modular pieces.
+
+[Advanced Culling System 2](https://assetstore.unity.com/packages/slug/272830)
+Hides everything the camera cannot see, such as objects behind walls or outside the view, so Unity does not waste time drawing them. Works with meshes, LOD Groups, lights and custom objects.
 
 [MeshFusion & Advanced Culling Integration](https://assetstore.unity.com/packages/slug/346852)
 An add-on that makes MeshFusion Pro and Advanced Culling System 2 work together, so combined meshes can still be hidden when they are out of view.
