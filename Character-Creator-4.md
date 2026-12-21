@@ -24,5 +24,5 @@ If the dress is already applied as clothing on your character and is too tight o
 • Fix remaining poke-through. Click Calculate Collision to automatically push out any remaining vertices where the skin clips through the fabric
 
 ## Ressources
-[Manual](https://manual.reallusion.com/Character-Creator-4/Content/ENU/4.0/01_Welcome/Welcome.htm)
+[Manual](https://manual.reallusion.com/Character-Creator-4/Content/ENU/4.0/01_Welcome/Welcome.htm)<br>
 [Creating_LOD](https://manual.reallusion.com/Character-Creator-4/Content/ENU/4.0/17_Export/Creating_LOD_with_Remesher.htm)
