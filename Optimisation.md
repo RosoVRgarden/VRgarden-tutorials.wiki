@@ -6,7 +6,7 @@ This page groups optimisation techniques into seven families according to their 
 
 Check that you actually need it before setting anything up.
 
-1. Open the **Profiler** (**Window › Analysis › Profiler**, or Ctrl+7), press **Record** and play.
+1. Open the [[Profiler]] (**Window › Analysis › Profiler**, or Ctrl+7), press **Record** and play.
 2. Check whether frames take longer than your target (for example 11 ms for 90 fps in VR).
 3. See whether the **CPU** or the **GPU** is the bottleneck.
 
