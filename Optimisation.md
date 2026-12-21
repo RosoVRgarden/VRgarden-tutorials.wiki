@@ -91,8 +91,8 @@ Fewer or cheaper Update calls, and physics simplification (simple colliders, a l
 Jobs, Burst and DOTS to spread work across multiple cores.
 Animation culling: don't animate what nobody can see.
 
-> Unity: the Profiler (CPU, Physics, GC Alloc columns), the built-in `ObjectPool<T>`, Jobs + Burst, the Animator's Culling Mode set to "Cull Completely", physics settings (Fixed Timestep, Layer Collision Matrix, simple colliders), and Entities/DOTS for very large counts. <br>
-> VRgarden: Audio Manager Pro (includes pooling). For animation, Animancer Pro is lighter than complex Animator controllers. Obi simulations can run on the GPU to free up the CPU.<br>
+> **Unity:** the Profiler (CPU, Physics, GC Alloc columns), the built-in `ObjectPool<T>`, Jobs + Burst, the Animator's Culling Mode set to "Cull Completely", physics settings (Fixed Timestep, Layer Collision Matrix, simple colliders), and Entities/DOTS for very large counts. <p>
+> **VRgarden:** Audio Manager Pro (includes pooling). For animation, Animancer Pro is lighter than complex Animator controllers. Obi simulations can run on the GPU to free up the CPU.<br>
 
 ## All families: diagnosis
 
