@@ -6,7 +6,7 @@ This page groups optimisation techniques into seven families according to their 
 
 Check that you actually need it before setting anything up.
 
-1. Open the [Profiler](https://www.youtube.com/watch?v=xjsqv8nj0cw) (**Window › Analysis › Profiler**, or Ctrl+7), press **Record** and play.
+1. Open the [Profiler](https://www.youtube.com/watch?v=xjsqv8nj0cw) (**Window › Analysis › Profiler**, or Ctrl+7), press **Record** and play. Also check further presentations of [Profiling for Unity 6](https://www.youtube.com/watch?v=_cV1B2hqXGI).
 2. Check whether frames take longer than your target. For example, in VR, you should aim between 60 fps (16.6 ms) and 90 fps (11 ms).
 3. See whether the **CPU** or the **GPU** is the bottleneck.
 
