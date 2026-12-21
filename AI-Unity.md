@@ -3,7 +3,7 @@
 | | **Unity AI** (Unity) | **Coplay** (Paid) | **Coplay (Free)**|
 |---|---|---|---|
 | Made by | Unity | Coplay | Coplay |
-| Location | Inside the Unity Editor | Inside the Unity Editor | Outside Unity: Claude, or another |
+| Location | Inside the Unity Editor | Inside the Unity Editor | Claude, or another |
 | AI models | Third-party models (Gemini) | Coplay's model | Whichever AI you connect |
 | Cost | $10/month for [1000 credits](https://docs.unity.com/en-us/ai/credits/credits-about) | Coplay subscription | AI app subscription |
 | Status | Unity Pro | Commercial | Community project |
