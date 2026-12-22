@@ -44,7 +44,7 @@ Normal maps: carry surface detail in a texture instead of in geometry.
 > **Unity:** Mesh LOD generator in Unity 6 (on import), LOD Group component with LOD Cross-fade (when you have your own LOD's).
 <p>
 
-> **VRgarden:** Mantis LOD Editor, AutoLOD, The Visual Engine (vegetation LODs and impostors).
+> **VRgarden:** [Magic LOD Burst Mesh Optimizer](https://www.youtube.com/watch?v=jVGCbSDgd2U&t=63s), Mantis LOD Editor, AutoLOD, The Visual Engine (vegetation LODs and impostors).
 
 ## 4. Draw things together (batching)
 
