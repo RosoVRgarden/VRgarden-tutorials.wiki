@@ -29,7 +29,7 @@ Culling skips objects outside the camera's view is automatic, it's called distan
 > **Unity:** Frustum Culling (skips outside the camera's viewable area), Occlusion Culling (Window → Rendering), GPU Occlusion Culling ([[GPU Resident Drawer]]). Also check the SRP Batcher (in the URP Asset), Light/Shadow distance (in the URP Asset) and the camera far plane (Camera)
 <p>
 
-> **VRgarden:** Advanced Culling System 2, MeshFusion & Advanced Culling Integration, World Streamer 2 for large worlds.
+> **VRgarden:** URP Batch & Resident Doctor Pro (Diagnose & 1-click fix URP SRP Batcher breaks), Advanced Culling System 2, MeshFusion, Meshfusion + Culling Integration, World Streamer 2 for large worlds.
 
 ## 3. Draw a cheaper version (level of details)
 
