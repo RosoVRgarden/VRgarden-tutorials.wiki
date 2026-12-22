@@ -88,7 +88,7 @@
 |---|---|---|
 | **texture compression** | Making textures smaller in memory | 貼圖壓縮 |
 | **mipmaps** | Smaller copies of a texture used at a distance | Mipmap 貼圖 |
-| **Addressables** | A system to load and unload assets only when needed | 可定址資源 |
+| **addressables** | A system to load and unload assets only when needed | 可定址資源 |
 
 ## 8. CPU logic
 
