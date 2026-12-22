@@ -1,6 +1,6 @@
 Level of Detail (LOD) is a classic optimisation technique in 3D graphics. It is important because it adjusts the level of mesh detail based on distance. When an object is close, a higher level of detail is used, whereas at a distance, the mesh can be simplified, as it is not being closely observed. For a single object, you may use 3-4 different mesh levels, before ultimately culling it (making it disappear) when it becomes too far away.
 
-In Unity 6, the process is fairly automatic, as it is now integrated into the import process. However, not all LOD are made equal, [check this video for more information.](https://www.youtube.com/watch?v=cWngvrHRj0o).
+In Unity 6, the process is fairly automatic, as it is now integrated into the import process. However, not all LOD are made equal, [check this video to learn about the various technique, including Unreal Nanite](https://www.youtube.com/watch?v=cWngvrHRj0o).
 
 ## Unity 6 LOD
 
