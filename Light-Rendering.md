@@ -87,6 +87,6 @@ Objects → G-buffer → lights → final image
 | Deferred | Desktop/console with many lights | Efficient with many dynamic lights | Higher memory cost, weaker transparency/MSAA support |
 
 ## More
-[forward-vs-deferred](https://theknightsofu.com/forward-vs-deferred-rendering-paths-2/)
-[deferred-vs-deferred+](https://docs.unity3d.com/6000.1/Documentation/Manual/urp/rendering/deferred-rendering-path-landing.html)
-[forward-vs-forward+](https://docs.unity3d.com/6000.4/Documentation/Manual/urp/rendering/forward-rendering-paths.html)
+[forward-vs-deferred](https://theknightsofu.com/forward-vs-deferred-rendering-paths-2/)<br>
+[deferred-vs-deferred+](https://docs.unity3d.com/6000.1/Documentation/Manual/urp/rendering/deferred-rendering-path-landing.html)<br>
+[forward-vs-forward+](https://docs.unity3d.com/6000.4/Documentation/Manual/urp/rendering/forward-rendering-paths.html)<br>
