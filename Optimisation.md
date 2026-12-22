@@ -1,6 +1,6 @@
 # Unity optimisation techniques and tools
 
-This page groups optimisation techniques into seven families according to their strategy, that is, how each one saves gain speed. Each family lists Unity's built-in tools first, followed by the matching assets in the VRgarden library. Many of these tools come from New Game Studio, so watch [this tutorial](https://www.youtube.com/watch?v=han6RdRcxrQ) to get started. I particularly recommend [Super Level Optimizer 2](https://assetstore.unity.com/packages/tools/utilities/super-level-optimizer-2-319098), which reduces draw calls. Understanding this page requires specific [[vocabulary for optimisation]].
+This page groups optimisation techniques into eight strategies to gain speed with your projects. Each strategy lists Unity's built-in tools first, followed by the matching assets in the VRgarden library. Many of these tools come from New Game Studio, so watch [this tutorial](https://www.youtube.com/watch?v=han6RdRcxrQ) their advantages and how to integrate them together. Among these tools, I particularly recommend [Super Level Optimizer 2](https://assetstore.unity.com/packages/tools/utilities/super-level-optimizer-2-319098) to reduce draw calls, and [Magic LOD Burst Mesh Optimizer](https://assetstore.unity.com/packages/tools/utilities/magic-lod-burst-mesh-optimizer-402168) to reduce the number of polygons in your meshes. I also recommend reading the [[vocabulary for optimisation]] to get a better understanding of the content.
 
 ## 1. Profile first
 
