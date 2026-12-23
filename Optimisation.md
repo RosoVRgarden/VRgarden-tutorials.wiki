@@ -131,4 +131,8 @@ An add-on that makes MeshFusion Pro and Advanced Culling System 2 work together,
 ## Ressources
 [Unity Optimisation](https://docs.unity.com/en-us/engine/6000.3/manual/analysis)<br>
 [Unity Optimization: Complete Mesh Combining Tutorial](https://www.youtube.com/watch?v=han6RdRcxrQ)<br>
-[MeshFusion & Advanced Culling Integration Add-on](https://assetstore.unity.com/packages/tools/utilities/meshfusion-advanced-culling-integration-add-on-346852)
+[MeshFusion & Advanced Culling Integration Add-on](https://assetstore.unity.com/packages/tools/utilities/meshfusion-advanced-culling-integration-add-on-346852)<br>
+
+## Manuals
+[Magic LOD: Burst Mesh Optimizer](https://drive.google.com/file/d/1maKc7BArWcWv6Z6iddxw4lRTMJ6s72c-/view?usp=sharing)
+[Advanced Culling System 2](https://drive.google.com/file/d/1vMvU_tj8LRboMIuC1k8BFGMXRIJKLF5L/view?usp=sharing)
