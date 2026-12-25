@@ -23,7 +23,7 @@ A small device that tells SteamVR its position and rotation, like a VR controlle
 - **One USB dongle per tracker**, so check how many USB ports are free.
 - **Straps or mounts.** The box has only the tracker, a dongle, a dongle cradle and a USB-C cable. Nothing is included to attach the tracker to your body.
 
-> **Meta Quest:** it is possible with the HTC base stations.
+> It is possible to use them with Meta Quest as long as you have HTC base stations.
 
 ---
 
