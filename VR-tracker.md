@@ -1,5 +1,3 @@
-# Full-body tracking with VIVE Tracker 3.0
-
 How to pair VIVE Trackers with SteamVR, wear them, give each one a role, and use them in Unity.
 
 Based on the video [FULL BODY TRACKING - VIVE Trackers 3.0](https://www.youtube.com/watch?v=W71A6mlV1Ww) by Naysy (March 2021, about 14 minutes), and [HTC's support pages](https://www.vive.com/hk/support/tracker3/category_howto/pairing-vive-tracker.html).
