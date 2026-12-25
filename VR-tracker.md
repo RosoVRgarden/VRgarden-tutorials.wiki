@@ -27,7 +27,7 @@ A small device that tells SteamVR its position and rotation, like a VR controlle
 
 ---
 
-## Step 1 – Charge the trackers ➕
+## Step 1 – Charge the trackers
 
 Charge each tracker with its USB-C cable. The light is **orange** while charging. When it is full, the light is **green** if the tracker is on, or **white** if it is off.
 
@@ -81,7 +81,7 @@ SteamVR needs to know which tracker is on which body part.
 
 ---
 
-## Using the trackers in Unity ➕
+## Using the trackers in Unity
 
 - Unity's OpenXR package has **no ready-made VIVE Tracker profile** that I could find. Developers use a small community script that adds one: see [this Unity discussion](https://discussions.unity.com/t/openxr-and-openvr-together/841675). Test it with your Unity version first.
 - With SteamVR and OpenXR, each tracker is found **by its role**. That is why Step 5 matters. For example:
@@ -121,6 +121,4 @@ Two assets in the [VRgarden library](https://rosovrgarden.github.io/vrgarden/) c
 
 ## Is it worth it?
 
-**Good points in the video:** compared with the previous tracker, version 3.0 is 33% smaller and 15% lighter, and its battery lasts 75% longer. The presenter hardly noticed them on her feet.
-
-**Less good:** the price (USD 130 each in 2021, so about USD 400 for three), no straps in the box, and few games that support them. Decide what you want to use them for before you buy.
+Compared with the previous tracker, version 3.0 is 33% smaller and 15% lighter, and its battery lasts 75% longer. The presenter hardly noticed them on her feet.
